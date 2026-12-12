@@ -1,0 +1,1105 @@
+{
+  "as_of": "2026-12-12T20:59:03Z",
+  "scopes": [
+    {
+      "slug": "alaska-native-news",
+      "endpoint_url": "https://alaska-native-news.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:20:10.706474Z, active then; latest item 2026-08-25T14:05:35Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Alaska / Kenai Peninsula Borough as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "chilkat-valley-news",
+      "endpoint_url": "https://www.chilkatvalleynews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:53:08.998106Z, active then; latest item 2026-08-25T19:45:48Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Alaska / Haines Borough as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "athens-news-courier",
+      "endpoint_url": "https://enewscourier.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:07:20.003892Z, active then; latest item 2026-08-26T12:30:53Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Alabama / Limestone County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "call-news",
+      "endpoint_url": "https://www.thecallnews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:20:33.894799Z, active then; latest item 2026-08-25T14:32:25Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Alabama / Mobile County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "arkansas-democrat-gazette",
+      "endpoint_url": "https://www.arkansasonline.com/rss/headlines/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:20:48.868732Z, active then; latest item 2026-08-26T03:55:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Arkansas / Pulaski County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "arkansas-times",
+      "endpoint_url": "https://arktimes.com/feed",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:53:20.373047Z, active then; latest item 2026-08-26T11:22:26Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Arkansas / Pulaski County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bisbee-observer",
+      "endpoint_url": "https://thebisbeeobserver.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:53:46.215845Z, active then; latest item 2026-08-20T03:19:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Arizona / Cochise County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "arizona-capitol-times",
+      "endpoint_url": "https://azcapitoltimes.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:53:43.568100Z, active then; latest item 2026-08-26T04:15:57Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Arizona / Maricopa County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "alianza-metropolitan",
+      "endpoint_url": "https://alianzanews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:54:02.645440Z, active then; latest item 2026-08-25T13:45:33Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists California / Santa Clara County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "almanac",
+      "endpoint_url": "https://www.almanacnews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:54:03.571135Z, active then; latest item 2026-08-26T12:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists California / San Mateo County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "aurora-sentinel",
+      "endpoint_url": "https://sentinelcolorado.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:56:14.706657Z, active then; latest item 2026-08-26T13:44:54Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Colorado / Arapahoe County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bent-county-democrat",
+      "endpoint_url": "https://www.bcdemocratonline.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:56:16.484859Z, active then; latest item 2026-08-19T18:31:02Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Colorado / Bent County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "college-voice",
+      "endpoint_url": "https://thecollegevoice.org/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:56:55.252243Z, active then; latest item 2026-08-24T12:00:47Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Connecticut / Tolland County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "el-sol-news",
+      "endpoint_url": "https://elsolnews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:23:31.277998Z, active then; latest item 2026-08-26T02:05:57Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Connecticut / Fairfield County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "hoy-en-delaware",
+      "endpoint_url": "https://hoyendelaware.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:57:20.828636Z, active then; latest item 2026-08-25T16:11:16Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Delaware / Sussex County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "cape-gazette",
+      "endpoint_url": "https://www.capegazette.com/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:20:32.827407Z, active then; latest item 2026-08-26T14:58:01Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Delaware / Sussex County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "alachua-today",
+      "endpoint_url": "https://alachuacountytoday.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:57:21.256318Z, active then; latest item 2026-08-24T20:18:22Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Florida / Alachua County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "anna-maria-island-sun",
+      "endpoint_url": "https://amisun.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:57:21.512729Z, active then; latest item 2026-08-25T14:47:35Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Florida / Manatee County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "advance",
+      "endpoint_url": "https://www.theadvancenews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:09:45.729643Z, active then; latest item 2026-08-26T04:05:50Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Georgia / Toombs County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bainbridge-post-searchlight",
+      "endpoint_url": "https://thepostsearchlight.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:09:45.972940Z, active then; latest item 2026-08-26T14:52:01Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Georgia / Decatur County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "garden-island",
+      "endpoint_url": "https://www.thegardenisland.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:10:13.775641Z, active then; latest item 2026-08-26T10:05:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Hawaii / Kauai County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "hawaii-tribune-herald",
+      "endpoint_url": "https://www.hawaiitribune-herald.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:10:12.652448Z, active then; latest item 2026-08-26T10:05:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Hawaii / Hawaii County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "glenwood-opinion-tribune",
+      "endpoint_url": "https://www.opinion-tribune.com/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:58:32.469762Z, active then; latest item 2026-08-25T21:58:38Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Iowa / Mills County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "ackley-world-journal",
+      "endpoint_url": "https://www.timescitizen.com/search/?f=rss&t=article&c=ackley_world_journal&l=50&s=start_time&sd=desc",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:58:22.645138Z, active then; latest item 2026-08-18T18:53:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Iowa / Franklin County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "argonaut",
+      "endpoint_url": "https://www.uiargonaut.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:26:41.662145Z, active then; latest item 2026-07-30T00:14:25Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Idaho / Latah County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "scroll",
+      "endpoint_url": "https://byuiscroll.org/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:26:51.692872Z, active then; latest item 2026-07-28T00:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Idaho / Madison County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "nadig-newspapers",
+      "endpoint_url": "https://nadignewspapers.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:27:26.177092Z, active then; latest item 2026-08-25T19:05:01Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Illinois / Cook County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "chicago-reader",
+      "endpoint_url": "https://chicagoreader.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:26:56.978647Z, active then; latest item 2026-08-25T19:20:34Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Illinois / Cook County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "butler-collegian",
+      "endpoint_url": "https://thebutlercollegian.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:27:50.008659Z, active then; latest item 2026-08-24T03:55:05Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Indiana / Marion County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "muncie-voice",
+      "endpoint_url": "https://muncievoice.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:28:01.471850Z, active then; latest item 2026-08-26T01:42:59Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Indiana / Delaware County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "iola-register",
+      "endpoint_url": "https://www.iolaregister.com/feed",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:10:35.705119Z, active then; latest item 2026-08-25T20:51:37Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Kansas / Allen County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "mcpherson-sentinel",
+      "endpoint_url": "https://www.mcphersonsentinel.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:58:50.106123Z, active then; latest item 2026-08-25T19:10:29Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Kansas / McPherson County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "business-lexington",
+      "endpoint_url": "https://smileypete.com/business/index.rss",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:58:55.607301Z, active then; latest item 2026-08-11T16:05:18Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Kentucky / Fayette County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "calvert-city-lake-news",
+      "endpoint_url": "https://www.thelakenews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:28:56.243100Z, active then; latest item 2026-08-25T19:57:07Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Kentucky / Marshall County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "st-bernard-voice",
+      "endpoint_url": "https://www.thestbernardvoice.com/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:29:25.901271Z, active then; latest item 2026-08-20T10:16:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Louisiana / Orleans Parish as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "american-press",
+      "endpoint_url": "https://americanpress.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:33:11.803749Z, active then; latest item 2026-08-26T00:14:42Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Louisiana / Calcasieu Parish as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "worcester-business-journal",
+      "endpoint_url": "https://wbjournal.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:59:54.590646Z, active then; latest item 2026-08-25T20:53:59Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Massachusetts / Worcester County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "amherst-bulletin",
+      "endpoint_url": "https://amherstbulletin.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:59:29.456514Z, active then; latest item 2026-08-24T15:56:21Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Massachusetts / Hampshire County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "baltimore-chronicle",
+      "endpoint_url": "https://baltimorechronicle.com/feed/atom/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:59:54.652429Z, active then; latest item 2026-08-25T20:49:21Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Maryland / Baltimore city as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "baltimore-jewish-times",
+      "endpoint_url": "https://www.jewishtimes.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:59:56.005476Z, active then; latest item 2026-08-25T21:29:18Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Maryland / Baltimore city as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "advertiser-democrat",
+      "endpoint_url": "https://www.sunjournal.com/weeklies/advertiser-democrat/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T14:59:58.100673Z, active then; latest item 2026-08-25T22:11:29Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Maine / Oxford County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bangor-daily-news",
+      "endpoint_url": "https://www.bangordailynews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:30:26.191025Z, active then; latest item 2026-08-26T04:01:58Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Maine / Penobscot County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "houghton-lake-resorter",
+      "endpoint_url": "https://www.houghtonlakeresorter.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:11:35.915280Z, active then; latest item 2026-08-26T12:37:23Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Michigan / Roscommon County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "alpena-news",
+      "endpoint_url": "https://www.thealpenanews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:11:19.935214Z, active then; latest item 2026-08-26T05:00:57Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Michigan / Alpena County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "minnesota-daily",
+      "endpoint_url": "https://mndaily.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:00:35.981549Z, active then; latest item 2026-08-17T14:12:52Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Minnesota / Hennepin County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "annandale-advocate",
+      "endpoint_url": "https://annandaleadvocate.com/feed",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:00:26.905339Z, active then; latest item 2026-08-20T00:21:26Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Minnesota / Wright County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "houston-herald",
+      "endpoint_url": "https://houstonherald.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:00:56.142790Z, active then; latest item 2026-08-26T14:22:42Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Missouri / Texas County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bates-county-live",
+      "endpoint_url": "https://batescountynewswire.blogspot.com/feeds/posts/default",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:00:45.140929Z, active then; latest item 2026-08-26T13:31:34.781Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Missouri / Bates County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "panolian",
+      "endpoint_url": "https://panolian.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:34:49.265285Z, active then; latest item 2026-08-20T18:11:43Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Mississippi / Panola County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "charleston-sun-sentinel",
+      "endpoint_url": "https://www.tallahatchienews.ms/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:01:14.713186Z, active then; latest item 2026-08-25T16:34:01Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Mississippi / Tallahatchie County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bitterroot-star",
+      "endpoint_url": "https://bitterrootstar.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:01:40.320502Z, active then; latest item 2026-08-25T21:13:14Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Montana / Ravalli County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "ennis-madisonian",
+      "endpoint_url": "https://www.madisoniannews.com/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:01:37.244012Z, active then; latest item 2026-08-22T16:02:39Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Montana / Madison County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "anson-record",
+      "endpoint_url": "https://www.ansonrecord.com/feed",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:01:42.201036Z, active then; latest item 2026-08-20T14:13:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists North Carolina / Anson County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "the-appalachian",
+      "endpoint_url": "https://theappalachianonline.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:34:45.982726Z, active then; latest item 2026-08-26T00:51:35Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists North Carolina / Watauga County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "devils-lake-journal",
+      "endpoint_url": "https://www.devilslakejournal.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:03.525911Z, active then; latest item 2026-08-25T16:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists North Dakota / Ramsey County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "emmons-county-record",
+      "endpoint_url": "https://www.ecrecord.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:13:07.698250Z, active then; latest item 2026-08-19T22:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists North Dakota / Emmons County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "albion-news",
+      "endpoint_url": "https://www.albionnewsonline.com/rss.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:24:36.429163Z, active then; latest item 2026-08-12T21:42:21Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Nebraska / Boone County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "alliance-times-herald",
+      "endpoint_url": "https://alliancetimes.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:34:53.799819Z, active then; latest item 2026-08-25T16:44:02Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Nebraska / Box Butte County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bow-times",
+      "endpoint_url": "https://thebowtimes.com/news/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:35:02.924720Z, active then; latest item 2026-08-17T17:27:16Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New Hampshire / Merrimack County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "concord-monitor",
+      "endpoint_url": "https://www.concordmonitor.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:16.055743Z, active then; latest item 2026-08-26T15:01:36Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New Hampshire / Merrimack County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "parsippany-focus",
+      "endpoint_url": "https://parsippanyfocus.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:35:18.668635Z, active then; latest item 2026-08-25T19:48:21Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New Jersey / Morris County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "essex-news-daily",
+      "endpoint_url": "https://essexnewsdaily.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:35:14.018025Z, active then; latest item 2026-08-22T14:00:31Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New Jersey / Union County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "mountain-view-telegraph",
+      "endpoint_url": "https://mvtelegraph.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:31.500622Z, active then; latest item 2026-08-21T08:17:25Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New Mexico / Torrance County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "rio-grande-sun",
+      "endpoint_url": "https://riograndesun.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:32.276633Z, active then; latest item 2026-08-24T14:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New Mexico / Rio Arriba County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "boulder-city-review",
+      "endpoint_url": "https://bouldercityreview.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:35:50.164523Z, active then; latest item 2026-08-21T00:01:44Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Nevada / Clark County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "ely-daily-times",
+      "endpoint_url": "https://elynews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:36.906566Z, active then; latest item 2026-08-25T22:33:54Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Nevada / White Pine County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "akron-bugle",
+      "endpoint_url": "https://akronbugle.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:39.446634Z, active then; latest item 2026-08-25T20:07:25Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New York / Erie County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "amsterdam-news",
+      "endpoint_url": "https://amsterdamnews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:02:36.897567Z, active then; latest item 2026-08-25T18:42:10Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists New York / New York County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "akron-com",
+      "endpoint_url": "https://www.akron.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:05.586163Z, active then; latest item 2026-08-25T13:56:55Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Ohio / Summit County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "beacon",
+      "endpoint_url": "https://www.thebeacon.net/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:03:32.617137Z, active then; latest item 2026-08-25T23:29:06Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Ohio / Ottawa County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "newkirk-herald-journal",
+      "endpoint_url": "https://www.newkirkherald.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:03:54.576511Z, active then; latest item 2026-08-20T02:21:42Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Oklahoma / Kay County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "oklahoma-gazette",
+      "endpoint_url": "https://www.okgazette.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:04:02.845053Z, active then; latest item 2026-08-23T16:40:54Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Oklahoma / Oklahoma County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "eugene-weekly",
+      "endpoint_url": "https://eugeneweekly.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:04:04.621312Z, active then; latest item 2026-08-26T00:57:53Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Oregon / Lane County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "rogue-river-press",
+      "endpoint_url": "https://www.rogueriverpress.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:04:19.531990Z, active then; latest item 2026-08-26T14:39:16Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Oregon / Jackson County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "fulton-county-news",
+      "endpoint_url": "https://www.fultoncountynews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:50.263950Z, active then; latest item 2026-08-21T14:15:06Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Pennsylvania / Fulton County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "observer-reporter",
+      "endpoint_url": "https://www.observer-reporter.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:52.050054Z, active then; latest item 2026-08-26T14:12:03Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Pennsylvania / Washington County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "jamestown-press",
+      "endpoint_url": "https://www.jamestownpress.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:56.960975Z, active then; latest item 2026-08-20T04:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Rhode Island / Newport County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "newport-this-week",
+      "endpoint_url": "https://www.newportthisweek.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:57.314354Z, active then; latest item 2026-08-25T17:23:13Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Rhode Island / Newport County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "berkeley-observer",
+      "endpoint_url": "https://berkeleyobserver.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:40:04.210313Z, active then; latest item 2026-08-20T23:20:56Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists South Carolina / Berkeley County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "charleston-city-paper",
+      "endpoint_url": "https://charlestoncitypaper.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:04:40.696642Z, active then; latest item 2026-08-26T13:24:17Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists South Carolina / Charleston County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "brookings-register",
+      "endpoint_url": "https://www.brookingsregister.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:04:58.576803Z, active then; latest item 2026-08-26T07:45:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists South Dakota / Brookings County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "faulk-county-record",
+      "endpoint_url": "https://www.faulkcountyrecord.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:04:53.094124Z, active then; latest item 2026-08-25T18:25:06Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists South Dakota / Faulk County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "bartlett-express",
+      "endpoint_url": "https://bartlett-express.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:05:01.324835Z, active then; latest item 2026-08-20T22:38:20Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Tennessee / Shelby County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "cannon-courier",
+      "endpoint_url": "https://www.cannoncourier.com/feeds",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:05:00.896774Z, active then; latest item 2026-08-25T12:42:03Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Tennessee / Cannon County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "texas-tribune",
+      "endpoint_url": "https://feeds.texastribune.org/feeds/main/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:05:43.178714Z, active then; latest item 2026-08-26T14:35:40Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Texas / Travis County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "brownwood-news",
+      "endpoint_url": "https://www.brownwoodnews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:05:22.210032Z, active then; latest item 2026-08-26T11:00:39Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Texas / Brown County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "box-elder-news-journal",
+      "endpoint_url": "https://www.benewsjournal.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:15:54.775166Z, active then; latest item 2026-08-26T10:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Utah / Box Elder County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "the-daily-utah-chronicle",
+      "endpoint_url": "https://dailyutahchronicle.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:42:28.262767Z, active then; latest item 2026-08-25T18:08:10Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Utah / Salt Lake County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "alexandria-times",
+      "endpoint_url": "https://alextimes.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:42:31.257156Z, active then; latest item 2026-08-20T18:07:39Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Virginia / Alexandria city as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "augusta-free-press",
+      "endpoint_url": "https://augustafreepress.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:42:33.140684Z, active then; latest item 2026-08-26T02:16:11Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Virginia / Waynesboro city as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "journal-opinion",
+      "endpoint_url": "https://jonews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:06:08.175137Z, active then; latest item 2026-08-25T19:20:26Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Vermont / Orange County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "seven-days",
+      "endpoint_url": "https://www.sevendaysvt.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:06:10.574540Z, active then; latest item 2026-08-26T14:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Vermont / Chittenden County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "seattle-times",
+      "endpoint_url": "https://www.seattletimes.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:06:15.312405Z, active then; latest item 2026-08-26T14:58:04Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Washington / King County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "waitsburg-times",
+      "endpoint_url": "https://www.waitsburgtimes.com/rss",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:38:44.443199Z, active then; latest item 2026-08-22T12:49:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Washington / Walla Walla County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "advance-titan",
+      "endpoint_url": "https://advancetitan.com/feed",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:06:16.910661Z, active then; latest item 2026-08-18T16:00:58Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Wisconsin / Winnebago County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "badger-herald",
+      "endpoint_url": "https://badgerherald.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T04:43:56.369350Z, active then; latest item 2026-08-25T20:25:26Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Wisconsin / Dane County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "calhoun-chronicle",
+      "endpoint_url": "https://calhounchronicle.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:06:56.969802Z, active then; latest item 2026-08-19T22:00:58Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists West Virginia / Calhoun County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "dominion-post",
+      "endpoint_url": "https://www.dominionpost.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:16:55.174336Z, active then; latest item 2026-08-26T15:13:36Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists West Virginia / Monongalia County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "green-river-star",
+      "endpoint_url": "https://www.greenriverstar.com/rss",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:39:00.367038Z, active then; latest item 2026-08-20T13:17:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Wyoming / Sweetwater County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    },
+    {
+      "slug": "sheridan-media",
+      "endpoint_url": "https://sheridanmedia.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/output/local_rags_rss.csv",
+      "additional_policy_urls": [
+        "https://github.com/jaytimm/local-rags-rss/blob/228e55f79de7f5caaf1d5d6aff0bb84815f3c3f2/R/feed-validation.R"
+      ],
+      "explanation": "Local Rags RSS third-party snapshot: 2026-08-26T15:07:04.780823Z, active then; latest item 2026-08-26T14:57:44Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Wyoming / Sheridan County as outlet location, not independently confirmed editorial footprint. No policy or credit determination. Manual review only."
+    }
+  ]
+}

@@ -386,6 +386,14 @@
           "last_success_at": "2026-12-12T15:22:48Z",
           "publication_frequency": "IRREGULAR",
           "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. The publisher reported local ownership by Isaiah Buse; visitor privacy does not establish rights."
+        },
+        {
+          "endpoint_url": "https://houstonherald.com/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Local Rags RSS historical feed candidate",
+          "verification_status": "PENDING",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Local Rags RSS third-party snapshot: 2026-08-26T15:00:56.142790Z, active then; latest item 2026-08-26T14:22:42Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Missouri / Texas County as outlet location, not independently confirmed editorial footprint. Scheduled commercial facts rights unresolved. Do not poll or enable from this record."
         }
       ],
       "categories": [
@@ -482,6 +490,14 @@
           "last_success_at": "2026-12-12T15:22:48Z",
           "publication_frequency": "IRREGULAR",
           "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Copyright notice does not answer narrow reuse. Publisher reported 2020 ownership shared with other Montana titles; not independent from shared content."
+        },
+        {
+          "endpoint_url": "https://bitterrootstar.com/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Local Rags RSS historical feed candidate",
+          "verification_status": "PENDING",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Local Rags RSS third-party snapshot: 2026-08-26T15:01:40.320502Z, active then; latest item 2026-08-25T21:13:14Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Montana / Ravalli County as outlet location, not independently confirmed editorial footprint. Scheduled commercial facts rights unresolved. Do not poll or enable from this record."
         }
       ],
       "categories": [

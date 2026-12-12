@@ -4,11 +4,11 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 358 |
+| Unique sources cataloged | 453 |
 | Endpoint-verified sources | 324 |
 | Commercially approved | 2 |
 | Conditionally approved | 54 |
-| Licensing review required | 267 |
+| Licensing review required | 362 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |

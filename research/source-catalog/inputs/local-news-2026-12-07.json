@@ -904,6 +904,14 @@
           "verification_status": "VERIFIED",
           "extraction_notes": "Publisher prohibits website content scraping; no exact override. No automated access, caching, corroboration or AI use unless separately cleared.",
           "publication_frequency": "IRREGULAR"
+        },
+        {
+          "endpoint_url": "https://www.iolaregister.com/feed",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Local Rags RSS historical feed candidate",
+          "verification_status": "PENDING",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Local Rags RSS third-party snapshot: 2026-08-26T15:10:35.705119Z, active then; latest item 2026-08-25T20:51:37Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Kansas / Allen County as outlet location, not independently confirmed editorial footprint. Scheduled commercial facts rights unresolved. Do not poll or enable from this record."
         }
       ],
       "categories": [

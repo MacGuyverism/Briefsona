@@ -1533,6 +1533,14 @@
           "retention_period_seconds": 0,
           "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Date attached to story listings. Excludes site header date. Other undated cards not included in freshness sample. Mixed listing section; kept exact dated story evidence rather than an estimated count. Production polling is not authorized by this probe.",
           "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://www.newportthisweek.com/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Local Rags RSS historical feed candidate",
+          "verification_status": "PENDING",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:57.314354Z, active then; latest item 2026-08-25T17:23:13Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Rhode Island / Newport County as outlet location, not independently confirmed editorial footprint. Scheduled commercial facts rights unresolved. Do not poll or enable from this record."
         }
       ],
       "categories": [
@@ -1667,6 +1675,14 @@
           "retention_period_seconds": 0,
           "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Date attached to front-page story listings. Excludes site header and event dates. Mixed listing section; kept exact dated story evidence rather than an estimated count. Production polling is not authorized by this probe.",
           "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://www.jamestownpress.com/feed/",
+          "endpoint_type": "RSS",
+          "endpoint_name": "Local Rags RSS historical feed candidate",
+          "verification_status": "PENDING",
+          "retention_period_seconds": 0,
+          "extraction_notes": "Local Rags RSS third-party snapshot: 2026-08-26T15:14:56.960975Z, active then; latest item 2026-08-20T04:00:00Z; validator accepted a response below HTTP 400, exact status not published. Not re-fetched by Briefsona. Directory lists Rhode Island / Newport County as outlet location, not independently confirmed editorial footprint. Scheduled commercial facts rights unresolved. Do not poll or enable from this record."
         }
       ],
       "categories": [

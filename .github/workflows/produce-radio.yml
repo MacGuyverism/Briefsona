@@ -3,12 +3,12 @@ on: workflow_dispatch
 permissions:
   contents: read
 jobs:
-  fed:
+  credit-sample:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Install FFmpeg
+      - name: Install station producer dependencies
         run: |
           if ! command -v ffmpeg || ! command -v ffprobe; then
             npm install --prefix "$RUNNER_TEMP/audio-tools" --no-audit --no-fund @ffmpeg-installer/linux-x64@4.1.0 @ffprobe-installer/linux-x64@5.2.0
@@ -17,25 +17,21 @@ jobs:
             ln -s "$RUNNER_TEMP/audio-tools/node_modules/@ffprobe-installer/linux-x64/ffprobe" "$RUNNER_TEMP/audio-bin/ffprobe"
             echo "$RUNNER_TEMP/audio-bin" >> "$GITHUB_PATH"
           fi
-      - run: python3 -m pip install -r requirements.txt
-      - name: Read the scoped fact from Supabase preview
-        env:
-          CATALOG_DATABASE_URL: ${{ secrets.BRIEFSONA_PREVIEW_CATALOG_DATABASE_URL }}
-        run: |
-          python3 -m pip install 'psycopg[binary]==3.3.9'
-          python3 tests/fed_preview_facts.py
-      - name: Generate scoped test edition
+          python3 -m pip install -r requirements.txt
+      - name: Render one credit sample
         env:
           RADIO_TEST_ONLY: '1'
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: PYTHONPATH=. python3 tests/fed_edition.py
+        run: PYTHONPATH=. python3 tests/retrosheet_credit_edition.py
+      - name: Encrypt the test edition
+        if: always()
+        run: |
+          tar -czf "$RUNNER_TEMP/edition.tar.gz" credit-test
+          openssl cms -encrypt -binary -aes-256-cbc -outform DER -in "$RUNNER_TEMP/edition.tar.gz" -out "$RUNNER_TEMP/edition.cms" tests/retrosheet_artifact_cert.pem
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fed-test-edition
-          path: |
-            build/*.mp3
-            build/*.json
-            build/script.txt
+          name: retrosheet-credit-test-encrypted
+          path: ${{ runner.temp }}/edition.cms
           if-no-files-found: error
           retention-days: 7

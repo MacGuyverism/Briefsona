@@ -1,0 +1,1650 @@
+{
+  "as_of": "2026-12-12T15:22:48Z",
+  "research_area": "Local newsroom footholds and count-only municipal APIs",
+  "priority": 1,
+  "next_action": "Find second independent local publishers and reportable transport, housing and public-meeting data by jurisdiction.",
+  "records": [
+    {
+      "source": {
+        "slug": "wakulla-sun",
+        "name": "The Wakulla Sun",
+        "publisher": "Hot Water Publishing",
+        "homepage_url": "https://thewakullasun.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://thewakullasun.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://thewakullasun.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Visitor privacy is not a retrieval or AI-use grant. Official January 2025 masthead names Hot Water Publishing."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-FL",
+          "region_name": "Florida",
+          "geographic_evidence_url": "https://thewakullasun.com/pdfs/e-editions/2022/TheWakullaSun-02-24-22.pdf#page=1",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Wakulla County"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://thewakullasun.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://thewakullasun.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://thewakullasun.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://thewakullasun.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://thewakullasun.com/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://thewakullasun.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://thewakullasun.com/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://thewakullasun.com/pdfs/e-editions/2022/TheWakullaSun-02-24-22.pdf#page=1",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://thewakullasun.com/",
+          "evidence_url": "https://thewakullasun.com/unused/privacy-policy/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Visitor privacy is not a retrieval or AI-use grant. Official January 2025 masthead names Hot Water Publishing.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "mountain-advocate",
+        "name": "The Mountain Advocate",
+        "publisher": "Mountain Advocate Media Inc.",
+        "homepage_url": "https://www.mountainadvocate.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.mountainadvocate.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.mountainadvocate.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Contributor/posting terms do not grant commercial machine reading."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-KY",
+          "region_name": "Kentucky",
+          "geographic_evidence_url": "https://kypublicnotices.newzgroup.com/KYLegals/2026/70105-2026-02-18_1001.pdf#page=1",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Knox County"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.mountainadvocate.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.mountainadvocate.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.mountainadvocate.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.mountainadvocate.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.mountainadvocate.com/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.mountainadvocate.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://www.mountainadvocate.com/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://kypublicnotices.newzgroup.com/KYLegals/2026/70105-2026-02-18_1001.pdf#page=1",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.mountainadvocate.com/",
+          "evidence_url": "https://www.mountainadvocate.com/tos/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Contributor/posting terms do not grant commercial machine reading.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "chestertown-spy",
+        "name": "The Chestertown Spy",
+        "publisher": "Spy Community Media Fund",
+        "homepage_url": "https://chestertownspy.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://chestertownspy.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://chestertownspy.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. No exact automation rights found. Sister Spy publications cannot independently corroborate shared coverage."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MD",
+          "region_name": "Maryland",
+          "geographic_evidence_url": "https://chestertownspy.org/2026/11/03/211531/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Kent County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MD",
+          "region_name": "Maryland",
+          "geographic_evidence_url": "https://chestertownspy.org/2026/11/03/211531/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Chestertown"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://chestertownspy.org/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://chestertownspy.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://chestertownspy.org/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://chestertownspy.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://chestertownspy.org/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://chestertownspy.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-12"
+        },
+        {
+          "endpoint_url": "https://chestertownspy.org/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://chestertownspy.org/2026/11/03/211531/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://chestertownspy.org/",
+          "evidence_url": "https://spycommunitymediafund.org/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "No exact automation rights found. Sister Spy publications cannot independently corroborate shared coverage.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "wtip-cook-county",
+        "name": "WTIP North Shore Community Radio",
+        "publisher": "Cook County Community Radio",
+        "homepage_url": "https://wtip.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://wtip.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://wtip.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Local broadcast footprint is not a geographic radius. No documented commercial retrieval or AI grant."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MN",
+          "region_name": "Minnesota",
+          "geographic_evidence_url": "https://wtip.org/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Cook County"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://wtip.org/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://wtip.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://wtip.org/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://wtip.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://wtip.org/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://wtip.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-11"
+        },
+        {
+          "endpoint_url": "https://wtip.org/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://wtip.org/about-us/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://wtip.org/",
+          "evidence_url": "https://wtip.org/about-us/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Local broadcast footprint is not a geographic radius. No documented commercial retrieval or AI grant.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "houston-herald",
+        "name": "Houston Herald",
+        "publisher": "Houston Herald",
+        "homepage_url": "https://houstonherald.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://houstonherald.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://houstonherald.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. The publisher reported local ownership by Isaiah Buse; visitor privacy does not establish rights."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MO",
+          "region_name": "Missouri",
+          "geographic_evidence_url": "https://houstonherald.com/texas-county/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Texas County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-MO",
+          "region_name": "Missouri",
+          "geographic_evidence_url": "https://houstonherald.com/texas-county/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Houston"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://houstonherald.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://houstonherald.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://houstonherald.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://houstonherald.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://houstonherald.com/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://houstonherald.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-11"
+        },
+        {
+          "endpoint_url": "https://houstonherald.com/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://houstonherald.com/texas-county/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://houstonherald.com/",
+          "evidence_url": "https://houstonherald.com/privacy-policy/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "The publisher reported local ownership by Isaiah Buse; visitor privacy does not establish rights.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "bitterroot-star",
+        "name": "Bitterroot Star",
+        "publisher": "Bitterroot Star",
+        "homepage_url": "https://bitterrootstar.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://bitterrootstar.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://bitterrootstar.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Copyright notice does not answer narrow reuse. Publisher reported 2020 ownership shared with other Montana titles; not independent from shared content."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MT",
+          "region_name": "Montana",
+          "geographic_evidence_url": "https://bitterrootstar.com/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Stevensville"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://bitterrootstar.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://bitterrootstar.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://bitterrootstar.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://bitterrootstar.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://bitterrootstar.com/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://bitterrootstar.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-08"
+        },
+        {
+          "endpoint_url": "https://bitterrootstar.com/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://bitterrootstar.com/about/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://bitterrootstar.com/",
+          "evidence_url": "https://bitterrootstar.com/about/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Copyright notice does not answer narrow reuse. Publisher reported 2020 ownership shared with other Montana titles; not independent from shared content.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "silver-city-daily-press",
+        "name": "Silver City Daily Press",
+        "publisher": "Silver City Independent Publishing Company LLC",
+        "homepage_url": "https://www.scdailypress.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.scdailypress.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.scdailypress.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Separate media submission release does not grant reader use or automated intake."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NM",
+          "region_name": "New Mexico",
+          "geographic_evidence_url": "https://www.scdailypress.com/about-us/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Grant County"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.scdailypress.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.scdailypress.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.scdailypress.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.scdailypress.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.scdailypress.com/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.scdailypress.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-11"
+        },
+        {
+          "endpoint_url": "https://www.scdailypress.com/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.scdailypress.com/about-us/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.scdailypress.com/",
+          "evidence_url": "https://www.scdailypress.com/copyright-release/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Separate media submission release does not grant reader use or automated intake.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "the-51st",
+        "name": "The 51st",
+        "publisher": "The 51st",
+        "homepage_url": "https://51st.news/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://51st.news/latest/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://51st.news/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Worker-led independent nonprofit. Privacy notice is not a grant to repeatedly collect, retain or process material commercially."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-DC",
+          "region_name": "District of Columbia",
+          "geographic_evidence_url": "https://51st.news/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Washington"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://51st.news/latest/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://51st.news/latest/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://51st.news/latest/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://51st.news/latest/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://51st.news/latest/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://51st.news/latest/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://51st.news/latest/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://51st.news/about/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://51st.news/latest/",
+          "evidence_url": "https://51st.news/privacy-policy/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Worker-led independent nonprofit. Privacy notice is not a grant to repeatedly collect, retain or process material commercially.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "b-square-bulletin",
+        "name": "The B Square Bulletin",
+        "publisher": "The B Square Bulletin",
+        "homepage_url": "https://bsquarebulletin.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://bsquarebulletin.com/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://bsquarebulletin.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Independent publisher/editor Dave Askins. Conditional original article republication rules do not clear auto intake, retention or AI."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IN",
+          "region_name": "Indiana",
+          "geographic_evidence_url": "https://bsquarebulletin.com/author/dave/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Monroe County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IN",
+          "region_name": "Indiana",
+          "geographic_evidence_url": "https://bsquarebulletin.com/author/dave/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Bloomington"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://bsquarebulletin.com/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://bsquarebulletin.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://bsquarebulletin.com/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://bsquarebulletin.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://bsquarebulletin.com/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://bsquarebulletin.com/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-11"
+        },
+        {
+          "endpoint_url": "https://bsquarebulletin.com/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://bsquarebulletin.com/author/dave/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://bsquarebulletin.com/",
+          "evidence_url": "https://bsquarebulletin.com/republishing-guidelines/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Independent publisher/editor Dave Askins. Conditional original article republication rules do not clear auto intake, retention or AI.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "jersey-bee",
+        "name": "The Jersey Bee",
+        "publisher": "The Jersey Bee",
+        "homepage_url": "https://jerseybee.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://jerseybee.org/newsfeed/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://jerseybee.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Terms 17–18 limit document use to private noncommercial purposes and restrict collecting, caching and aggregation absent written consent. No exception for this listing."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NJ",
+          "region_name": "New Jersey",
+          "geographic_evidence_url": "https://jerseybee.org/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Bloomfield"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-NJ",
+          "region_name": "New Jersey",
+          "geographic_evidence_url": "https://jerseybee.org/about/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "East Orange"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://jerseybee.org/newsfeed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://jerseybee.org/newsfeed/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://jerseybee.org/newsfeed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://jerseybee.org/newsfeed/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://jerseybee.org/newsfeed/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://jerseybee.org/newsfeed/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-09"
+        },
+        {
+          "endpoint_url": "https://jerseybee.org/newsfeed/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://jerseybee.org/about/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://jerseybee.org/newsfeed/",
+          "evidence_url": "https://jerseybee.org/terms-of-use-and-payment-policy/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "Terms 17–18 limit document use to private noncommercial purposes and restrict collecting, caching and aggregation absent written consent. No exception for this listing.",
+          "ai_processing_allowed": "UNKNOWN",
+          "automated_access_allowed": "NO",
+          "commercial_use_allowed": "NO",
+          "caching_allowed": "NO"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "statecollege-com",
+        "name": "StateCollege.com",
+        "publisher": "StateCollege.com",
+        "homepage_url": "https://www.statecollege.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.statecollege.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Privately owned according to editorial policy. Exclude shared Centre County Gazette items from independent corroboration. No exact rights found."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-PA",
+          "region_name": "Pennsylvania",
+          "geographic_evidence_url": "https://www.statecollege.com/news-and-editorial-policies/",
+          "confidence_level": "HIGH",
+          "coverage_type": "COUNTY",
+          "county_name": "Centre County"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-PA",
+          "region_name": "Pennsylvania",
+          "geographic_evidence_url": "https://www.statecollege.com/news-and-editorial-policies/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "State College"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.statecollege.com/articles/local-news/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.statecollege.com/articles/local-news/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.statecollege.com/articles/local-news/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-11"
+        },
+        {
+          "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.statecollege.com/news-and-editorial-policies/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+          "evidence_url": "https://www.statecollege.com/privacy-policy/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Privately owned according to editorial policy. Exclude shared Centre County Gazette items from independent corroboration. No exact rights found.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "san-antonio-report",
+        "name": "San Antonio Report",
+        "publisher": "San Antonio Report",
+        "homepage_url": "https://sanantonioreport.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://sanantonioreport.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://sanantonioreport.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Independent nonprofit. Site terms restrict personal/noncommercial use and server copies; article rights not a substitute for exact facts-only permission. Do not poll or cache under the documented scope."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-TX",
+          "region_name": "Texas",
+          "geographic_evidence_url": "https://sanantonioreport.org/about-us-3/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "San Antonio"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://sanantonioreport.org/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://sanantonioreport.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://sanantonioreport.org/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://sanantonioreport.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://sanantonioreport.org/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://sanantonioreport.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-10"
+        },
+        {
+          "endpoint_url": "https://sanantonioreport.org/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://sanantonioreport.org/about-us-3/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://sanantonioreport.org/",
+          "evidence_url": "https://sanantonioreport.org/terms-of-service/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Independent nonprofit. Site terms restrict personal/noncommercial use and server copies; article rights not a substitute for exact facts-only permission. Do not poll or cache under the documented scope.",
+          "ai_processing_allowed": "UNKNOWN",
+          "caching_allowed": "NO"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "record-north-shore",
+        "name": "The Record North Shore",
+        "publisher": "The Record Community News Group",
+        "homepage_url": "https://www.therecordnorthshore.org/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.therecordnorthshore.org/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://www.therecordnorthshore.org/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. Independent nonprofit. Privacy notice does not grant rights to collect or retain article bodies."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Glencoe"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Highland Park"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Highwood"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Kenilworth"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Northfield"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Skokie"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Wilmette"
+        },
+        {
+          "country_code": "US",
+          "region_code": "US-IL",
+          "region_name": "Illinois",
+          "geographic_evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Winnetka"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.therecordnorthshore.org/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://www.therecordnorthshore.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.therecordnorthshore.org/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://www.therecordnorthshore.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://www.therecordnorthshore.org/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://www.therecordnorthshore.org/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-07"
+        },
+        {
+          "endpoint_url": "https://www.therecordnorthshore.org/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://www.therecordnorthshore.org/faq/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.therecordnorthshore.org/",
+          "evidence_url": "https://www.therecordnorthshore.org/privacy-policy/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Independent nonprofit. Privacy notice does not grant rights to collect or retain article bodies.",
+          "ai_processing_allowed": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "bushwick-daily",
+        "name": "Bushwick Daily",
+        "publisher": "Brooklyn New Media LLC",
+        "homepage_url": "https://bushwickdaily.com/",
+        "source_class": "NEWS",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "PROHIBITED",
+        "verification_status": "VERIFIED",
+        "description": "Local newsroom and public dated reporting index."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://bushwickdaily.com/2026/12/",
+          "endpoint_type": "HTML",
+          "endpoint_name": "Public newsroom listing",
+          "documentation_url": "https://bushwickdaily.com/",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:22:48Z",
+          "last_success_at": "2026-12-12T15:22:48Z",
+          "publication_frequency": "IRREGULAR",
+          "extraction_notes": "Human-readable public listing only; machine polling not tested or permitted by this review. December archive only; original coverage verified for Bushwick in Brooklyn, not all NYC. Terms 17–18 restrict automated harvesting, caching and aggregation; no permission for commercial intake."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-NY",
+          "region_name": "New York",
+          "geographic_evidence_url": "https://bushwickdaily.com/press/memberships/",
+          "confidence_level": "HIGH",
+          "coverage_type": "MUNICIPALITY",
+          "municipality_name": "Bushwick",
+          "notes": "Neighborhood in Brooklyn, New York City only. Do not expand to the borough or city at large."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://bushwickdaily.com/2026/12/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://bushwickdaily.com/2026/12/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://bushwickdaily.com/2026/12/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://bushwickdaily.com/2026/12/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred."
+        },
+        {
+          "endpoint_url": "https://bushwickdaily.com/2026/12/",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://bushwickdaily.com/2026/12/",
+          "notes": "Publisher-rendered human observation; no machine HTTP response, feed test or automated access inferred.",
+          "newest_item_date": "2026-12-08"
+        },
+        {
+          "endpoint_url": "https://bushwickdaily.com/2026/12/",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://bushwickdaily.com/press/memberships/",
+          "notes": "Documented locality only. No estimate of editorial radius or statewide reach."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://bushwickdaily.com/2026/12/",
+          "evidence_url": "https://bushwickdaily.com/terms-of-use/",
+          "document_title": "Publisher policy or official documentation",
+          "review_conclusion": "PROHIBITED",
+          "review_notes": "December archive only; original coverage verified for Bushwick in Brooklyn, not all NYC. Terms 17–18 restrict automated harvesting, caching and aggregation; no permission for commercial intake.",
+          "ai_processing_allowed": "UNKNOWN",
+          "automated_access_allowed": "NO",
+          "commercial_use_allowed": "NO",
+          "caching_allowed": "NO"
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "national-labor-relations-board",
+        "name": "National Labor Relations Board",
+        "publisher": "U.S. National Labor Relations Board",
+        "homepage_url": "https://www.nlrb.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "REVIEW_REQUIRED",
+        "verification_status": "VERIFIED",
+        "description": "Official federal labor agency press releases, with irregular publication."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "endpoint_type": "RSS",
+          "endpoint_name": "NLRB press releases RSS",
+          "documentation_url": "https://www.nlrb.gov/resources/rss-feeds",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:20:43Z",
+          "last_success_at": "2026-12-12T15:20:43Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": true,
+          "refresh_interval_seconds": 86400,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official RSS directory explicitly advertises exact structured subscriptions and site policy requests non-peak bulk fetches. Ten usable items were parsed; newest observed agency item Nov 23, 2026, though HTTP Last-Modified was Dec 12. Separate commercial normalized-fact AI terms and treatment of third-party content not established. Do not infer a current daily bulletin or reuse titles, descriptions, or names of individuals."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "business-news",
+          "relevance_score": 95,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.nlrb.gov/about-nlrb/who-we-are",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "checked_at": "2026-12-12T15:20:43Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-11-23",
+          "evidence_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "notes": "Official RSS directory explicitly advertises exact structured subscriptions and site policy requests non-peak bulk fetches. Ten usable items were parsed; newest observed agency item Nov 23, 2026, though HTTP Last-Modified was Dec 12. Separate commercial normalized-fact AI terms and treatment of third-party content not established. Do not infer a current daily bulletin or reuse titles, descriptions, or names of individuals."
+        },
+        {
+          "endpoint_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "checked_at": "2026-12-12T15:20:43Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-11-23",
+          "evidence_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "notes": "Official RSS directory explicitly advertises exact structured subscriptions and site policy requests non-peak bulk fetches. Ten usable items were parsed; newest observed agency item Nov 23, 2026, though HTTP Last-Modified was Dec 12. Separate commercial normalized-fact AI terms and treatment of third-party content not established. Do not infer a current daily bulletin or reuse titles, descriptions, or names of individuals."
+        },
+        {
+          "endpoint_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "checked_at": "2026-12-12T15:20:43Z",
+          "check_type": "FRESHNESS",
+          "result": "INCONCLUSIVE",
+          "http_status": 200,
+          "sample_item_count": 10,
+          "newest_item_date": "2026-11-23",
+          "evidence_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "notes": "Official RSS directory explicitly advertises exact structured subscriptions and site policy requests non-peak bulk fetches. Ten usable items were parsed; newest observed agency item Nov 23, 2026, though HTTP Last-Modified was Dec 12. Separate commercial normalized-fact AI terms and treatment of third-party content not established. Do not infer a current daily bulletin or reuse titles, descriptions, or names of individuals."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+          "evidence_url": "https://www.nlrb.gov/guidance/fillable-forms/policies",
+          "document_title": "NLRB site policies",
+          "review_conclusion": "REVIEW_REQUIRED",
+          "review_notes": "Official RSS directory explicitly advertises exact structured subscriptions and site policy requests non-peak bulk fetches. Ten usable items were parsed; newest observed agency item Nov 23, 2026, though HTTP Last-Modified was Dec 12. Separate commercial normalized-fact AI terms and treatment of third-party content not established. Do not infer a current daily bulletin or reuse titles, descriptions, or names of individuals."
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "dc-department-of-transportation",
+        "name": "District Department of Transportation",
+        "publisher": "District Department of Transportation",
+        "homepage_url": "https://ddot.dc.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Municipal open-data publisher; exact count-only query documented."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Bike Lane Projects count only",
+          "documentation_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:21:12Z",
+          "last_success_at": "2026-12-12T15:21:12Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-DC",
+          "region_name": "District of Columbia",
+          "municipality_name": "Washington",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://catalog.data.gov/dataset/bike-lane-projects",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design.",
+          "http_status": 200,
+          "sample_item_count": 1
+        },
+        {
+          "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design.",
+          "http_status": 200,
+          "sample_item_count": 1
+        },
+        {
+          "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://catalog.data.gov/dataset/bike-lane-projects",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design."
+        },
+        {
+          "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://catalog.data.gov/dataset/bike-lane-projects",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "evidence_url": "https://catalog.data.gov/dataset/bike-lane-projects",
+          "document_title": "Bike Lane Projects dataset metadata and license",
+          "license_name": "CC BY 4.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: District Department of Transportation, Open Data DC, Bike Lane Projects (CC BY 4.0). Link the dataset and license; disclose that Briefsona is reporting an aggregate count.",
+          "maximum_retention_seconds": 0,
+          "restrictions": "Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Do not retrieve the row-level data or reproduce original wording.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design. Inference: public open-data terms cover processing the numeric count for attributed original reporting; no dedicated AI license is claimed. Only the aggregate integer, dataset identity and dates may reach the model. No training, vendor reuse, raw logging, geometry, personal data or collection beyond this exact query."
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "baltimore-housing-community-development",
+        "name": "Baltimore City Department of Housing & Community Development",
+        "publisher": "Baltimore City Department of Housing & Community Development",
+        "homepage_url": "https://dhcd.baltimorecity.gov/",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "LOCAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "description": "Municipal open-data publisher; exact count-only query documented."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "endpoint_type": "REST_API",
+          "endpoint_name": "Vacant Building Rehabs count only",
+          "documentation_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-12T15:21:12Z",
+          "last_success_at": "2026-12-12T15:21:12Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "supports_etag": true,
+          "supports_last_modified": false,
+          "refresh_interval_seconds": 604800,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design."
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "local-news",
+          "relevance_score": 85,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "region_code": "US-MD",
+          "region_name": "Maryland",
+          "municipality_name": "Baltimore",
+          "coverage_type": "MUNICIPALITY",
+          "geographic_evidence_url": "https://catalog.data.gov/dataset/vacant-building-rehabs",
+          "confidence_level": "HIGH"
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "evidence_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design.",
+          "http_status": 200,
+          "sample_item_count": 1
+        },
+        {
+          "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "evidence_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design.",
+          "http_status": 200,
+          "sample_item_count": 1
+        },
+        {
+          "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "evidence_url": "https://catalog.data.gov/dataset/vacant-building-rehabs",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design."
+        },
+        {
+          "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "checked_at": "2026-12-12T15:21:12Z",
+          "check_type": "GEOGRAPHIC_COVERAGE",
+          "result": "PASSED",
+          "evidence_url": "https://catalog.data.gov/dataset/vacant-building-rehabs",
+          "notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+          "evidence_url": "https://catalog.data.gov/dataset/vacant-building-rehabs",
+          "document_title": "Vacant Building Rehabs dataset metadata and license",
+          "license_name": "CC BY 3.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Source: Baltimore City Department of Housing & Community Development, Open Baltimore, Vacant Building Rehabs (CC BY 3.0). Link the dataset and license; disclose that Briefsona is reporting an aggregate count.",
+          "maximum_retention_seconds": 0,
+          "restrictions": "Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Do not retrieve the row-level data or reproduce original wording.",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design. Inference: public open-data terms cover processing the numeric count for attributed original reporting; no dedicated AI license is claimed. Only the aggregate integer, dataset identity and dates may reach the model. No training, vendor reuse, raw logging, geometry, personal data or collection beyond this exact query."
+        }
+      ]
+    }
+  ]
+}

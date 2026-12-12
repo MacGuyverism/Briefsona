@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-12T15:22:48Z",
+  "reviews": [
+    {
+      "slug": "dc-department-of-transportation",
+      "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+      "status": "AVAILABLE",
+      "policy_url": "https://catalog.data.gov/dataset/bike-lane-projects",
+      "supporting_urls": [
+        "https://dc.gov/page/terms-and-conditions-use-district-data",
+        "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://bikelanes.ddot.dc.gov/"
+      ],
+      "scope": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design. Inference: public open-data terms cover processing the numeric count for attributed original reporting; no dedicated AI license is claimed. Only the aggregate integer, dataset identity and dates may reach the model. No training, vendor reuse, raw logging, geometry, personal data or collection beyond this exact query.",
+      "minimum_refresh_seconds": 604800,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: District Department of Transportation, Open Data DC, Bike Lane Projects (CC BY 4.0). Link the dataset and license; disclose that Briefsona is reporting an aggregate count."
+    },
+    {
+      "slug": "baltimore-housing-community-development",
+      "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+      "status": "AVAILABLE",
+      "policy_url": "https://catalog.data.gov/dataset/vacant-building-rehabs",
+      "supporting_urls": [
+        "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8",
+        "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2",
+        "https://creativecommons.org/licenses/by/3.0/",
+        "https://data.baltimorecity.gov/datasets/4db6d1e54e714a3e8125990a09d4623d_2"
+      ],
+      "scope": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design. Inference: public open-data terms cover processing the numeric count for attributed original reporting; no dedicated AI license is claimed. Only the aggregate integer, dataset identity and dates may reach the model. No training, vendor reuse, raw logging, geometry, personal data or collection beyond this exact query.",
+      "minimum_refresh_seconds": 604800,
+      "raw_content_retention_limit_seconds": 0,
+      "attribution_text": "Source: Baltimore City Department of Housing & Community Development, Open Baltimore, Vacant Building Rehabs (CC BY 3.0). Link the dataset and license; disclose that Briefsona is reporting an aggregate count."
+    }
+  ]
+}

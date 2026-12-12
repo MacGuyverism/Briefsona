@@ -1,0 +1,176 @@
+{
+  "as_of": "2026-12-12T15:22:48Z",
+  "scopes": [
+    {
+      "slug": "wakulla-sun",
+      "endpoint_url": "https://thewakullasun.com/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://thewakullasun.com/unused/privacy-policy/",
+      "route_evidence_url": "https://thewakullasun.com/",
+      "explanation": "Visitor privacy is not a retrieval or AI-use grant. Official January 2025 masthead names Hot Water Publishing. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "mountain-advocate",
+      "endpoint_url": "https://www.mountainadvocate.com/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.mountainadvocate.com/tos/",
+      "route_evidence_url": "https://www.mountainadvocate.com/",
+      "explanation": "Contributor/posting terms do not grant commercial machine reading. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "chestertown-spy",
+      "endpoint_url": "https://chestertownspy.org/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://spycommunitymediafund.org/",
+      "route_evidence_url": "https://chestertownspy.org/",
+      "explanation": "No exact automation rights found. Sister Spy publications cannot independently corroborate shared coverage. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "wtip-cook-county",
+      "endpoint_url": "https://wtip.org/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://wtip.org/about-us/",
+      "route_evidence_url": "https://wtip.org/",
+      "explanation": "Local broadcast footprint is not a geographic radius. No documented commercial retrieval or AI grant. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "houston-herald",
+      "endpoint_url": "https://houstonherald.com/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://houstonherald.com/privacy-policy/",
+      "route_evidence_url": "https://houstonherald.com/",
+      "explanation": "The publisher reported local ownership by Isaiah Buse; visitor privacy does not establish rights. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "bitterroot-star",
+      "endpoint_url": "https://bitterrootstar.com/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://bitterrootstar.com/about/",
+      "route_evidence_url": "https://bitterrootstar.com/",
+      "explanation": "Copyright notice does not answer narrow reuse. Publisher reported 2020 ownership shared with other Montana titles; not independent from shared content. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "silver-city-daily-press",
+      "endpoint_url": "https://www.scdailypress.com/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.scdailypress.com/copyright-release/",
+      "route_evidence_url": "https://www.scdailypress.com/",
+      "explanation": "Separate media submission release does not grant reader use or automated intake. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "the-51st",
+      "endpoint_url": "https://51st.news/latest/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://51st.news/privacy-policy/",
+      "route_evidence_url": "https://51st.news/latest/",
+      "explanation": "Worker-led independent nonprofit. Privacy notice is not a grant to repeatedly collect, retain or process material commercially. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "b-square-bulletin",
+      "endpoint_url": "https://bsquarebulletin.com/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://bsquarebulletin.com/republishing-guidelines/",
+      "route_evidence_url": "https://bsquarebulletin.com/",
+      "explanation": "Independent publisher/editor Dave Askins. Conditional original article republication rules do not clear auto intake, retention or AI. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "jersey-bee",
+      "endpoint_url": "https://jerseybee.org/newsfeed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://jerseybee.org/terms-of-use-and-payment-policy/",
+      "route_evidence_url": "https://jerseybee.org/newsfeed/",
+      "explanation": "Terms 17–18 limit document use to private noncommercial purposes and restrict collecting, caching and aggregation absent written consent. No exception for this listing. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "statecollege-com",
+      "endpoint_url": "https://www.statecollege.com/articles/local-news/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.statecollege.com/privacy-policy/",
+      "route_evidence_url": "https://www.statecollege.com/articles/local-news/",
+      "explanation": "Privately owned according to editorial policy. Exclude shared Centre County Gazette items from independent corroboration. No exact rights found. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "san-antonio-report",
+      "endpoint_url": "https://sanantonioreport.org/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://sanantonioreport.org/terms-of-service/",
+      "route_evidence_url": "https://sanantonioreport.org/",
+      "explanation": "Independent nonprofit. Site terms restrict personal/noncommercial use and server copies; article rights not a substitute for exact facts-only permission. Do not poll or cache under the documented scope. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "record-north-shore",
+      "endpoint_url": "https://www.therecordnorthshore.org/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.therecordnorthshore.org/privacy-policy/",
+      "route_evidence_url": "https://www.therecordnorthshore.org/",
+      "explanation": "Independent nonprofit. Privacy notice does not grant rights to collect or retain article bodies. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "bushwick-daily",
+      "endpoint_url": "https://bushwickdaily.com/2026/12/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://bushwickdaily.com/terms-of-use/",
+      "route_evidence_url": "https://bushwickdaily.com/2026/12/",
+      "explanation": "December archive only; original coverage verified for Bushwick in Brooklyn, not all NYC. Terms 17–18 restrict automated harvesting, caching and aggregation; no permission for commercial intake. No authorized automated corroboration or AI intake."
+    },
+    {
+      "slug": "national-labor-relations-board",
+      "endpoint_url": "https://www.nlrb.gov/rss/rssPressReleases.xml",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "site_policy_url": "https://www.nlrb.gov/guidance/fillable-forms/policies",
+      "route_evidence_url": "https://www.nlrb.gov/resources/rss-feeds",
+      "explanation": "Official RSS directory explicitly advertises exact structured subscriptions and site policy requests non-peak bulk fetches. Ten usable items were parsed; newest observed agency item Nov 23, 2026, though HTTP Last-Modified was Dec 12. Separate commercial normalized-fact AI terms and treatment of third-party content not established. Do not infer a current daily bulletin or reuse titles, descriptions, or names of individuals."
+    },
+    {
+      "slug": "dc-department-of-transportation",
+      "endpoint_url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://dc.gov/page/terms-and-conditions-use-district-data",
+      "route_evidence_url": "https://catalog.data.gov/dataset/bike-lane-projects",
+      "additional_policy_urls": [
+        "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://bikelanes.ddot.dc.gov/"
+      ],
+      "explanation": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 4.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 497 at check; underlying catalog metadata last updated 2026-12-08. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design.",
+      "permitted_facts": "Aggregate feature count only, with source and as-of date. Dataset feature count only, not unique, active, completed or necessarily comprehensive projects. Check official DDOT project status for any related change.",
+      "corroboration_code": "RECORD",
+      "credit_text": "Source: District Department of Transportation, Open Data DC, Bike Lane Projects (CC BY 4.0). Link the dataset and license; disclose that Briefsona is reporting an aggregate count.",
+      "ai_conditions": "Inference: public open-data terms cover processing the numeric count for attributed original reporting; no dedicated AI license is claimed. Only the aggregate integer, dataset identity and dates may reach the model. No training, vendor reuse, raw logging, geometry, personal data or collection beyond this exact query."
+    },
+    {
+      "slug": "baltimore-housing-community-development",
+      "endpoint_url": "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json",
+      "lane": "FACTS",
+      "decision": "ALLOW_SCOPED",
+      "site_policy_url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/code/1/9-8",
+      "route_evidence_url": "https://catalog.data.gov/dataset/vacant-building-rehabs",
+      "additional_policy_urls": [
+        "https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2",
+        "https://creativecommons.org/licenses/by/3.0/",
+        "https://data.baltimorecity.gov/datasets/4db6d1e54e714a3e8125990a09d4623d_2"
+      ],
+      "explanation": "Official municipal catalog lists this exact GIS layer and publishes it under CC BY 3.0; the municipal ArcGIS layer documents machine queries. HTTP 200, anonymous exact count-only response 13273 at check; underlying catalog metadata last updated 2026-12-02. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim. Query once a week or slower, respect origin headers/limits, and honor errors without repeated attempts. No raw response retention by design.",
+      "permitted_facts": "Aggregate feature count only, with source and as-of date. Dataset feature count only, not current vacancies, unique buildings, or confirmed cumulative completed rehabs. Compare dataset definitions and official agency reports before any trend claim.",
+      "corroboration_code": "RECORD",
+      "credit_text": "Source: Baltimore City Department of Housing & Community Development, Open Baltimore, Vacant Building Rehabs (CC BY 3.0). Link the dataset and license; disclose that Briefsona is reporting an aggregate count.",
+      "ai_conditions": "Inference: public open-data terms cover processing the numeric count for attributed original reporting; no dedicated AI license is claimed. Only the aggregate integer, dataset identity and dates may reach the model. No training, vendor reuse, raw logging, geometry, personal data or collection beyond this exact query."
+    }
+  ]
+}

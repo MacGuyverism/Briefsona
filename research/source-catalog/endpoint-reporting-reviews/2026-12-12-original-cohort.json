@@ -1,0 +1,73 @@
+{
+  "as_of": "2026-12-12T15:22:48Z",
+  "scopes": [
+    {
+      "slug": "newport-buzz",
+      "endpoint_url": "https://thenewportbuzz.com/feed",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://thenewportbuzz.com/about",
+      "explanation": "Privacy addresses visitor data, not commercial machine use. Robots hints allow search and reference by some clients but do not grant Briefsona commercial AI input, retention or corroboration. No re-fetch of RSS.",
+      "site_policy_url": "https://thenewportbuzz.com/privacy",
+      "additional_policy_urls": [
+        "https://thenewportbuzz.com/robots.txt"
+      ]
+    },
+    {
+      "slug": "rhode-island-monthly",
+      "endpoint_url": "https://www.rimonthly.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://www.rimonthly.com/privacy-policy/",
+      "explanation": "Privacy and take-down procedures give no grant. robots.txt disallows multiple named AI/search crawlers, not a blanket prohibition on all clients, and public RSS is not commercial AI permission. Do not traverse subscriber-only digital edition.",
+      "site_policy_url": "https://www.rimonthly.com/dmca-policy/",
+      "additional_policy_urls": [
+        "https://www.rimonthly.com/robots.txt"
+      ]
+    },
+    {
+      "slug": "the-cowl",
+      "endpoint_url": "https://www.thecowl.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://www.thecowl.com/about-us/",
+      "explanation": "Student-run publication. Visitor privacy and separate archive terms do not settle the commercial feed. A permissive generic path in robots is not a commercial grant.",
+      "site_policy_url": "https://www.thecowl.com/about-us/privacy-policy/",
+      "additional_policy_urls": [
+        "https://www.thecowl.com/robots.txt"
+      ]
+    },
+    {
+      "slug": "the-local-insider",
+      "endpoint_url": "https://thelocalinsidernews.com/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://thelocalinsidernews.com/",
+      "explanation": "Current public publisher listing, no applicable commercial feed terms found. Rhode Island Current syndication is not independent corroboration. Generic robots rules do not settle commercial ingestion.",
+      "additional_policy_urls": [
+        "https://thelocalinsidernews.com/robots.txt"
+      ]
+    },
+    {
+      "slug": "the-providence-eye",
+      "endpoint_url": "https://pvdeye.org/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://pvdeye.org/policies/",
+      "explanation": "Publisher terms limit download to personal noncommercial transitory viewing and prohibit direct commercial use; no exact feed exception. Block machine access, AI, raw retention and corroboration. Independently sourced facts are outside this route.",
+      "site_policy_url": "https://pvdeye.org/privacy-policy/"
+    },
+    {
+      "slug": "international-brotherhood-of-teamsters",
+      "endpoint_url": "https://teamster.org/feed/",
+      "lane": "FACTS",
+      "decision": "REVIEW_AUTOMATION",
+      "route_evidence_url": "https://teamster.org/newsroom/",
+      "explanation": "Current official newsroom has dated Dec 11 releases; exact RSS remains historically verified but was not re-polled. No published permission found for commercial fact collection, raw retention, AI analysis or corroboration via the exact feed. Union claims must be attributed and separately checked.",
+      "site_policy_url": "https://teamster.org/privacy-policy/",
+      "additional_policy_urls": [
+        "https://teamster.org/category/press-releases/"
+      ]
+    }
+  ]
+}

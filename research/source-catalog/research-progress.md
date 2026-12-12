@@ -4,17 +4,17 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 341 |
-| Endpoint-verified sources | 307 |
+| Unique sources cataloged | 358 |
+| Endpoint-verified sources | 324 |
 | Commercially approved | 2 |
-| Conditionally approved | 52 |
-| Licensing review required | 254 |
-| Prohibited | 33 |
+| Conditionally approved | 54 |
+| Licensing review required | 267 |
+| Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 278 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 293 |
 | Production eligible | 0 |
-| Endpoint verified and documented scoped rights | 54 |
+| Endpoint verified and documented scoped rights | 56 |
 
 ## Verified source coverage
 
@@ -23,7 +23,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Segment | Verified candidates | With scoped full-workflow rights | With exact facts-only route | Below floor |
 |---|---:|---:|---:|---:|
 | Astronomy & Space | 6 | 2 | 0 | 0 |
-| Business News | 37 | 16 | 20 | 0 |
+| Business News | 38 | 16 | 20 | 0 |
 | Cybersecurity | 6 | 2 | 2 | 0 |
 | Daily Detour | 8 | 7 | 8 | 0 |
 | Entertainment | 6 | 0 | 0 | 0 |
@@ -32,7 +32,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 17 | 6 | 7 | 0 |
-| Local News | 117 | 0 | 4 | — |
+| Local News | 131 | 2 | 6 | — |
 | National News | 18 | 8 | 11 | 0 |
 | Personal Finance | 9 | 4 | 6 | 0 |
 | Politics | 36 | 6 | 9 | 0 |
@@ -62,7 +62,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | JP / (no subdivision) | 1 |
 | MC / (no subdivision) | 1 |
 | SA / (no subdivision) | 1 |
-| US / (no subdivision) | 88 |
+| US / (no subdivision) | 89 |
 | US / US-AK | 2 |
 | US / US-AL | 2 |
 | US / US-AR | 2 |
@@ -70,43 +70,43 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-CA | 3 |
 | US / US-CO | 3 |
 | US / US-CT | 10 |
-| US / US-DC | 1 |
+| US / US-DC | 3 |
 | US / US-DE | 2 |
-| US / US-FL | 1 |
+| US / US-FL | 2 |
 | US / US-GA | 3 |
 | US / US-HI | 3 |
 | US / US-IA | 4 |
 | US / US-ID | 2 |
-| US / US-IL | 1 |
-| US / US-IN | 1 |
+| US / US-IL | 2 |
+| US / US-IN | 2 |
 | US / US-KS | 3 |
-| US / US-KY | 1 |
+| US / US-KY | 2 |
 | US / US-LA | 2 |
 | US / US-MA | 11 |
-| US / US-MD | 2 |
+| US / US-MD | 4 |
 | US / US-ME | 2 |
 | US / US-MI | 2 |
-| US / US-MN | 2 |
-| US / US-MO | 1 |
+| US / US-MN | 3 |
+| US / US-MO | 2 |
 | US / US-MS | 2 |
-| US / US-MT | 2 |
+| US / US-MT | 3 |
 | US / US-NC | 2 |
 | US / US-ND | 3 |
 | US / US-NE | 3 |
 | US / US-NH | 2 |
-| US / US-NJ | 2 |
-| US / US-NM | 1 |
+| US / US-NJ | 3 |
+| US / US-NM | 2 |
 | US / US-NV | 2 |
-| US / US-NY | 2 |
+| US / US-NY | 3 |
 | US / US-OH | 2 |
 | US / US-OK | 3 |
 | US / US-OR | 3 |
-| US / US-PA | 2 |
+| US / US-PA | 3 |
 | US / US-RI | 53 |
 | US / US-SC | 2 |
 | US / US-SD | 3 |
 | US / US-TN | 2 |
-| US / US-TX | 2 |
+| US / US-TX | 3 |
 | US / US-UT | 2 |
 | US / US-VA | 2 |
 | US / US-VT | 2 |
@@ -123,6 +123,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Alternative Fuels Data Center | <https://afdc.energy.gov/files/docs/historical-station-counts.xlsx> | VERIFIED |
 | Archives of American Art | <https://smithsonian-open-access.s3-us-west-2.amazonaws.com/metadata/edan/aaa/00.txt> | VERIFIED |
 | Art Institute of Chicago | <https://api.artic.edu/api/v1/artworks?limit=2> | VERIFIED |
+| Baltimore City Department of Housing & Community Development | <https://baltegis.baltimorecity.gov/mapping/rest/services/Housing/DHCD_Open_Baltimore_Datasets/FeatureServer/2/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json> | VERIFIED |
 | BaniDB | <https://api.banidb.com/v2/hukamnamas/today> | VERIFIED |
 | Bank of Canada | <https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=3> | VERIFIED |
 | California Employment Development Department | <https://publish.data.ca.gov/dataset/59218446-5760-4683-b52e-f6210021840a/resource/6d4a9892-a8e2-4df9-b364-59056e0f38cd/download/ca-msa-sa-labor-force-2610.csv> | VERIFIED |
@@ -137,6 +138,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Consumer Financial Protection Bureau | <https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0> | VERIFIED |
 | Cooper Hewitt, Smithsonian Design Museum | <https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json> | VERIFIED |
 | Crossref | <https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type> | VERIFIED |
+| District Department of Transportation | <https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json> | VERIFIED |
 | eBible.org | <https://ebible.org/Scriptures/engwebp_usfm.zip> | VERIFIED |
 | Environment Agency (England) | <https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5> | VERIFIED |
 | Environment and Climate Change Canada | <https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json> | VERIFIED |
@@ -148,14 +150,12 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | GitHub Advisory Database | <https://api.github.com/advisories?per_page=3> | VERIFIED |
 | Internal Revenue Service | <https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv> | VERIFIED |
 | Iowa Department of Management: Local Budget and Finance | <https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv> | VERIFIED |
-| Iowa Department of Management: Local Budget and Finance | <https://idh-be.iowa.gov/api/v1/datasets/1002/rows.csv> | VERIFIED |
-| islamic.app | <https://api.islamic.app/v1/verses/today> | VERIFIED |
 
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **278/100** excluding known disqualifiers.
-- Technically verified and supported by scoped commercial-use evidence: **54**.
+- Endpoint verification: **293/100** excluding known disqualifiers.
+- Technically verified and supported by scoped commercial-use evidence: **56**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 
 

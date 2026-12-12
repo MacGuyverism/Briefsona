@@ -1,0 +1,23 @@
+{
+  "reviewed_at": "2026-12-12T15:22:48Z",
+  "expected_sources": 1,
+  "write_readme": false,
+  "reviews": [
+    {
+      "name": "The Providence Eye",
+      "status": "PROHIBITED",
+      "evidence_url": "https://pvdeye.org/privacy-policy/",
+      "document_title": "Publisher terms restricting direct commercial access",
+      "notes": "Publisher terms limit download to personal noncommercial transitory viewing and prohibit direct commercial use; no exact feed exception. Block machine access, AI, raw retention and corroboration. Independently sourced facts are outside this route.",
+      "supporting_urls": [
+        "https://pvdeye.org/policies/"
+      ],
+      "endpoint_urls": [
+        "https://pvdeye.org/feed/"
+      ],
+      "commercial_use_allowed": "NO",
+      "automated_access_allowed": "NO",
+      "caching_allowed": "NO"
+    }
+  ]
+}

@@ -40,6 +40,18 @@ SEGMENT_FIELD_LIMITS = {
     "Content priorities": 1000,
     "Exclusions": 400,
 }
+LEGACY_SEGMENT_PROMPT_LIMIT = 1000
+REPORTER_INSTRUCTIONS_LIMIT = 500
+STATION_PROMPT_LIMITS = {
+    "Audience": 500, "Presentation": 500, "Editorial preferences": 500,
+    "Content priorities": 1000, "Broadcast style": 500,
+}
+STATION_HEADING = re.compile(
+    r"^(?:#{1,2} ([^\n]+)|\*\*(" + "|".join(STATION_PROMPT_LIMITS) + r")\*\*)[ \t]*$", re.MULTILINE
+)
+REPORTER_HEADING = re.compile(r"^#{1,2} ", re.MULTILINE)
+REPORTER_INSTRUCTIONS_HEADING = re.compile(r"^## Additional instructions[ \t]*$", re.MULTILINE)
+
 SEGMENT_FIELD_HEADING = re.compile(
     r"^#{2,4} (" + "|".join(SEGMENT_FIELD_LIMITS) + r")[ \t]*\n", re.MULTILINE
 )
@@ -49,6 +61,8 @@ def validate_segment_fields(title, instructions):
     fields = SEGMENT_FIELD_HEADING.split(instructions.replace("\r\n", "\n"))
     # Older profiles and the approved International News prompt use free text.
     if fields[0] or len(fields) == 1 or fields[1] != "Segment Title":
+        if len(instructions) > LEGACY_SEGMENT_PROMPT_LIMIT:
+            raise ValueError(f"{title}: Content instructions exceed {LEGACY_SEGMENT_PROMPT_LIMIT} characters")
         return
     headings = fields[1::2]
     if headings != list(SEGMENT_FIELD_LIMITS):
@@ -56,6 +70,36 @@ def validate_segment_fields(title, instructions):
     for heading, value in zip(headings, fields[2::2]):
         if len(value.strip("\n")) > SEGMENT_FIELD_LIMITS[heading]:
             raise ValueError(f"{title}: {heading} exceeds {SEGMENT_FIELD_LIMITS[heading]} characters")
+
+
+def validate_station_instructions(instructions):
+    if len(instructions) > 3500:
+        raise ValueError("Station instructions exceed 3500 characters")
+    headings = list(STATION_HEADING.finditer(instructions))
+    for index, heading in enumerate(headings):
+        title = (heading[1] or heading[2]).strip()
+        if title not in STATION_PROMPT_LIMITS:
+            continue
+        next_heading = headings[index + 1] if index + 1 < len(headings) else None
+        body = instructions[heading.end():next_heading.start() if next_heading else len(instructions)]
+        body = body.removeprefix("\n\n") if body.startswith("\n\n") else body.removeprefix("\n")
+        if next_heading:
+            body = body.removesuffix("\n\n")
+        if len(body) > STATION_PROMPT_LIMITS[title]:
+            raise ValueError(f"{title} exceeds {STATION_PROMPT_LIMITS[title]} characters")
+
+
+def validate_reporter_instructions(markdown):
+    heading = REPORTER_INSTRUCTIONS_HEADING.search(markdown)
+    if heading:
+        following = REPORTER_HEADING.search(markdown, heading.end())
+        body = markdown[heading.end():following.start() if following else len(markdown)].removeprefix("\n")
+        if following:
+            body = body.removesuffix("\n\n")
+    else:
+        body = "" if REPORTER_HEADING.search(markdown) else markdown
+    if len(body) > REPORTER_INSTRUCTIONS_LIMIT:
+        raise ValueError(f"Reporter additional instructions exceed {REPORTER_INSTRUCTIONS_LIMIT} characters")
 
 
 class Section(NamedTuple):
@@ -123,6 +167,7 @@ def reporter_delivery(section, profile):
     if type(pitch) is not int or not 0 <= pitch <= 100:
         raise ValueError("Invalid reporter pitch")
     style = reporter.get("markdown", "")
+    validate_reporter_instructions(style)
     for trait in ("Warmth", "Professionalism", "Humor", "Enthusiasm", "Confidence", "Analytical depth"):
         if trait in reporter:
             value = reporter[trait]
@@ -185,7 +230,9 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
     profile = station if station is not None else json.loads(raw_profile) if raw_profile else None
     sections = station_sections(profile)
-    station_guidance = (profile or {}).get("instructions", "").strip()
+    station_guidance = (profile or {}).get("instructions", "")
+    validate_station_instructions(station_guidance)
+    station_guidance = station_guidance.strip()
     date = str(day)
     out = directory or Path(os.environ.get("RADIO_BUILD_DIR", "build"))
     out.mkdir(parents=True, exist_ok=True)

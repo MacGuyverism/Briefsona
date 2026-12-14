@@ -79,3 +79,44 @@ jobs:
               raise SystemExit(f"Unexpected stored catalog counts: {counts}")
           print("Verified hosted preview catalog: 457 sources, 486 endpoints, 468 coverage records")
           PY
+
+      - name: Verify four exact publisher endpoints
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from urllib.request import Request, build_opener, HTTPRedirectHandler
+          from xml.etree import ElementTree as ET
+
+          class ExactRoute(HTTPRedirectHandler):
+              def redirect_request(self, request, fp, code, msg, headers, newurl):
+                  return None
+
+          routes = (
+              ("GAO", "https://www.gao.gov/rss/reports.xml", 2 << 20, "./channel/item"),
+              ("FBI", "https://www.fbi.gov/feeds/national-press-releases/rss.xml", 2 << 20, "./channel/item"),
+              ("UK FCDO", "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office", 1 << 20, "./{http://www.w3.org/2005/Atom}entry"),
+              ("Eurostat", "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss", 2 << 20, "./channel/item"),
+          )
+
+          def check(route):
+              name, url, limit, item_path = route
+              try:
+                  with build_opener(ExactRoute()).open(
+                      Request(url, headers={"User-Agent": "Briefsona catalog verification"}),
+                      timeout=20,
+                  ) as response:
+                      data = response.read(limit + 1)
+                  if len(data) > limit or b"<!DOCTYPE" in data.upper():
+                      return name, "rejected payload", 0
+                  count = len(ET.fromstring(data).findall(item_path))
+                  return name, "parsed" if count else "empty", count
+              except Exception as exc:
+                  return name, str(getattr(exc, "code", type(exc).__name__)), 0
+
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              results = list(pool.map(check, routes))
+          for name, status, count in results:
+              print(f"{name}: {status}; {count} entries")
+          if any(not count for _, _, count in results):
+              raise SystemExit("At least one exact route did not yield feed entries")
+          PY

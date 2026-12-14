@@ -61,8 +61,8 @@ internal abstract class StationDao {
     @Transaction
     open suspend fun saveSegment(profile: StationProfile, segment: StationSegment): StationProfile {
         val saved = find(profile.id)?.decode() ?: profile
-        val position = saved.segments.find { it.id == segment.id }?.randomPosition ?: segment.randomPosition
-        val committed = saved.withSegment(segment.copy(randomPosition = position))
+        val committed = saved.copy(minutes = profile.minutes, segments = profile.segments).withSegment(segment)
+        committed.validationError()?.let { throw IllegalArgumentException(it) }
         fun propagate(station: StationProfile): StationProfile = station.copy(segments = station.segments.map {
             if (it.definitionId == segment.definitionId) it.copy(name = segment.name, instructions = segment.instructions) else it
         })
@@ -70,7 +70,12 @@ internal abstract class StationDao {
             if (record.id == committed.id) continue
             val previous = record.decode()
             val updated = propagate(previous)
-            if (updated != previous) save(updated)
+            if (updated != previous) {
+                updated.validationError()?.let {
+                    throw IllegalArgumentException("Linked station ${previous.name} needs attention. $it")
+                }
+                save(updated)
+            }
         }
         return propagate(committed).also { save(it) }
     }
@@ -88,7 +93,7 @@ internal abstract class StationDao {
     @Transaction
     open suspend fun saveLineup(draft: StationProfile) {
         val saved = find(draft.id)?.decode() ?: draft
-        save(saved.copy(segments = draft.segments))
+        save(saved.copy(minutes = draft.minutes, segments = draft.segments))
     }
 
     @Transaction

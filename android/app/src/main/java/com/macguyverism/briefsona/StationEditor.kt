@@ -319,9 +319,9 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                 saving = true
                 scope.launch {
                     try {
-                        val committed = dao.saveSegment(draft, segment)
-                        edit(draft.copy(segments = committed.segments))
-                        lineupJson = lineup.withSegment(segment).json().toString()
+                        val committed = dao.saveSegment(lineup, segment)
+                        edit(draft.copy(minutes = committed.minutes, segments = committed.segments))
+                        lineupJson = committed.json().toString()
                         segmentJson = null
                         StationBackup.request(context)
                     } catch (failure: CancellationException) {
@@ -351,12 +351,12 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                 try {
                     dao.saveLineup(lineup)
                     StationBackup.request(context)
-                    edit(draft.copy(segments = lineup.segments))
+                    edit(draft.copy(minutes = lineup.minutes, segments = lineup.segments))
                     lineupJson = null
                 } catch (failure: CancellationException) {
                     throw failure
-                } catch (_: IllegalArgumentException) {
-                    error = lineup.validationError() ?: "Save the station duration before saving this lineup."
+                } catch (failure: IllegalArgumentException) {
+                    error = failure.message
                 } catch (_: Exception) {
                     error = "Could not save the lineup. Try again."
                 } finally {

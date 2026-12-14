@@ -255,7 +255,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
     val hasChanges = when {
         soundBitesOpen -> cueDraft != segment?.cue
         segment != null -> segment != lineup?.segments?.firstOrNull { it.id == segment.id }
-        lineup != null -> lineup != draft
+        lineup != null -> lineup.minutes != draft.minutes || lineup.segments != draft.segments
         editingSchedule -> scheduleMode != draft.mode
         else -> draft != savedProfile
     }

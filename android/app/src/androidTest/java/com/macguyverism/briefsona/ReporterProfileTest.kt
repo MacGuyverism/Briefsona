@@ -26,6 +26,7 @@ class ReporterProfileTest {
             compose.onNodeWithContentDescription("Customize reporter avatar").performClick()
             compose.onNodeWithContentDescription("Wear glasses").performScrollTo().performClick()
             compose.onNodeWithContentDescription("Back").performClick()
+            compose.onNodeWithText("Discard").performClick()
             compose.onNodeWithContentDescription("Customize reporter avatar").performClick()
             compose.onNodeWithContentDescription("Wear glasses").assertIsOff()
             compose.onNodeWithContentDescription("Wear glasses").performScrollTo().performClick()

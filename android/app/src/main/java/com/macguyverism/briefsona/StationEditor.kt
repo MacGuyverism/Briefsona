@@ -29,12 +29,13 @@ import kotlin.math.roundToInt
 
 @Composable
 internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.ui.unit.Dp, records: List<StationRecord>, morning: StationProfile,
-    loadedId: String, status: String, retrievePublished: (() -> Unit)?, loadStation: (StationProfile) -> Unit, content: @Composable () -> Unit) {
+    loadedId: String, status: String, retrievePublished: (() -> Unit)?, loadStation: (StationProfile) -> Unit, navigationGuard: EditorNavigationGuard, content: @Composable () -> Unit) {
     val context = LocalContext.current
     val templates = remember(context) { BroadcastTemplates(context.assets) }
     val dao = remember(context) { StationDatabase.get(context) }
     val scope = rememberCoroutineScope()
     var draftJson by rememberSaveable { mutableStateOf<String?>(null) }
+    var initialDraftJson by rememberSaveable { mutableStateOf<String?>(null) }
     var lineupJson by rememberSaveable { mutableStateOf<String?>(null) }
     var segmentJson by rememberSaveable { mutableStateOf<String?>(null) }
     var reportersOpen by rememberSaveable { mutableStateOf(false) }
@@ -54,6 +55,11 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         error = null
     }
 
+    fun open(profile: StationProfile) {
+        initialDraftJson = profile.json().toString()
+        edit(profile)
+    }
+
     fun goBack() {
         error = null
         if (soundBitesOpen) {
@@ -70,7 +76,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         }
     }
 
-    fun save(profile: StationProfile, copy: Boolean = false) {
+    fun save(profile: StationProfile, copy: Boolean = false, onSuccess: () -> Unit = {}) {
         error = profile.validationError()
         if (error != null || saving) return
         saving = true
@@ -78,7 +84,8 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
             try {
                 dao.save(profile.copy(name = profile.name.trim()))
                 StationBackup.request(context)
-                if (copy) edit(profile) else goBack()
+                if (copy) open(profile) else goBack()
+                onSuccess()
             } catch (failure: CancellationException) {
                 throw failure
             } catch (_: Exception) {
@@ -89,7 +96,6 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         }
     }
 
-    BackHandler(enabled = draft != null) { if (!saving) goBack() }
     if (draft == null) {
         Box(Modifier.fillMaxWidth()) {
             Text("STATIONS", Modifier.align(Alignment.Center), style = MaterialTheme.typography.headlineSmall,
@@ -101,9 +107,9 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                 Text("+", color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.headlineSmall)
             }
             DropdownMenu(choosing, { choosing = false }, modifier = Modifier.align(Alignment.CenterEnd)) {
-                DropdownMenuItem(text = { Text("Blank station") }, onClick = { choosing = false; edit(StationProfile()) })
+                DropdownMenuItem(text = { Text("Blank station") }, onClick = { choosing = false; open(StationProfile()) })
                 templates.stationNames.forEach { name ->
-                    DropdownMenuItem(text = { Text(name) }, onClick = { choosing = false; edit(templates.station(name)) })
+                    DropdownMenuItem(text = { Text(name) }, onClick = { choosing = false; open(templates.station(name)) })
                 }
             }
         }
@@ -118,7 +124,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
         profiles.forEach { profile ->
             val loaded = profile.id == loadedId
             val colors = MaterialTheme.colorScheme
-            OutlinedCard(onClick = { edit(profile) }, modifier = Modifier.fillMaxWidth(),
+            OutlinedCard(onClick = { open(profile) }, modifier = Modifier.fillMaxWidth(),
                 colors = CardDefaults.outlinedCardColors(containerColor = colors.surface),
                 border = BorderStroke(1.dp, if (loaded) colors.primary else colors.outlineVariant)) {
                 Column(Modifier.fillMaxWidth().padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -150,10 +156,120 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
     }
 
     if (reportersOpen) {
-        Column(Modifier.fillMaxWidth().height(viewportHeight)) { ReporterLibrary(scroll) { reportersOpen = false } }
+        Column(Modifier.fillMaxWidth().height(viewportHeight)) { ReporterLibrary(scroll, navigationGuard) { reportersOpen = false } }
         return
     }
     val lineup = remember(lineupJson) { lineupJson?.let { StationProfile.from(JSONObject(it)) } }
+    fun saveSchedule(onSuccess: () -> Unit = {}) {
+        val mode = checkNotNull(scheduleMode)
+        saving = true
+        scope.launch {
+            try {
+                dao.saveSchedule(draft, mode)
+                edit(draft.copy(mode = mode))
+                scheduleMode = null
+                StationBackup.request(context)
+                onSuccess()
+            } catch (failure: CancellationException) {
+                throw failure
+            } catch (failure: IllegalArgumentException) {
+                error = failure.message
+            } catch (_: Exception) {
+                error = "Could not save the schedule. Try again."
+            } finally {
+                saving = false
+            }
+        }
+    }
+    fun saveCue(onSuccess: () -> Unit = {}) {
+        val lineup = checkNotNull(lineup)
+        val segment = checkNotNull(segment)
+        val cue = cueDraft
+        saving = true
+        scope.launch {
+            try {
+                val committed = dao.saveSoundBite(draft, segment.id, cue)
+                edit(draft.copy(segments = committed.segments))
+                lineupJson = lineup.withSegment(lineup.segments.first { it.id == segment.id }.copy(cue = cue))
+                    .json().toString()
+                segmentJson = segment.copy(cue = cue).json().toString()
+                soundBitesOpen = false
+                cueDraft = null
+                StationBackup.request(context)
+                onSuccess()
+            } catch (failure: CancellationException) {
+                throw failure
+            } catch (_: Exception) {
+                error = "Could not save the sound bite. Try again."
+            } finally {
+                saving = false
+            }
+        }
+    }
+    fun saveSegment(onSuccess: () -> Unit = {}) {
+        val lineup = checkNotNull(lineup)
+        val segment = checkNotNull(segment)
+        saving = true
+        scope.launch {
+            try {
+                val committed = dao.saveSegment(lineup, segment)
+                edit(draft.copy(minutes = committed.minutes, segments = committed.segments))
+                lineupJson = committed.json().toString()
+                segmentJson = null
+                StationBackup.request(context)
+                onSuccess()
+            } catch (failure: CancellationException) {
+                throw failure
+            } catch (failure: IllegalArgumentException) {
+                error = failure.message
+            } catch (_: Exception) {
+                error = "Could not save the segment. Try again."
+            } finally {
+                saving = false
+            }
+        }
+    }
+    fun saveLineup(onSuccess: () -> Unit = {}) {
+        val lineup = checkNotNull(lineup)
+        saving = true
+        scope.launch {
+            try {
+                dao.saveLineup(lineup)
+                StationBackup.request(context)
+                edit(draft.copy(minutes = lineup.minutes, segments = lineup.segments))
+                lineupJson = null
+                onSuccess()
+            } catch (failure: CancellationException) {
+                throw failure
+            } catch (failure: IllegalArgumentException) {
+                error = failure.message
+            } catch (_: Exception) {
+                error = "Could not save the lineup. Try again."
+            } finally {
+                saving = false
+            }
+        }
+    }
+    val savedProfile = records.find { it.id == draft.id }?.decode()
+        ?: initialDraftJson?.let { StationProfile.from(JSONObject(it)) }
+    val hasChanges = when {
+        soundBitesOpen -> cueDraft != segment?.cue
+        segment != null -> segment != lineup?.segments?.firstOrNull { it.id == segment.id }
+        lineup != null -> lineup != draft
+        editingSchedule -> scheduleMode != draft.mode
+        else -> draft != savedProfile
+    }
+    val requestLeave = rememberEditorLeave(navigationGuard, hasChanges, saving, save = { done ->
+        when {
+            soundBitesOpen -> saveCue(done)
+            segment != null -> saveSegment(done)
+            lineup != null -> saveLineup(done)
+            editingSchedule -> saveSchedule(done)
+            else -> save(draft, onSuccess = done)
+        }
+    }, discard = ::goBack)
+    fun back() { requestLeave {} }
+    BackHandler { back() }
     val heading = when {
         soundBitesOpen -> "Sound bites"
         segment != null -> "Edit Segment"
@@ -169,7 +285,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
     }
     if (editingSegments && !soundBitesOpen) {
         Box(Modifier.fillMaxWidth()) {
-            IconButton(onClick = ::goBack, enabled = !saving, modifier = Modifier.align(Alignment.CenterStart)
+            IconButton(onClick = ::back, enabled = !saving, modifier = Modifier.align(Alignment.CenterStart)
                 .semantics { contentDescription = backLabel }) { Text("←", color = MaterialTheme.colorScheme.primary) }
             Text(heading.uppercase(), Modifier.align(Alignment.Center), color = MaterialTheme.colorScheme.primary,
                 fontWeight = FontWeight.Bold, letterSpacing = 2.sp, style = MaterialTheme.typography.titleLarge)
@@ -206,11 +322,11 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
     } else if (!editingSchedule && !soundBitesOpen) {
         Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
             Text(heading, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.headlineSmall)
-            IconButton(onClick = ::goBack, modifier = Modifier.align(Alignment.CenterStart)
+            IconButton(onClick = ::back, modifier = Modifier.align(Alignment.CenterStart)
                 .semantics { contentDescription = backLabel }) { Text("<", color = MaterialTheme.colorScheme.primary) }
         }
     } else {
-        TextButton(onClick = ::goBack, enabled = !saving) {
+        TextButton(onClick = ::back, enabled = !saving) {
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text("←", color = MaterialTheme.colorScheme.primary)
                 Text(backLabel)
@@ -254,51 +370,12 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
             if (draft.id == loadedId) retrievePublished else null, if (canProduce) ::produceNow else null, onMode = {
                 scheduleMode = it
                 error = null
-            }, onSave = {
-                saving = true
-                scope.launch {
-                    try {
-                        dao.saveSchedule(draft, mode)
-                        edit(draft.copy(mode = mode))
-                        scheduleMode = null
-                        StationBackup.request(context)
-                    } catch (failure: CancellationException) {
-                        throw failure
-                    } catch (failure: IllegalArgumentException) {
-                        error = failure.message
-                    } catch (_: Exception) {
-                        error = "Could not save the schedule. Try again."
-                    } finally {
-                        saving = false
-                    }
-                }
-            })
+            }, onSave = { saveSchedule() })
         return
     }
     if (lineup != null) {
         if (segment != null && soundBitesOpen) {
-            SoundBites(segment.name, cueDraft, saving, update = { cueDraft = it }, onSave = {
-                val cue = cueDraft
-                saving = true
-                scope.launch {
-                    try {
-                        val committed = dao.saveSoundBite(draft, segment.id, cue)
-                        edit(draft.copy(segments = committed.segments))
-                        lineupJson = lineup.withSegment(lineup.segments.first { it.id == segment.id }.copy(cue = cue))
-                            .json().toString()
-                        segmentJson = segment.copy(cue = cue).json().toString()
-                        soundBitesOpen = false
-                        cueDraft = null
-                        StationBackup.request(context)
-                    } catch (failure: CancellationException) {
-                        throw failure
-                    } catch (_: Exception) {
-                        error = "Could not save the sound bite. Try again."
-                    } finally {
-                        saving = false
-                    }
-                }
-            })
+            SoundBites(segment.name, cueDraft, saving, update = { cueDraft = it }, onSave = { saveCue() })
             return
         }
         if (segment != null) {
@@ -315,26 +392,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                     segmentJson = it.json().toString()
                     error = null
                 }
-            }, onSave = {
-                saving = true
-                scope.launch {
-                    try {
-                        val committed = dao.saveSegment(lineup, segment)
-                        edit(draft.copy(minutes = committed.minutes, segments = committed.segments))
-                        lineupJson = committed.json().toString()
-                        segmentJson = null
-                        StationBackup.request(context)
-                    } catch (failure: CancellationException) {
-                        throw failure
-                    } catch (failure: IllegalArgumentException) {
-                        error = failure.message
-                    } catch (_: Exception) {
-                        error = "Could not save the segment. Try again."
-                    } finally {
-                        saving = false
-                    }
-                }
-            })
+            }, onSave = { saveSegment() })
             return
         }
         SegmentLineup(lineup, openSegment = {
@@ -345,25 +403,7 @@ internal fun StationPages(scroll: ScrollState, viewportHeight: androidx.compose.
                 lineupJson = it.json().toString()
                 error = null
             }
-        }, saving = saving, saveLineup = {
-            saving = true
-            scope.launch {
-                try {
-                    dao.saveLineup(lineup)
-                    StationBackup.request(context)
-                    edit(draft.copy(minutes = lineup.minutes, segments = lineup.segments))
-                    lineupJson = null
-                } catch (failure: CancellationException) {
-                    throw failure
-                } catch (failure: IllegalArgumentException) {
-                    error = failure.message
-                } catch (_: Exception) {
-                    error = "Could not save the lineup. Try again."
-                } finally {
-                    saving = false
-                }
-            }
-        })
+        }, saving = saving, saveLineup = { saveLineup() })
         return
     }
 

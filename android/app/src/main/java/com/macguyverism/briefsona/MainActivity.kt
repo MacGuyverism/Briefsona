@@ -93,6 +93,7 @@ private fun Briefsona() {
     val endpoint = prefs[Prefs.endpoint] ?: BuildConfig.PROJECT_ORIGIN.takeIf { it.isNotBlank() }
     val status = prefs[Prefs.status].orEmpty()
     var screen by rememberSaveable { mutableStateOf("Radio") }
+    val editorNavigation = remember { EditorNavigationGuard() }
     val screenState = rememberSaveableStateHolder()
     var controller by remember { mutableStateOf<MediaController?>(null) }
     var position by remember { mutableLongStateOf(0L) }
@@ -186,7 +187,7 @@ private fun Briefsona() {
         Scaffold(containerColor = backgrounds[background], bottomBar = {
             NavigationBar(containerColor = backgrounds[background]) {
                 listOf("Stations" to "☷", "Radio" to "◉", "Settings" to "⚙").forEach { (label, icon) ->
-                    NavigationBarItem(selected = screen == label, onClick = { screen = label },
+                    NavigationBarItem(selected = screen == label, onClick = { if (screen != label) editorNavigation.leave { screen = label } },
                         icon = { Text(icon, fontSize = 23.sp) }, label = { Text(label) },
                         colors = NavigationBarItemDefaults.colors(indicatorColor = accent.copy(alpha = .14f),
                             selectedIconColor = accent, selectedTextColor = accent))
@@ -237,7 +238,7 @@ private fun Briefsona() {
                                 retrievePublished = if (endpoint != null) {
                                     { Retrieval.request(context, "", station = loaded.id) }
                                 } else null,
-                                loadStation = ::loadProfile) {
+                                loadStation = ::loadProfile, navigationGuard = editorNavigation) {
                                 Stations(if (loaded.id == morning.id) status else "", visible, prefs, endpoint != null, loaded, {
                                     Retrieval.request(context, "", station = loaded.id)
                                 })

@@ -55,6 +55,8 @@ class StationProfileTest {
             compose.onAllNodesWithContentDescription("Back to Stations").fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithContentDescription("Back to Stations").performScrollTo().performClick()
+        compose.onNodeWithText("Save changes?").assertIsDisplayed()
+        compose.onNodeWithText("Save", substring = false).performClick()
         compose.waitUntil(5_000) { compose.onAllNodesWithText(name).fetchSemanticsNodes().isNotEmpty() }
 
         compose.activityRule.scenario.recreate()
@@ -64,6 +66,19 @@ class StationProfileTest {
         compose.onNodeWithText("Resume schedule").assertExists()
         compose.onNodeWithText("Resume schedule").performScrollTo().performClick()
         compose.onNodeWithText("Pause schedule").assertExists()
+    }
+
+    @Test fun switchingTabsCanDiscardAnUnsavedStation() {
+        val name = "Discard ${UUID.randomUUID()}"
+        compose.onNodeWithText("Stations").performClick()
+        compose.onNodeWithContentDescription("Add station").performClick()
+        compose.onNodeWithText("Blank station").performClick()
+        compose.onNodeWithText("Station name *").performScrollTo().performTextInput(name)
+        compose.onNodeWithText("Settings").performClick()
+        compose.onNodeWithText("Save changes?").assertIsDisplayed()
+        compose.onNodeWithText("Discard").performClick()
+        compose.onNodeWithText("Stations").performClick()
+        compose.onNodeWithText(name).assertDoesNotExist()
     }
 
     @Test fun scheduleOnlyChangesModeAndQueuesEachRevision() = runBlocking {

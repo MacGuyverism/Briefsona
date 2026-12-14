@@ -65,7 +65,7 @@ internal fun productionReporters(context: Context, profile: StationProfile): Pai
 }
 
 @Composable
-internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
+internal fun ReporterLibrary(scroll: ScrollState, navigationGuard: EditorNavigationGuard, close: () -> Unit) {
     val context = LocalContext.current
     val art = remember(context) { ReporterArtwork(context) }
     val prefs = remember(context) { context.getSharedPreferences("reporter_profiles", Context.MODE_PRIVATE) }
@@ -83,13 +83,43 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
     val defaultId = prefs.getString("default", roster.first().id)
     var selected by rememberSaveable { mutableStateOf<String?>(null) }
     var document by rememberSaveable { mutableStateOf("{}") }
-    var avatarPage by rememberSaveable { mutableStateOf(false) }
-    LaunchedEffect(selected, avatarPage) { scroll.scrollTo(0) }
-    fun back() {
-        if (avatarPage) avatarPage = false else if (selected != null) selected = null else close()
-    }
-    BackHandler(onBack = ::back)
+    var avatarDraft by rememberSaveable { mutableStateOf<String?>(null) }
+    val avatarPage = avatarDraft != null
     val reporter = entries.find { it.id == selected }
+    val savedDocument = reporter?.let { JSONObject(prefs.getString(it.id, "{}") ?: "{}") }
+    val profile = remember(document) { JSONObject(document) }
+    val savedAppearance = reporter?.let { art.restore(profile.optJSONObject("appearance") ?: JSONObject(), art.bases.first { base -> base.id == it.base }) }
+    val avatar = avatarDraft?.let { art.restore(JSONObject(it), art.bases.first()) }
+    var saveError by rememberSaveable { mutableStateOf<String?>(null) }
+    LaunchedEffect(selected, avatarPage) { scroll.scrollTo(0) }
+    fun saveReporter(done: () -> Unit = {}) {
+        val item = checkNotNull(reporter)
+        if (profile.optString("name", item.name).isBlank()) {
+            saveError = "Enter a reporter name."
+            return
+        }
+        commit(prefs.edit().putString(item.id, document))
+        saveError = null
+        selected = null
+        done()
+    }
+    fun applyAvatar() {
+        document = JSONObject(document).put("appearance", checkNotNull(avatar).json()).toString()
+        avatarDraft = null
+    }
+    fun discard() {
+        saveError = null
+        if (avatarPage) avatarDraft = null else if (selected != null) selected = null else close()
+    }
+    val dirty = if (avatarPage) avatar != savedAppearance else reporter != null && profile.toString() != savedDocument.toString()
+    val leave = rememberEditorLeave(navigationGuard, dirty, save = { done ->
+        if (avatarPage) {
+            applyAvatar()
+            done()
+        } else saveReporter(done)
+    }, discard = ::discard)
+    fun back() { leave {} }
+    BackHandler(onBack = ::back)
     var copyName by rememberSaveable { mutableStateOf<String?>(null) }
     val title = when {
         avatarPage -> "Reporter avatar"
@@ -134,16 +164,14 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
         }
         return
     }
-    val profile = remember(document) { JSONObject(document) }
-    val fallback = art.bases.first { it.id == reporter.base }
-    val appearance = art.restore(profile.optJSONObject("appearance") ?: JSONObject(), fallback)
+    val appearance = checkNotNull(savedAppearance)
     fun set(key: String, value: Any) { document = JSONObject(document).put(key, value).toString() }
     if (avatarPage) {
-        AvatarEditor(art, appearance) { set("appearance", it.json()); avatarPage = false }
+        AvatarEditor(art, checkNotNull(avatar), update = { avatarDraft = it.json().toString() }, apply = ::applyAvatar)
         return
     }
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-        Portrait(art, appearance, 256, Modifier.size(88.dp).clickable(role = Role.Button) { avatarPage = true }
+        Portrait(art, appearance, 256, Modifier.size(88.dp).clickable(role = Role.Button) { avatarDraft = appearance.json().toString() }
             .semantics { contentDescription = "Customize reporter avatar" })
         val name = profile.optString("name", reporter.name)
         OutlinedTextField(name.replaceFirst(' ', '\n').let { first ->
@@ -240,7 +268,8 @@ internal fun ReporterLibrary(scroll: ScrollState, close: () -> Unit) {
     PersonalityPreview(reporter.id, profile.optString("voice", reporter.voice), speed, delivery)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
     OutlinedButton(onClick = { val reset = JSONObject(document); traits.forEach { reset.remove(it) }; document = reset.toString() }) { Text("Reset personality") }
-    Button(onClick = { commit(prefs.edit().putString(reporter.id, document)); selected = null },
+    saveError?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+    Button(onClick = { saveReporter() },
         enabled = profile.optString("name", reporter.name).isNotBlank()) { Text("Save reporter") }
     }
     }
@@ -271,12 +300,9 @@ private fun Portrait(art: ReporterArtwork, appearance: Appearance, size: Int, mo
 }
 
 @Composable
-private fun AvatarEditor(art: ReporterArtwork, initial: Appearance, apply: (Appearance) -> Unit) {
-    var draft by rememberSaveable { mutableStateOf(initial.json().toString()) }
-    val value = remember(draft) { art.restore(JSONObject(draft), art.bases.first()) }
+private fun AvatarEditor(art: ReporterArtwork, value: Appearance, update: (Appearance) -> Unit, apply: () -> Unit) {
     val base = art.bases.first { it.id == value.id }
     var category by rememberSaveable { mutableStateOf(base.category) }
-    fun update(next: Appearance) { draft = next.json().toString() }
     Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) { Portrait(art, value, 256, Modifier.size(160.dp)) }
     Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -327,7 +353,7 @@ private fun AvatarEditor(art: ReporterArtwork, initial: Appearance, apply: (Appe
         Switch(value.glasses, { update(value.copy(glasses = it)) }, modifier = Modifier.semantics { contentDescription = "Wear glasses" })
     }
     OutlinedButton(onClick = { update(base.defaults); category = base.category }, modifier = Modifier.fillMaxWidth()) { Text("Reset appearance") }
-    Button(onClick = { apply(value) }, modifier = Modifier.fillMaxWidth()) { Text("Use appearance") }
+    Button(onClick = apply, modifier = Modifier.fillMaxWidth()) { Text("Use appearance") }
 }
 }
 

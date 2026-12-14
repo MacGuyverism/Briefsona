@@ -119,7 +119,10 @@ def process(service):
             scheduled = dt.datetime.fromisoformat(job["release_at"]) if job.get("release_at") else None
             release = scheduled or dt.datetime.now(dt.timezone.utc)
             snapshot = job["snapshot"]
-            zone = (snapshot.get("schedule_zone") if scheduled else snapshot.get("request_zone"))
+            if scheduled:
+                zone = snapshot.get("schedule_zone")
+            else:
+                zone = snapshot.get("request_zone") or (job.get("reporter_settings") or {}).get("request_zone")
             zone = zone or (snapshot.get("schedule") or {}).get("zone")
             local_airtime = None
             if zone:

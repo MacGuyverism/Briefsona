@@ -48,6 +48,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 1048c343-4dc3-5040-b574-898ac6d3457c,local-news,90,1,
 10b40d9d-2f7a-5754-a6f4-fd5e6d67e213,local-news,90,1,"Documented local geography, not a statewide claim."
 10de5262-270e-5497-a738-18ac9dafd5a8,entertainment,90,1,
+1104d2b3-a697-5da5-8fa8-372f0a336f7a,international-news,90,1,
 1141fd6f-0319-52d5-a70f-da2f5ec56eb9,local-news,90,1,
 11468dde-3f64-5512-acd0-f2db1c725e4a,local-news,80,1,
 119d0f02-aa01-5076-85d8-1bfafcd83710,religion-faith,90,1,
@@ -181,6 +182,8 @@ source_id,category_id,relevance_score,is_primary_category,notes
 4eade13d-038f-586c-beae-927ce619f3e8,regional-news,86,0,
 4f34fce8-a722-5b6d-a74f-a7bb132547b5,business-news,95,1,
 4f34fce8-a722-5b6d-a74f-a7bb132547b5,international-news,75,0,
+4fb24ee8-92a0-5a4a-abcb-8de8130192c9,international-news,90,1,
+4fb24ee8-92a0-5a4a-abcb-8de8130192c9,politics,72,0,
 5002a1e1-9751-5c6f-be1e-07e9f55da681,local-news,90,1,
 504f7b60-88c8-5882-b603-3e0d6084a1d1,local-news,80,1,
 5126a877-7eb2-5b97-b747-7941aec8e464,astronomy-space,90,1,
@@ -236,6 +239,8 @@ source_id,category_id,relevance_score,is_primary_category,notes
 6135731f-dfcb-5738-9b1e-02e3fdca1772,local-news,90,1,"Documented local geography, not a statewide claim."
 613e8a3f-7247-5b8b-8f33-bc9a6ee32e28,astronomy-space,90,1,
 61e799b0-4c3c-59eb-b156-121d00d8d55d,regional-news,96,1,
+62472760-188a-5ec4-9ee5-a2cdaab3f0b3,national-news,90,1,
+62472760-188a-5ec4-9ee5-a2cdaab3f0b3,politics,72,0,
 62a09ab4-77ea-59e3-b1a1-f82c7ec76858,local-news,90,1,"Documented local geography, not a statewide claim."
 62f4912b-40d9-5585-a39a-dbeb5ed4f7e9,local-news,96,1,
 62f4912b-40d9-5585-a39a-dbeb5ed4f7e9,politics,85,0,
@@ -338,6 +343,7 @@ source_id,category_id,relevance_score,is_primary_category,notes
 8f6cee55-b400-59f0-89e3-0e29b4d7f6b4,religion-faith,90,1,
 8fbaea24-806e-52a4-b0ed-8d6ec5a7cfbe,local-news,90,1,
 90258449-7c0f-5970-89af-dcc8552381a6,local-news,90,1,
+90684e58-126b-5ba8-ac7f-4d157f5980ae,national-news,90,1,
 90af0505-f336-51a5-ad87-cf136ec4a715,local-news,90,1,
 91048029-f228-5d90-bd5f-d09d6e1f7081,local-news,96,1,
 91048029-f228-5d90-bd5f-d09d6e1f7081,politics,85,0,

@@ -1,4 +1,5 @@
 task_id,research_area,priority,status,sources_discovered,sources_verified,sources_approved,sources_requiring_review,last_updated_at,next_action,blocker
+0687ffd4-0469-5e3b-9683-988e63292eda,Dec 14 National and International News scoped facts-only expansion,2,COMPLETED,4,4,4,0,2026-12-14T15:43:42Z,Research branch only. Validate exact route conditions in the application before any separate production activation.,
 0bda283c-4d1a-5453-96c9-80570fbf5143,Local newsroom footholds and count-only municipal APIs,1,IN_PROGRESS,17,17,2,13,2026-12-12T15:22:48Z,"Find second independent local publishers and reportable transport, housing and public-meeting data by jurisdiction.",
 1de09ee7-bd4f-5455-ad76-f933f8596003,Rhode Island and adjacent Connecticut civic and official publisher verification,1,IN_PROGRESS,14,14,0,14,2026-12-09T15:12:51Z,Verify the next identified coverage gaps.,
 3e99e977-d8a0-5530-844e-7fbbaa17962c,Local Rags RSS reconstructed 50-state candidate seed,1,IN_PROGRESS,95,0,0,95,2026-12-12T20:59:03Z,Research job: review exact commercial collection rights and current feed health. Preserve third-party historical checks.,

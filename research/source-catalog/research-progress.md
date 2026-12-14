@@ -4,17 +4,17 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 453 |
-| Endpoint-verified sources | 324 |
+| Unique sources cataloged | 457 |
+| Endpoint-verified sources | 328 |
 | Commercially approved | 2 |
-| Conditionally approved | 54 |
+| Conditionally approved | 58 |
 | Licensing review required | 362 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 293 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 297 |
 | Production eligible | 0 |
-| Endpoint verified and documented scoped rights | 56 |
+| Endpoint verified and documented scoped rights | 60 |
 
 ## Verified source coverage
 
@@ -31,11 +31,11 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Health & Medicine | 12 | 4 | 4 | 0 |
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
-| International News | 17 | 6 | 7 | 0 |
+| International News | 19 | 8 | 9 | 0 |
 | Local News | 131 | 2 | 6 | — |
-| National News | 18 | 8 | 11 | 0 |
+| National News | 20 | 10 | 13 | 0 |
 | Personal Finance | 9 | 4 | 6 | 0 |
-| Politics | 36 | 6 | 9 | 0 |
+| Politics | 38 | 8 | 11 | 0 |
 | Positive News | 9 | 2 | 2 | 0 |
 | Regional News | 39 | 2 | 7 | — |
 | Religion & Faith | 22 | 9 | 5 | 0 |
@@ -48,21 +48,48 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 
 | Country / subdivision | Verified sources |
 |---|---:|
-| AT / (no subdivision) | 1 |
+| AT / (no subdivision) | 2 |
 | AU / (no subdivision) | 2 |
 | AU / AU-NSW | 1 |
-| BE / (no subdivision) | 1 |
+| BE / (no subdivision) | 2 |
+| BG / (no subdivision) | 1 |
 | CA / (no subdivision) | 10 |
-| CH / (no subdivision) | 1 |
-| DE / (no subdivision) | 3 |
-| GB / (no subdivision) | 7 |
+| CH / (no subdivision) | 2 |
+| CY / (no subdivision) | 1 |
+| CZ / (no subdivision) | 1 |
+| DE / (no subdivision) | 4 |
+| DK / (no subdivision) | 1 |
+| EE / (no subdivision) | 1 |
+| ES / (no subdivision) | 1 |
+| FI / (no subdivision) | 1 |
+| FR / (no subdivision) | 1 |
+| GB / (no subdivision) | 8 |
 | GB / GB-ENG | 2 |
 | GB / GB-LND | 1 |
+| GR / (no subdivision) | 1 |
 | HK / (no subdivision) | 1 |
+| HR / (no subdivision) | 1 |
+| HU / (no subdivision) | 1 |
+| IE / (no subdivision) | 1 |
+| IS / (no subdivision) | 1 |
+| IT / (no subdivision) | 1 |
 | JP / (no subdivision) | 1 |
+| LI / (no subdivision) | 1 |
+| LT / (no subdivision) | 1 |
+| LU / (no subdivision) | 1 |
+| LV / (no subdivision) | 1 |
 | MC / (no subdivision) | 1 |
+| MT / (no subdivision) | 1 |
+| NL / (no subdivision) | 1 |
+| NO / (no subdivision) | 1 |
+| PL / (no subdivision) | 1 |
+| PT / (no subdivision) | 1 |
+| RO / (no subdivision) | 1 |
 | SA / (no subdivision) | 1 |
-| US / (no subdivision) | 89 |
+| SE / (no subdivision) | 1 |
+| SI / (no subdivision) | 1 |
+| SK / (no subdivision) | 1 |
+| US / (no subdivision) | 91 |
 | US / US-AK | 2 |
 | US / US-AL | 2 |
 | US / US-AR | 2 |
@@ -154,8 +181,8 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **293/100** excluding known disqualifiers.
-- Technically verified and supported by scoped commercial-use evidence: **56**.
+- Endpoint verification: **297/100** excluding known disqualifiers.
+- Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 
 

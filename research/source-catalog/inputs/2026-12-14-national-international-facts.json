@@ -1,0 +1,702 @@
+{
+  "as_of": "2026-12-14T15:43:42Z",
+  "research_area": "Dec 14 National and International News scoped facts-only expansion",
+  "priority": 2,
+  "status": "COMPLETED",
+  "next_action": "Research branch only. Validate exact route conditions in the application before any separate production activation.",
+  "records": [
+    {
+      "source": {
+        "slug": "u-s-government-accountability-office",
+        "name": "U.S. Government Accountability Office",
+        "publisher": "U.S. Government Accountability Office",
+        "parent_organization": null,
+        "homepage_url": "https://www.gao.gov/",
+        "description": "Federal audit, evaluation and oversight reports for Congress.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "notes": "Exact facts-only endpoint scope; no blanket publisher-wide or production approval."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.gao.gov/rss/reports.xml",
+          "endpoint_name": "GAO reports and testimonies RSS",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.gao.gov/about/stay-connected",
+          "authentication_type": "NONE",
+          "authentication_required": false,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-14T15:42:22Z",
+          "last_success_at": "2026-12-14T15:42:22Z",
+          "last_http_status": 200,
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "No-auth exact HTTP GET 200, application/rss+xml; 99,073 bytes and 25 parsed items, newest 2026-12-14T12:01:21Z (report GAO-27-108922); public cache max-age=900. GAO publishes the exact RSS link and its wildcard robots rules do not disallow /rss/reports.xml; crawl-delay is 420 seconds. GAO product/report identifier, RSS publication timestamp, canonical GAO product URL, controlled document type if supplied, issuing agency and audit subject or documented fact stated by GAO. Label dates as feed publication when original report date differs; no quoted passages.",
+          "rate_limit_count": 1,
+          "rate_limit_period_seconds": 420,
+          "supports_etag": true,
+          "supports_last_modified": true
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 72
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.gao.gov/about/stay-connected",
+          "confidence_level": "HIGH",
+          "notes": "U.S. federal government oversight, national scope, not independent proof of third-party statements."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.gao.gov/rss/reports.xml",
+          "evidence_url": "https://www.gao.gov/copyright",
+          "document_title": "GAO copyright, terms and authorized report syndication",
+          "license_name": "U.S. federal government works; third-party material excluded",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Source: U.S. Government Accountability Office, report number and official product link. Identify the narration as Briefsona’s, not GAO’s.",
+          "restrictions": "GAO product/report identifier, RSS publication timestamp, canonical GAO product URL, controlled document type if supplied, issuing agency and audit subject or documented fact stated by GAO. Label dates as feed publication when original report date differs; no quoted passages. GAO works are reusable per GAO’s site terms; report audit findings as GAO findings. Review product and underlying authoritative records for material claims; never treat recommendations as enacted policy, projections as actuals or other agencies’ charges as proven. Omit embedded third-party content, media, personal data, agency marks and any implication of GAO endorsement. Do not crawl report-listing paths blocked by robots.",
+          "reviewed_at": "2026-12-14T15:43:42Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "No-auth exact HTTP GET 200, application/rss+xml; 99,073 bytes and 25 parsed items, newest 2026-12-14T12:01:21Z (report GAO-27-108922); public cache max-age=900. GAO publishes the exact RSS link and its wildcard robots rules do not disallow /rss/reports.xml; crawl-delay is 420 seconds. GAO works are reusable per GAO’s site terms; report audit findings as GAO findings. Review product and underlying authoritative records for material claims; never treat recommendations as enacted policy, projections as actuals or other agencies’ charges as proven. Omit embedded third-party content, media, personal data, agency marks and any implication of GAO endorsement. Do not crawl report-listing paths blocked by robots. At most hourly, and respect GAO wildcard 420-second origin-wide crawl delay, any stricter cache/backoff/Retry-After, and one request shared across users. Technical ceiling recorded from crawl-delay, not a published API quota. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.gao.gov/rss/reports.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:22Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://www.gao.gov/about/stay-connected",
+          "notes": "No-auth exact HTTP GET 200, application/rss+xml; 99,073 bytes and 25 parsed items, newest 2026-12-14T12:01:21Z (report GAO-27-108922); public cache max-age=900. GAO publishes the exact RSS link and its wildcard robots rules do not disallow /rss/reports.xml; crawl-delay is 420 seconds."
+        },
+        {
+          "endpoint_url": "https://www.gao.gov/rss/reports.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:22Z",
+          "http_status": 200,
+          "sample_item_count": 25,
+          "newest_item_date": "2026-12-14T12:01:21Z",
+          "evidence_url": "https://www.gao.gov/about/stay-connected",
+          "notes": "No-auth exact HTTP GET 200, application/rss+xml; 99,073 bytes and 25 parsed items, newest 2026-12-14T12:01:21Z (report GAO-27-108922); public cache max-age=900. GAO publishes the exact RSS link and its wildcard robots rules do not disallow /rss/reports.xml; crawl-delay is 420 seconds."
+        },
+        {
+          "endpoint_url": "https://www.gao.gov/rss/reports.xml",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:22Z",
+          "http_status": 200,
+          "sample_item_count": 25,
+          "newest_item_date": "2026-12-14T12:01:21Z",
+          "evidence_url": "https://www.gao.gov/about/stay-connected",
+          "notes": "No-auth exact HTTP GET 200, application/rss+xml; 99,073 bytes and 25 parsed items, newest 2026-12-14T12:01:21Z (report GAO-27-108922); public cache max-age=900. GAO publishes the exact RSS link and its wildcard robots rules do not disallow /rss/reports.xml; crawl-delay is 420 seconds."
+        },
+        {
+          "endpoint_url": "https://www.gao.gov/rss/reports.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-14T15:43:42Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://www.gao.gov/copyright",
+          "notes": "No-auth exact HTTP GET 200, application/rss+xml; 99,073 bytes and 25 parsed items, newest 2026-12-14T12:01:21Z (report GAO-27-108922); public cache max-age=900. GAO publishes the exact RSS link and its wildcard robots rules do not disallow /rss/reports.xml; crawl-delay is 420 seconds. GAO works are reusable per GAO’s site terms; report audit findings as GAO findings. Review product and underlying authoritative records for material claims; never treat recommendations as enacted policy, projections as actuals or other agencies’ charges as proven. Omit embedded third-party content, media, personal data, agency marks and any implication of GAO endorsement. Do not crawl report-listing paths blocked by robots. At most hourly, and respect GAO wildcard 420-second origin-wide crawl delay, any stricter cache/backoff/Retry-After, and one request shared across users. Technical ceiling recorded from crawl-delay, not a published API quota. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "federal-bureau-of-investigation",
+        "name": "Federal Bureau of Investigation",
+        "publisher": "Federal Bureau of Investigation",
+        "parent_organization": "U.S. Department of Justice",
+        "homepage_url": "https://www.fbi.gov/",
+        "description": "FBI headquarters public announcement and press release feed; official account, not independent reporting.",
+        "source_class": "GOVERNMENT",
+        "country_code": "US",
+        "language_code": "en-US",
+        "coverage_level": "NATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "notes": "Exact facts-only endpoint scope; no blanket publisher-wide or production approval."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+          "endpoint_name": "FBI National Press Releases RSS 2.0",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://www.fbi.gov/feeds/national-press-releases",
+          "authentication_type": "NONE",
+          "authentication_required": false,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-14T15:43:24Z",
+          "last_success_at": "2026-12-14T15:43:24Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Anonymous HTTP GET 200 application/atom+xml; charset=utf-8, 188,763 bytes. Parsed 300 RSS 2.0 items. Newest item 2026-12-10T15:24:00Z. FBI feed page offers this exact format; wildcard robots rules do not bar this route. Origin Cache-Control: public, max-age=3600. Official canonical item URL from validated HTTPS fbi.gov/news/press-releases/ GUID (no separate link required), publication or update timestamp, issuing office, verified agency action or public announcement category, jurisdiction and procedural status. Exclude case party, victim or witness identifiers and any tactical or replication detail.",
+          "supports_etag": false,
+          "supports_last_modified": true
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "national-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "US",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.fbi.gov/feeds/national-press-releases",
+          "confidence_level": "HIGH",
+          "notes": "United States national headquarters release scope; use actual jurisdiction only for individual records."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+          "evidence_url": "https://www.justice.gov/legalpolicies",
+          "document_title": "DOJ Copyright Status and Citation; FBI public national RSS and crawler policy",
+          "license_name": "U.S. federal government works; exceptions apply",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "NO",
+          "attribution_text": "Source: Federal Bureau of Investigation, National Press Releases, link to official item. Identify summaries as Briefsona’s, with no endorsement.",
+          "restrictions": "Official canonical item URL from validated HTTPS fbi.gov/news/press-releases/ GUID (no separate link required), publication or update timestamp, issuing office, verified agency action or public announcement category, jurisdiction and procedural status. Exclude case party, victim or witness identifiers and any tactical or replication detail. U.S. federal employee-authored facts only; never copy allegations as established outcomes, and check a current authorized court record or separate official source where relevant. No arrests as convictions, quotes, personal contacts, third-party materials, marks or endorsement. No general crawling or fetching sensitive linked material.",
+          "reviewed_at": "2026-12-14T15:43:42Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Anonymous HTTP GET 200 application/atom+xml; charset=utf-8, 188,763 bytes. Parsed 300 RSS 2.0 items. Newest item 2026-12-10T15:24:00Z. FBI feed page offers this exact format; wildcard robots rules do not bar this route. Origin Cache-Control: public, max-age=3600. U.S. federal employee-authored facts only; never copy allegations as established outcomes, and check a current authorized court record or separate official source where relevant. No arrests as convictions, quotes, personal contacts, third-party materials, marks or endorsement. No general crawling or fetching sensitive linked material. At most hourly and never faster than origin cache requirements; use Last-Modified if provided, single shared request, 2 MiB bounded parse and backoff for Retry-After, 429 or changed restrictions; no published numerical route quota found. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:43:24Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://www.fbi.gov/feeds/national-press-releases",
+          "notes": "Anonymous HTTP GET 200 application/atom+xml; charset=utf-8, 188,763 bytes. Parsed 300 RSS 2.0 items. Newest item 2026-12-10T15:24:00Z. FBI feed page offers this exact format; wildcard robots rules do not bar this route. Origin Cache-Control: public, max-age=3600."
+        },
+        {
+          "endpoint_url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:43:24Z",
+          "http_status": 200,
+          "sample_item_count": 300,
+          "newest_item_date": "2026-12-10T15:24:00Z",
+          "evidence_url": "https://www.fbi.gov/feeds/national-press-releases",
+          "notes": "Anonymous HTTP GET 200 application/atom+xml; charset=utf-8, 188,763 bytes. Parsed 300 RSS 2.0 items. Newest item 2026-12-10T15:24:00Z. FBI feed page offers this exact format; wildcard robots rules do not bar this route. Origin Cache-Control: public, max-age=3600."
+        },
+        {
+          "endpoint_url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:43:24Z",
+          "http_status": 200,
+          "sample_item_count": 300,
+          "newest_item_date": "2026-12-10T15:24:00Z",
+          "evidence_url": "https://www.fbi.gov/feeds/national-press-releases",
+          "notes": "Anonymous HTTP GET 200 application/atom+xml; charset=utf-8, 188,763 bytes. Parsed 300 RSS 2.0 items. Newest item 2026-12-10T15:24:00Z. FBI feed page offers this exact format; wildcard robots rules do not bar this route. Origin Cache-Control: public, max-age=3600."
+        },
+        {
+          "endpoint_url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-14T15:43:42Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://www.justice.gov/legalpolicies",
+          "notes": "Anonymous HTTP GET 200 application/atom+xml; charset=utf-8, 188,763 bytes. Parsed 300 RSS 2.0 items. Newest item 2026-12-10T15:24:00Z. FBI feed page offers this exact format; wildcard robots rules do not bar this route. Origin Cache-Control: public, max-age=3600. U.S. federal employee-authored facts only; never copy allegations as established outcomes, and check a current authorized court record or separate official source where relevant. No arrests as convictions, quotes, personal contacts, third-party materials, marks or endorsement. No general crawling or fetching sensitive linked material. At most hourly and never faster than origin cache requirements; use Last-Modified if provided, single shared request, 2 MiB bounded parse and backoff for Retry-After, 429 or changed restrictions; no published numerical route quota found. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "uk-foreign-commonwealth-development-office",
+        "name": "UK Foreign, Commonwealth & Development Office",
+        "publisher": "Foreign, Commonwealth & Development Office",
+        "parent_organization": "Government of the United Kingdom",
+        "homepage_url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office",
+        "description": "UK diplomatic statements, foreign policy communications and official international announcements.",
+        "source_class": "GOVERNMENT",
+        "country_code": "GB",
+        "language_code": "en-GB",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "notes": "Exact facts-only endpoint scope; no blanket publisher-wide or production approval."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office",
+          "endpoint_name": "FCDO news and communications Atom",
+          "endpoint_type": "ATOM",
+          "documentation_url": "https://www.gov.uk/search/news-and-communications?organisations%5B%5D=foreign-commonwealth-development-office",
+          "authentication_type": "NONE",
+          "authentication_required": false,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-14T15:42:06.178906Z",
+          "last_success_at": "2026-12-14T15:42:06.178906Z",
+          "last_http_status": 200,
+          "publication_frequency": "IRREGULAR",
+          "refresh_interval_seconds": 3600,
+          "retention_period_seconds": 0,
+          "extraction_notes": "No-auth HTTP GET 200 application/atom+xml; 16,232 bytes, 20 parsed entries; most recent update 2026-12-14 15:25:28 UTC. Observed ETag and public max-age=300. The official filtered index supplies the exact Atom link; the wildcard robots rule for /search/all does not govern this exact filter. Atom id, updated timestamp labeled as update not first publication, same-origin canonical item link, verified issuing organization, dated foreign-policy action and affected jurisdiction derived transiently from first-party title/summary. Discard title and summary wording after extraction.",
+          "supports_etag": true,
+          "supports_last_modified": false
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "international-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        },
+        {
+          "category_id": "politics",
+          "relevance_score": 72
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "GB",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://www.gov.uk/search/news-and-communications?organisations%5B%5D=foreign-commonwealth-development-office",
+          "confidence_level": "HIGH",
+          "notes": "UK official perspective on international affairs; tag the country concerned per item rather than inferring global or comprehensive local coverage."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office",
+          "evidence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "document_title": "Open Government Licence v3.0 and GOV.UK terms",
+          "license_name": "Open Government Licence v3.0",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Spoken: Source: UK Foreign, Commonwealth & Development Office. Show official item title/link and licence link, with: Contains public sector information licensed under the Open Government Licence v3.0. Identify the report as Briefsona’s original summary.",
+          "restrictions": "Atom id, updated timestamp labeled as update not first publication, same-origin canonical item link, verified issuing organization, dated foreign-policy action and affected jurisdiction derived transiently from first-party title/summary. Discard title and summary wording after extraction. UK position, not independent proof of external claims; verify issuer on the linked item and corroborate disputed facts separately with a counterpart, UN or authoritative public record. Exclude source-specific opt-outs, third-party content, personal or contact data, marks, graphics and quotes; no endorsement. OGL permits commercial adaptation within scope.",
+          "reviewed_at": "2026-12-14T15:43:42Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "No-auth HTTP GET 200 application/atom+xml; 16,232 bytes, 20 parsed entries; most recent update 2026-12-14 15:25:28 UTC. Observed ETag and public max-age=300. The official filtered index supplies the exact Atom link; the wildcard robots rule for /search/all does not govern this exact filter. UK position, not independent proof of external claims; verify issuer on the linked item and corroborate disputed facts separately with a counterpart, UN or authoritative public record. Exclude source-specific opt-outs, third-party content, personal or contact data, marks, graphics and quotes; no endorsement. OGL permits commercial adaptation within scope. Poll at most hourly; use conditional GET with ETag, single shared request, cap 1 MiB and honor Retry-After, 429, origin restrictions and policy changes; no published numeric route quota found. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:06.178906Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://www.gov.uk/search/news-and-communications?organisations%5B%5D=foreign-commonwealth-development-office",
+          "notes": "No-auth HTTP GET 200 application/atom+xml; 16,232 bytes, 20 parsed entries; most recent update 2026-12-14 15:25:28 UTC. Observed ETag and public max-age=300. The official filtered index supplies the exact Atom link; the wildcard robots rule for /search/all does not govern this exact filter."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:06.178906Z",
+          "http_status": 200,
+          "sample_item_count": 20,
+          "newest_item_date": "2026-12-14T15:25:28Z",
+          "evidence_url": "https://www.gov.uk/search/news-and-communications?organisations%5B%5D=foreign-commonwealth-development-office",
+          "notes": "No-auth HTTP GET 200 application/atom+xml; 16,232 bytes, 20 parsed entries; most recent update 2026-12-14 15:25:28 UTC. Observed ETag and public max-age=300. The official filtered index supplies the exact Atom link; the wildcard robots rule for /search/all does not govern this exact filter."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:06.178906Z",
+          "http_status": 200,
+          "sample_item_count": 20,
+          "newest_item_date": "2026-12-14T15:25:28Z",
+          "evidence_url": "https://www.gov.uk/search/news-and-communications?organisations%5B%5D=foreign-commonwealth-development-office",
+          "notes": "No-auth HTTP GET 200 application/atom+xml; 16,232 bytes, 20 parsed entries; most recent update 2026-12-14 15:25:28 UTC. Observed ETag and public max-age=300. The official filtered index supplies the exact Atom link; the wildcard robots rule for /search/all does not govern this exact filter."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=foreign-commonwealth-development-office",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-14T15:43:42Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "notes": "No-auth HTTP GET 200 application/atom+xml; 16,232 bytes, 20 parsed entries; most recent update 2026-12-14 15:25:28 UTC. Observed ETag and public max-age=300. The official filtered index supplies the exact Atom link; the wildcard robots rule for /search/all does not govern this exact filter. UK position, not independent proof of external claims; verify issuer on the linked item and corroborate disputed facts separately with a counterpart, UN or authoritative public record. Exclude source-specific opt-outs, third-party content, personal or contact data, marks, graphics and quotes; no endorsement. OGL permits commercial adaptation within scope. Poll at most hourly; use conditional GET with ETag, single shared request, cap 1 MiB and honor Retry-After, 429, origin restrictions and policy changes; no published numeric route quota found. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ]
+    },
+    {
+      "source": {
+        "slug": "eurostat",
+        "name": "Eurostat",
+        "publisher": "Eurostat",
+        "parent_organization": "European Commission",
+        "homepage_url": "https://ec.europa.eu/eurostat/",
+        "description": "European Commission statistical office; issues notices when multinational statistical datasets change.",
+        "source_class": "GOVERNMENT",
+        "country_code": "LU",
+        "language_code": "en",
+        "coverage_level": "INTERNATIONAL",
+        "licensing_status": "APPROVED_WITH_CONDITIONS",
+        "verification_status": "VERIFIED",
+        "notes": "Exact facts-only endpoint scope; no blanket publisher-wide or production approval."
+      },
+      "endpoints": [
+        {
+          "endpoint_url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+          "endpoint_name": "Eurostat catalogue statistical data update notices, English",
+          "endpoint_type": "RSS",
+          "documentation_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started/catalogue-api",
+          "authentication_type": "NONE",
+          "authentication_required": false,
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-14T15:42:06.478348Z",
+          "last_success_at": "2026-12-14T15:42:06.478348Z",
+          "last_http_status": 200,
+          "publication_frequency": "DAILY",
+          "refresh_interval_seconds": 43200,
+          "retention_period_seconds": 0,
+          "extraction_notes": "Anonymous HTTP 200 application/xml, 676,710 bytes, 2,077 parsed items, no ETag or Last-Modified observed. Newest publisher-local update 2026-12-14 11:00 Europe/Brussels (10:00 UTC); sample dataset EI_ISEN_M had UPDATED_DATASET_DATA. Official route docs name the URL and 11:00/23:00 Europe/Brussels schedule. Eurostat dataset identifier, controlled update category, release timestamp normalized from Europe/Brussels, validated official dataset link, and plain factual dataset subject. No statistic values, trends or geography inferred from the update notice alone.",
+          "publication_timezone": "Europe/Brussels",
+          "supports_etag": false,
+          "supports_last_modified": false
+        }
+      ],
+      "categories": [
+        {
+          "category_id": "international-news",
+          "relevance_score": 90,
+          "is_primary_category": true
+        }
+      ],
+      "coverage": [
+        {
+          "country_code": "AT",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "BE",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "BG",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "HR",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "CY",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "CZ",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "DK",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "EE",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "FI",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "FR",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "DE",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "GR",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "HU",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "IE",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "IT",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "LV",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "LT",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "LU",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "MT",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "NL",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "PL",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "PT",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "RO",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "SK",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "SI",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "ES",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "SE",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "IS",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "LI",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "NO",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        },
+        {
+          "country_code": "CH",
+          "coverage_type": "COUNTRY",
+          "geographic_evidence_url": "https://ec.europa.eu/eurostat/web/european-statistical-system",
+          "confidence_level": "HIGH",
+          "notes": "European Statistical System coverage across EU and EFTA countries; inclusion of a country varies by dataset. Reuse subject to item and third-party exclusions."
+        }
+      ],
+      "evidence": [
+        {
+          "endpoint_url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+          "evidence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "document_title": "Eurostat copyright and free re-use of data",
+          "license_name": "Eurostat free re-use with acknowledgement; CC BY 4.0 for EU-owned editorial content",
+          "commercial_use_allowed": "CONDITIONAL",
+          "automated_access_allowed": "CONDITIONAL",
+          "caching_allowed": "CONDITIONAL",
+          "ai_processing_allowed": "CONDITIONAL",
+          "summary_distribution_allowed": "CONDITIONAL",
+          "attribution_required": "YES",
+          "attribution_text": "Spoken: Source: Eurostat. Show European Commission, Eurostat, dataset title or identifier, official dataset link and applicable license; link CC BY 4.0 when applicable to EU-owned material and identify Briefsona’s changes.",
+          "restrictions": "Eurostat dataset identifier, controlled update category, release timestamp normalized from Europe/Brussels, validated official dataset link, and plain factual dataset subject. No statistic values, trends or geography inferred from the update notice alone. This route proves Eurostat posted an update notice, not that a statistic changed; confirm values and time periods separately from the official release and, where material, national data. This approval does not extend to dataset downloads, third-party and non-EU material with rights exceptions, editorial wording, marks or media; no endorsement.",
+          "reviewed_at": "2026-12-14T15:43:42Z",
+          "review_conclusion": "APPROVED_WITH_CONDITIONS",
+          "review_notes": "Anonymous HTTP 200 application/xml, 676,710 bytes, 2,077 parsed items, no ETag or Last-Modified observed. Newest publisher-local update 2026-12-14 11:00 Europe/Brussels (10:00 UTC); sample dataset EI_ISEN_M had UPDATED_DATASET_DATA. Official route docs name the URL and 11:00/23:00 Europe/Brussels schedule. This route proves Eurostat posted an update notice, not that a statistic changed; confirm values and time periods separately from the official release and, where material, national data. This approval does not extend to dataset downloads, third-party and non-EU material with rights exceptions, editorial wording, marks or media; no endorsement. At most twice daily at approximately 11:10 and 23:10 Europe/Brussels subject to documented release windows, 2 MiB cap and single shared retrieval; respect Retry-After, 429 and policy changes. No published numeric route quota found. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ],
+      "checks": [
+        {
+          "endpoint_url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:06.478348Z",
+          "http_status": 200,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started/catalogue-api",
+          "notes": "Anonymous HTTP 200 application/xml, 676,710 bytes, 2,077 parsed items, no ETag or Last-Modified observed. Newest publisher-local update 2026-12-14 11:00 Europe/Brussels (10:00 UTC); sample dataset EI_ISEN_M had UPDATED_DATASET_DATA. Official route docs name the URL and 11:00/23:00 Europe/Brussels schedule."
+        },
+        {
+          "endpoint_url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:06.478348Z",
+          "http_status": 200,
+          "sample_item_count": 2077,
+          "newest_item_date": "2026-12-14T10:00:00Z",
+          "evidence_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started/catalogue-api",
+          "notes": "Anonymous HTTP 200 application/xml, 676,710 bytes, 2,077 parsed items, no ETag or Last-Modified observed. Newest publisher-local update 2026-12-14 11:00 Europe/Brussels (10:00 UTC); sample dataset EI_ISEN_M had UPDATED_DATASET_DATA. Official route docs name the URL and 11:00/23:00 Europe/Brussels schedule."
+        },
+        {
+          "endpoint_url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+          "check_type": "FRESHNESS",
+          "result": "PASSED",
+          "checked_at": "2026-12-14T15:42:06.478348Z",
+          "http_status": 200,
+          "sample_item_count": 2077,
+          "newest_item_date": "2026-12-14T10:00:00Z",
+          "evidence_url": "https://ec.europa.eu/eurostat/web/user-guides/data-browser/api-data-access/api-getting-started/catalogue-api",
+          "notes": "Anonymous HTTP 200 application/xml, 676,710 bytes, 2,077 parsed items, no ETag or Last-Modified observed. Newest publisher-local update 2026-12-14 11:00 Europe/Brussels (10:00 UTC); sample dataset EI_ISEN_M had UPDATED_DATASET_DATA. Official route docs name the URL and 11:00/23:00 Europe/Brussels schedule."
+        },
+        {
+          "endpoint_url": "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss",
+          "check_type": "LICENSING",
+          "result": "CONDITIONAL",
+          "checked_at": "2026-12-14T15:43:42Z",
+          "http_status": null,
+          "sample_item_count": null,
+          "newest_item_date": null,
+          "evidence_url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "notes": "Anonymous HTTP 200 application/xml, 676,710 bytes, 2,077 parsed items, no ETag or Last-Modified observed. Newest publisher-local update 2026-12-14 11:00 Europe/Brussels (10:00 UTC); sample dataset EI_ISEN_M had UPDATED_DATASET_DATA. Official route docs name the URL and 11:00/23:00 Europe/Brussels schedule. This route proves Eurostat posted an update notice, not that a statistic changed; confirm values and time periods separately from the official release and, where material, national data. This approval does not extend to dataset downloads, third-party and non-EU material with rights exceptions, editorial wording, marks or media; no endorsement. At most twice daily at approximately 11:10 and 23:10 Europe/Brussels subject to documented release windows, 2 MiB cap and single shared retrieval; respect Retry-After, 429 and policy changes. No published numeric route quota found. No raw body retention by design; send only normalized allowlisted facts to the model for original reporting. No training, vendor reuse, author or contact harvesting, quotations, media or third-party content."
+        }
+      ]
+    }
+  ]
+}

@@ -2,14 +2,14 @@
 
 This summary is generated from the current SQLite catalog. Historical batch decisions are linked separately below.
 
-**453** sources cataloged; **324** endpoint-verified; **56** endpoint-verified with documented scoped commercial rights; **0** production-enabled.
+**457** sources cataloged; **328** endpoint-verified; **60** endpoint-verified with documented scoped commercial rights; **0** production-enabled.
 
-**65** source providers have **66** verified endpoints available for [automated fact gathering](exports/endpoint-reporting-decisions.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.
+**69** source providers have **70** verified endpoints available for [automated fact gathering](exports/endpoint-reporting-decisions.csv) under documented conditions. This separate count does not authorize verbatim reproduction or enable production.
 
 | Licensing status | All sources | Endpoint-verified sources |
 |---|---:|---:|
 | APPROVED | 2 | 2 |
-| APPROVED_WITH_CONDITIONS | 54 | 54 |
+| APPROVED_WITH_CONDITIONS | 58 | 58 |
 | REVIEW_REQUIRED | 362 | 237 |
 | PROHIBITED | 35 | 31 |
 | PAID_ONLY | 0 | 0 |

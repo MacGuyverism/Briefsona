@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 457 |
-| Endpoint-verified sources | 328 |
+| Unique sources cataloged | 557 |
+| Endpoint-verified sources | 331 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 362 |
+| Licensing review required | 462 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 297 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 300 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -27,8 +27,8 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Cybersecurity | 6 | 2 | 2 | 0 |
 | Daily Detour | 8 | 7 | 8 | 0 |
 | Entertainment | 6 | 0 | 0 | 0 |
-| Financial Markets | 19 | 10 | 14 | 0 |
-| Health & Medicine | 12 | 4 | 4 | 0 |
+| Financial Markets | 20 | 10 | 14 | 0 |
+| Health & Medicine | 13 | 4 | 4 | 0 |
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 19 | 8 | 9 | 0 |
@@ -42,7 +42,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Science | 17 | 5 | 6 | 0 |
 | Sports | 5 | 3 | 3 | 0 |
 | Technology | 8 | 1 | 2 | 0 |
-| Weather | 7 | 6 | 6 | 0 |
+| Weather | 8 | 6 | 6 | 0 |
 
 See [faith source coverage](faith-coverage.md) for the daily scripture / news split. Geographic counts below reflect explicit evidence records and include all technically verified sources.
 
@@ -63,7 +63,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | ES / (no subdivision) | 1 |
 | FI / (no subdivision) | 1 |
 | FR / (no subdivision) | 1 |
-| GB / (no subdivision) | 8 |
+| GB / (no subdivision) | 9 |
 | GB / GB-ENG | 2 |
 | GB / GB-LND | 1 |
 | GR / (no subdivision) | 1 |
@@ -82,6 +82,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | MT / (no subdivision) | 1 |
 | NL / (no subdivision) | 1 |
 | NO / (no subdivision) | 1 |
+| NZ / (no subdivision) | 2 |
 | PL / (no subdivision) | 1 |
 | PT / (no subdivision) | 1 |
 | RO / (no subdivision) | 1 |
@@ -181,7 +182,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **297/100** excluding known disqualifiers.
+- Endpoint verification: **300/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

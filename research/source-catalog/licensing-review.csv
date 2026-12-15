@@ -6,6 +6,7 @@ advertiser-democrat,Advertiser Democrat,REVIEW_REQUIRED,,
 akron-bugle,Akron Bugle,REVIEW_REQUIRED,,
 akron-com,Akron.com,REVIEW_REQUIRED,,
 alachua-today,Alachua Today,REVIEW_REQUIRED,,
+alamogordo-daily-news,Alamogordo Daily News,REVIEW_REQUIRED,,
 alaska-native-news,Alaska Native News,REVIEW_REQUIRED,,
 albion-news,Albion News,REVIEW_REQUIRED,,
 alexandria-times,Alexandria Times,REVIEW_REQUIRED,,
@@ -25,11 +26,13 @@ arizona-capitol-times,Arizona Capitol Times,REVIEW_REQUIRED,,
 arkansas-democrat-gazette,Arkansas Democrat Gazette,REVIEW_REQUIRED,,
 arkansas-times,Arkansas Times,REVIEW_REQUIRED,,
 art-institute-of-chicago,Art Institute of Chicago,REVIEW_REQUIRED,https://api.artic.edu/docs/,"The documented artworks response licenses description under CC BY 4.0 and other data under CC0, subject to linked site terms. The linked terms could not be inspected in this review and the prior API response used private/no-cache. Do not clear shared caching or assume broad scraping permission. A narrower fact-slice or offline dataset may be viable after resolving those restrictions."
+atchison-county-mail,Atchison County Mail,REVIEW_REQUIRED,,
 athens-county-independent,Athens County Independent,REVIEW_REQUIRED,https://athensindependent.com/contact/submit-a-correction/,"Original community coverage, dated civic listing observed. Noncommercial no-derivatives terms for original wording/photos do not settle automated facts, corroboration, retention or AI."
 athens-news-courier,Athens News Courier,REVIEW_REQUIRED,,
 augusta-free-press,Augusta Free Press,REVIEW_REQUIRED,,
 aurora-sentinel,Aurora Sentinel,REVIEW_REQUIRED,,
 australian-bureau-of-statistics,Australian Bureau of Statistics,REVIEW_REQUIRED,https://www.abs.gov.au/website-privacy-copyright-and-disclaimer,"General ABS material is CC BY 4.0 with exceptions. The published Indicator API terms belong to another ABS service; do not transfer them to Data API. The cataloged code-list endpoint last returned 503 so the actual dataset notices and rights could not be confirmed. Preserve as review, not an agency-wide prohibition. Supporting evidence: https://www.abs.gov.au/statistics/application-programming-interfaces-apis/data-api-user-guide/using-api"
+australian-government-department-of-health-disability-and-ageing,Australia Department of Health news,REVIEW_REQUIRED,,
 b-square-bulletin,The B Square Bulletin,REVIEW_REQUIRED,https://bsquarebulletin.com/republishing-guidelines/,"Independent publisher/editor Dave Askins. Conditional original article republication rules do not clear auto intake, retention or AI."
 badger-herald,Badger Herald,REVIEW_REQUIRED,,
 bainbridge-post-searchlight,Bainbridge Post-Searchlight,REVIEW_REQUIRED,,
@@ -46,6 +49,7 @@ big-island-video-news,Big Island Video News,REVIEW_REQUIRED,https://www.bigislan
 bisbee-observer,Bisbee Observer,REVIEW_REQUIRED,,
 bitterroot-star,Bitterroot Star,REVIEW_REQUIRED,https://bitterrootstar.com/about/,Copyright notice does not answer narrow reuse. Publisher reported 2020 ownership shared with other Montana titles; not independent from shared content.
 black-belt-news-network,Black Belt News Network,REVIEW_REQUIRED,https://www.blackbeltnewsnetwork.com/site/terms.html,Publisher limits copying and access means; no explicit commercial automated facts workflow.
+bladen-journal,Bladen Journal,REVIEW_REQUIRED,,
 boulder-city-review,Boulder City Review,REVIEW_REQUIRED,,
 bow-times,Bow Times,REVIEW_REQUIRED,,
 box-elder-news-journal,Box Elder News Journal,REVIEW_REQUIRED,,
@@ -53,9 +57,11 @@ brookings-register,Brookings Register,REVIEW_REQUIRED,,
 brownwood-news,Brownwood News,REVIEW_REQUIRED,,
 buckrail,Buckrail,REVIEW_REQUIRED,https://buckrail.com/terms-of-use/,Teton Media Works also owns Jackson Hole News and Guide and Jackson Hole Daily; filter out syndication. No documented commercial automated workflow.
 buddhistdoor-global,Buddhistdoor Global,REVIEW_REQUIRED,https://www.buddhistdoor.net/terms-of-use/,Verified latest dated Buddhist news. Terms section 7(f) asks for use requests; no commercial AI workflow permission documented.
+burns-times-herald,Burns Times Herald,REVIEW_REQUIRED,,
 business-lexington,Business Lexington,REVIEW_REQUIRED,,
 butler-collegian,Butler Collegian,REVIEW_REQUIRED,,
 calhoun-chronicle,Calhoun Chronicle,REVIEW_REQUIRED,,
+calhoun-liberty-journal,Calhoun-Liberty Journal,REVIEW_REQUIRED,,
 california-employment-development-department,California Employment Development Department,REVIEW_REQUIRED,https://data.ca.gov/docs/open-data-policy,"Reviewer verified published October 2026 CSV with state/MSA counts and rates. Dataset bears CC Attribution; do not cache signed storage redirects, confirm recurring update route and automation scope before approval. Not real-time."
 call-news,Call News,REVIEW_REQUIRED,,
 calvert-city-lake-news,Calvert City Lake News,REVIEW_REQUIRED,,
@@ -128,7 +134,10 @@ city-of-tacoma,City of Tacoma,REVIEW_REQUIRED,,
 city-of-tucson,City of Tucson,REVIEW_REQUIRED,,
 city-of-warwick,City of Warwick,REVIEW_REQUIRED,https://www.warwickri.gov/copyright,"Official website notice reserves rights in site content and cites the platform copyright separately. The City Centre project terms on a different subdomain do not license the cataloged city publishing site. No documented permission for the cataloged commercial automated retrieval, temporary caching, AI-assisted analysis, and original audio summary workflow was found."
 city-of-woonsocket,City of Woonsocket,REVIEW_REQUIRED,https://www.woonsocketri.gov/copyright,Copyright notice reserves site content rights; no public license for the automated commercial workflow documented.
+clark-county-gazette,Clark County Gazette,REVIEW_REQUIRED,,
+clayton-tribune,Clayton Tribune,REVIEW_REQUIRED,,
 clinicaltrials-gov,ClinicalTrials.gov,REVIEW_REQUIRED,https://clinicaltrials.gov/about-site/terms-conditions,"Official registry offers programmatic retrieval, but sponsors can submit protected narrative or other material. The request was restricted to general public trial-level registry fields; no individual participant or sponsor contact info was consumed or retained. Terms were discoverable but full applicable commercial downstream rights not verified; do not equate registration with endorsement or results with clinical advice."
+coalfield-progress,Coalfield Progress,REVIEW_REQUIRED,,
 college-voice,College Voice,REVIEW_REQUIRED,,
 colorado-information-marketplace,Colorado Information Marketplace,REVIEW_REQUIRED,https://data.colorado.gov/terms,"Official portal Terms prescribe an exact downstream disclaimer for applications using state-supplied data. Review dataset-specific commercial, audio and caching permissions in addition before enabling. Personal income here is a statistical aggregate; no personal information is recorded."
 columbia-gorge-news,Columbia Gorge News,REVIEW_REQUIRED,https://www.columbiagorgenews.com/site/terms.html,Observed December 3 items. Publisher testimony documents independent ownership and edition towns. Linked terms did not open in review; no bypass.
@@ -142,17 +151,29 @@ connecticut-office-of-policy-and-management,Connecticut Office of Policy and Man
 connecticut-office-of-the-attorney-general,Connecticut Office of the Attorney General,REVIEW_REQUIRED,https://portal.ct.gov/portal/policies/disclaimer/,State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented.
 connecticut-state-department-of-education,Connecticut State Department of Education,REVIEW_REQUIRED,https://portal.ct.gov/portal/policies/disclaimer/,State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented.
 consumer-financial-protection-bureau,Consumer Financial Protection Bureau,REVIEW_REQUIRED,https://www.consumerfinance.gov/privacy/website-privacy-policy/,"Exact HTTP 200 JSON with no complaint documents by size=0 and an aggregate total. No complaint narratives, allegations or person-level facts; version is a published corpus count, not current incidence. Before clearance confirm count semantics, terms and credits."
+cordova-times,Cordova Times,REVIEW_REQUIRED,,
 cornell-chronicle,Cornell Chronicle,REVIEW_REQUIRED,https://news.cornell.edu/about/copyright,"Chronicle grants text excerpting/reprinting in news or information media; photos and graphics have separate, restrictive terms. Publisher advertises automated RSS/JSON readers at https://news.cornell.edu/rss-feeds. Neither establishes bulk storage or third-party AI processing for this workflow; media-use grant is substantive but not a blanket ingestion license."
+corning-observer,Corning Observer,REVIEW_REQUIRED,,
 county-of-hawaii,County of Hawaii,REVIEW_REQUIRED,,
+crested-butte-news,Crested Butte News,REVIEW_REQUIRED,,
+crittenden-press,Crittenden Press,REVIEW_REQUIRED,,
 custer-county-chronicle,Custer County Chronicle,REVIEW_REQUIRED,https://myblackhillscountry.com/content/subscribe,Public index only; complete issues require subscription. Common owner with Hill City Prevailer.
+daily-chief-union,Daily Chief-Union,REVIEW_REQUIRED,,
+daily-democrat,Daily Democrat,REVIEW_REQUIRED,,
+daily-leader,Daily Leader,REVIEW_REQUIRED,,
+daily-press,Daily Press,REVIEW_REQUIRED,,
 dailyverses-net,DailyVerses.net,REVIEW_REQUIRED,https://dailyverses.net/website/web,World English Bible daily verse with a documented website embed. Use scoped offline eBible text option until non-widget voice redistribution and automation rights are clear.
 dakota-scout,Dakota Scout,REVIEW_REQUIRED,https://substack.com/tos,Publisher metro label; hosting terms are a lead not route permission.
+danville-advocate-messenger,Danville Advocate Messenger,REVIEW_REQUIRED,,
 department-of-finance-canada,Department of Finance Canada,REVIEW_REQUIRED,https://www.canada.ca/en/department-finance/corporate/terms-conditions.html,Department terms require clearance for commercial Crown reproduction; RSS is not a commercial reuse grant. Exclude verbatim broadcast or audio from this workflow pending a route for permitted source use.
 devils-lake-journal,Devils Lake Journal,REVIEW_REQUIRED,,
+dewitt-era-enterprise,DeWitt Era Enterprise,REVIEW_REQUIRED,,
 dhammatools,Dhammatools,REVIEW_REQUIRED,https://dhammatools.com/terms-of-service/,"Verified real daily Dhammapada verse, changes midnight UTC. The direct December 6 check still displayed a December 1 verse, so freshness failed. Use the SuttaCentral corpus for an independent rotation; do not promote this feed for current editions."
 district-of-columbia-department-of-human-services,District of Columbia Department of Human Services,REVIEW_REQUIRED,,
 dominion-post,Dominion Post,REVIEW_REQUIRED,,
 door-county-knock,Door County Knock,REVIEW_REQUIRED,https://doorcountyknock.org/privacy-policy,"Independent nonprofit serving Door County; dated local coverage observed. Visitor privacy is not authorization for raw retention, automated collection, AI or commercial reporting."
+dundee-observer,Dundee Observer,REVIEW_REQUIRED,,
+east-oregonian,East Oregonian,REVIEW_REQUIRED,,
 ecori-news,ecoRI News,REVIEW_REQUIRED,https://ecori.org/about/,"Official About page has an all-rights-reserved footer. The Providence Eye publishes credited ecoRI stories with express permission, sometimes edited for length, e.g. https://pvdeye.org/storm-of-the-century-brews-beneath-providence/ . Those examples support a negotiated route, not a blanket attribution-only grant. Public RSS and the generic robots allowance do not grant caching, commercial use, AI processing or audio distribution."
 edinburgh-festival-fringe-society,Edinburgh Festival Fringe Society,REVIEW_REQUIRED,https://www.edfringe.com/about-us/news-and-blog/,Official festival updates and blog. No grant located for automated commercial audio use.
 el-sol-news,El Sol News,REVIEW_REQUIRED,,
@@ -161,7 +182,12 @@ emmons-county-record,Emmons County Record,REVIEW_REQUIRED,,
 enid-buzz,Enid Buzz,REVIEW_REQUIRED,https://www.enidbuzz.com/privacy-policy/,"Original Enid community coverage observed; promotions are distinct from reporting. Site privacy policy is not an automation, raw storage or AI grant."
 ennis-madisonian,Ennis Madisonian,REVIEW_REQUIRED,,
 essex-news-daily,Essex News Daily,REVIEW_REQUIRED,,
+eufaula-tribune,Eufaula Tribune,REVIEW_REQUIRED,,
 eugene-weekly,Eugene Weekly,REVIEW_REQUIRED,,
+eureka-sentinel,Eureka Sentinel,REVIEW_REQUIRED,,
+explore-venango,Explore Venango,REVIEW_REQUIRED,,
+fairfield-sun,Fairfield Sun,REVIEW_REQUIRED,,
+farmville-herald,Farmville Herald,REVIEW_REQUIRED,,
 faulk-county-record,Faulk County Record,REVIEW_REQUIRED,,
 federal-aviation-administration,Federal Aviation Administration,REVIEW_REQUIRED,https://www.faa.gov/web_policies,"FAA's NAS Status user guide documents the XML view, and a test returned structured airport-status blocks. This data reflects a point in time, not schedules or airport closures beyond that time. Product-level commercial reuse, short-cache rules and any third-party operational data remain unconfirmed; no operational flight or navigation use."
 federal-deposit-insurance-corporation,Federal Deposit Insurance Corporation,REVIEW_REQUIRED,https://archive.fdic.gov/Content%20and%20Copyright,"Only institution names, state/city, certificate ID and failure date requested through the official data API. The FDIC archive copyright notice is limited to archive material; it does not alone clear all BankFind API content or use rights. Report dated facts, never depict FDIC insurance marks or imply endorsement."
@@ -170,48 +196,84 @@ federal-housing-finance-agency,Federal Housing Finance Agency,REVIEW_REQUIRED,ht
 film-independent,Film Independent,REVIEW_REQUIRED,https://www.filmindependent.org/privacy-policy/,Official independent film and Spirit Awards notices; no documented commercial automated newsroom grant.
 flathead-beacon,Flathead Beacon,REVIEW_REQUIRED,https://flatheadbeacon.com/terms/,"Documented Flathead Valley editorial geography, exact boundaries not mapped. Terms limit machine-readable downloads and bar commercial website use."
 foothills-forum,Foothills Forum,REVIEW_REQUIRED,https://foothillsforum.org/guidelines-creative-commons/,"Nonprofit rural feature and civic coverage; latest referenced dated article is not proof of a daily cadence. CC BY-NC-ND 4.0 terms cover specified republication, not commercial automation. Shared reports with Rappahannock News do not provide independent corroboration."
+forks-forum,Forks Forum,REVIEW_REQUIRED,,
+franklin-banner-tribune,Franklin Banner Tribune,REVIEW_REQUIRED,,
+franklin-county-times,Franklin County Times,REVIEW_REQUIRED,,
+freestone-county-times,Freestone County Times,REVIEW_REQUIRED,,
 fulton-county-news,Fulton County News,REVIEW_REQUIRED,,
+gant-daily,Gant Daily,REVIEW_REQUIRED,,
 garden-island,Garden Island,REVIEW_REQUIRED,,
 geetanjali,Geetanjali,REVIEW_REQUIRED,https://docs.geetanjaliapp.com/data.html,"Verified verse-of-the-day structured response. API data bundles multiple editions, modern translations and commentaries; the payload licence label alone does not clear all text or automated rebroadcast. Use only an exact separately cleared edition."
 glenwood-opinion-tribune,Glenwood Opinion-Tribune,REVIEW_REQUIRED,,
+goldthwaite-eagle,Goldthwaite Eagle,REVIEW_REQUIRED,,
+government-house-new-zealand,Governor-General of New Zealand updates,REVIEW_REQUIRED,,
+grand-coulee-star,Grand Coulee Star,REVIEW_REQUIRED,,
+grant-county-herald,Grant County Herald,REVIEW_REQUIRED,,
 green-river-star,Green River Star,REVIEW_REQUIRED,,
+greene-county-herald,Greene County Herald,REVIEW_REQUIRED,,
 greene-county-news-online,Greene County News Online,REVIEW_REQUIRED,https://greenecountynewsonline.com/,Original dated county reporting verified by public inspection. Site footer reserves rights; no applicable automation or AI terms found. No inference about the ownership of facts.
+hampton-chronicle,Hampton Chronicle,REVIEW_REQUIRED,,
 hardwick-gazette,The Hardwick Gazette,REVIEW_REQUIRED,https://hardwickgazette.org/policies/,"Publisher masthead identifies the named municipalities. Its content-sharing policy concerns a named network, not Briefsona; no permission for this exact automation, raw storage, AI, or corroboration found."
+harlan-tribune,Harlan Tribune,REVIEW_REQUIRED,,
+harrodsburg-herald,Harrodsburg Herald,REVIEW_REQUIRED,,
 harvard-gazette,Harvard Gazette,REVIEW_REQUIRED,https://news.harvard.edu/gazette/rss-feeds/,"Publisher provides all-stories and topic RSS for subscription. No directly applicable official terms granting commercial reuse, AI summaries, cache, or audio distribution located. Harvard Library, Harvard Health, DASH, and Harvard Web Publishing terms are separate services and do not clear the Gazette. Keep off."
 hawaii-tribune-herald,Hawaii Tribune-Herald,REVIEW_REQUIRED,,
 health-canada,Health Canada,REVIEW_REQUIRED,https://www.canada.ca/en/transparency/terms.html?lang=en,Public RSS is documented; general Crown reproduction terms and possible supplier rights mean commercial AI/cache/audio is unconfirmed. Unzoned RSS dates recorded at date granularity.
+hebron-journal-register,Hebron Journal-Register,REVIEW_REQUIRED,,
+hermiston-herald,Hermiston Herald,REVIEW_REQUIRED,,
 hindu-american-foundation,Hindu American Foundation,REVIEW_REQUIRED,https://www.hinduamerican.org/press-statements,"Verified advocacy organization press statements; primary sources for the organization’s positions, not independent news. Commercial automation not authorized by the statements page."
 hinduism-today,Hinduism Today,REVIEW_REQUIRED,https://www.hinduismtoday.com/terms-and-conditions/,Hindu Press International news and links. Mixed third-party and first-party content; digital edition terms do not clear the HPI workflow.
 houghton-lake-resorter,Houghton Lake Resorter,REVIEW_REQUIRED,,
 houston-herald,Houston Herald,REVIEW_REQUIRED,https://houstonherald.com/privacy-policy/,The publisher reported local ownership by Isaiah Buse; visitor privacy does not establish rights.
 hoy-en-delaware,Hoy En Delaware,REVIEW_REQUIRED,,
+hugoton-hermes,Hugoton Hermes,REVIEW_REQUIRED,,
+intelligencer,Intelligencer,REVIEW_REQUIRED,,
 internal-revenue-service,Internal Revenue Service,REVIEW_REQUIRED,https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-2023-zip-code-data-soi,"Exact CSV parsed by reviewer; it is a dated archive, not live tax news/current guidance. Only public ZIP aggregates are candidates; verify release and exact API/download, AI, retention and attribution policy before clearance."
 international-brotherhood-of-teamsters,International Brotherhood of Teamsters,REVIEW_REQUIRED,https://teamster.org/privacy-policy/,"Official privacy policy does not grant content reuse. The official newsroom https://teamster.org/Newsroom/ has public releases, but the audited pages disclose no commercial AI/cache/radio license. A separate Teamster magazine reproduction restriction is not treated as controlling the RSS feed."
 international-paralympic-committee,International Paralympic Committee,REVIEW_REQUIRED,https://www.paralympic.org/news,Official Paralympic and para sports news with publisher headlines; review content terms and each item’s rights before automation.
 iola-register,Iola Register,REVIEW_REQUIRED,https://www.iolaregister.com/terms-of-use,Publisher prohibits website content scraping; no exact override.
 iowa-department-of-management-local-budget-finance,Iowa Department of Management: Local Budget and Finance,REVIEW_REQUIRED,https://catalog.data.gov/dataset/city-budget-expenditures-by-fund-by-fiscal-year,"Dataset metadata updated August 4, 2026. Bounded sample began in fiscal 2009; latest represented fiscal year not checked. Annual self-reported beginning-of-year budgets are not expenditures and may be amended. Hold automated reporting until newest years, valid sample scope and local coverage are independently checked."
 iowa-department-of-management-local-budget-finance,Iowa Department of Management: Local Budget and Finance,REVIEW_REQUIRED,https://catalog.data.gov/dataset/local-government-tif-expenditures-by-project-debt,"Department of Management publishes the exact downloadable CSV on its state-managed Iowa Data Hub and licenses the dataset CC BY 4.0. The no-auth exact URL returned HTTP 200; a bounded in-memory parse of its ZIP-wrapped CSV showed 105 fiscal 2025 records, not a full dataset audit. Report dated entries from the Annual Urban Renewal Report as local-government-reported TIF expenditures, not live spending, future commitments or total debt. Confirm surprising claims with the exact official local report before air; do not generalize the bounded sample. Exclude project narrative, payee, debt tracking names and coordinates. At most quarterly and align to actual annual release; respect stricter origin directives and back off on errors. Parse only the expected member in memory with explicit size and entry limits, never extract paths or store raw bytes."
+iroquois-county-time-republic,Iroquois County Time-Republic,REVIEW_REQUIRED,,
+jal-record,Jal Record,REVIEW_REQUIRED,,
 jamestown-press,Jamestown Press,REVIEW_REQUIRED,https://www.jamestownpress.com/privacy-policy/,"No verified licensing for scraping, temporary articles, AI or commercial audio. No publisher-announced modern feed found; public HTML listing test is technical only."
+johnson-county-graphic,Johnson County Graphic,REVIEW_REQUIRED,,
 journal-opinion,Journal Opinion,REVIEW_REQUIRED,,
 jpcert-cc,JPCERT/CC,REVIEW_REQUIRED,https://www.jpcert.or.jp/english/,Publisher English security alert RSS lists dated defensive notices. No documented exact commercial workflow grant; verify final content rights and limits.
 ktoo-juneau-news,KTOO Juneau News,REVIEW_REQUIRED,,
 kuaf-ozarks-at-large,KUAF Ozarks at Large,REVIEW_REQUIRED,https://www.kuaf.com/privacy-policy,Local program includes wider northwest Arkansas; do not treat syndicated contributions as independent.
+lake-city-reporter,Lake City Reporter,REVIEW_REQUIRED,,
+lake-county-news,Lake County News,REVIEW_REQUIRED,,
+laurinburg-exchange,Laurinburg Exchange,REVIEW_REQUIRED,,
+lexington-leader,Lexington Leader,REVIEW_REQUIRED,,
 library-of-congress,Library of Congress,REVIEW_REQUIRED,https://guides.loc.gov/chronicling-america/about-the-collection,"Chronicling America is described as material believed in the public domain or with no known copyright restrictions; this is not a blanket worldwide license, and individual issues can have protected elements. The guide specifically distinguishes U.S. papers published more than 95 years ago, from newer material which may contain third-party works. LOC's copyright guidance at https://www.loc.gov/legal/security-copyright-and-privacy/understanding-copyright/ puts responsibility on reusers. The endpoint is a public automated loc.gov API. Approve only a separately enforced item filter for verifiable public-domain records, not unmarked scans, biographies, or later issues; no clip/audio assets."
+lincoln-county-record,Lincoln County Record,REVIEW_REQUIRED,,
 lookout-mountain-mirror,Lookout Mountain Mirror,REVIEW_REQUIRED,,
 lost-coast-outpost,Lost Coast Outpost,REVIEW_REQUIRED,https://lostcoastoutpost.com/faq/,Observed December 9 items; footer privacy link resolves to FAQ and does not grant this workflow.
+mad-river-union,Mad River Union,REVIEW_REQUIRED,,
+madison-enterprise-recorder,Madison Enterprise Recorder,REVIEW_REQUIRED,,
 manchester-ink-link,Manchester Ink Link,REVIEW_REQUIRED,https://manchester.inklink.news/terms-of-service/,"The publisher identifies Manchester as its focus. Public dated local listings observed. General website terms do not establish commercial automated access, retention, corroboration or AI processing on this exact route."
+manchester-times,Manchester Times,REVIEW_REQUIRED,,
 maryland-state-highway-administration,Maryland State Highway Administration,REVIEW_REQUIRED,https://opendata.maryland.gov/,"Public facilities dataset lists public infrastructure; use as reference only. No residential or personal files retained. Data access was verified, not a commercial/audio license; identify date and agency coverage limits for changes."
 massachusetts-education-to-career-research-and-data-hub,Massachusetts Education-to-Career Research and Data Hub,REVIEW_REQUIRED,https://www.mass.gov/info-details/about-the-e2c-hub,"Official aggregate data; endpoint sample device contains counts and cohorts, not individual student records. Confirm any small-cohort/use restrictions and the course of rights for commercial cache, AI use and audio. Statistical periods do not prove recent endpoint updating."
 maui-now,Maui Now,REVIEW_REQUIRED,https://mauinow.com/privacy-policy/,Dated locally scoped reports were visible. Some stories are partner or press material and cannot be used as independent corroboration of their origin. No applicable exact commercial automation grant found; lookup only.
 mcpherson-sentinel,McPherson Sentinel,REVIEW_REQUIRED,,
+meade-county-news,Meade County News,REVIEW_REQUIRED,,
+messenger,Messenger,REVIEW_REQUIRED,,
+met-office,UK Met Office news releases,REVIEW_REQUIRED,,
+miller-county-liberal,Miller County Liberal,REVIEW_REQUIRED,,
 minnesota-daily,Minnesota Daily,REVIEW_REQUIRED,,
+miss-lou-magazine,Miss-Lou Magazine,REVIEW_REQUIRED,,
 mississippi-free-press,Mississippi Free Press,REVIEW_REQUIRED,,
 mit-news,MIT News,REVIEW_REQUIRED,https://news.mit.edu/terms-of-use,"Terms offer RSS syndication and govern republication in web/print with prescribed article credits. Image licensing includes CC BY-NC-ND and is not a general text/audio grant. The document does not grant commercial AI audio or specify retention, and no inference of audio license is made. Do not cache or use for automated generation."
 moab-sun-news,Moab Sun News,REVIEW_REQUIRED,https://moabsunnews.com/policies/,Observed December 8 items; independent local ownership described. Editorial policy is not third-party automation permission.
+moody-county-enterprise,Moody County Enterprise,REVIEW_REQUIRED,,
 motif-magazine,Motif Magazine,REVIEW_REQUIRED,https://motifri.com/,"Publisher's home and About coverage information do not document a content license for Briefsona. A privacy policy discussing user/advertising data would not provide reproduction, caching, AI analysis or commercial audio rights. No applicable attribution-only license identified."
 mountain-advocate,The Mountain Advocate,REVIEW_REQUIRED,https://www.mountainadvocate.com/tos/,Contributor/posting terms do not grant commercial machine reading.
+mountain-lake-observer,Mountain Lake Observer,REVIEW_REQUIRED,,
 mountain-view-telegraph,Mountain View Telegraph,REVIEW_REQUIRED,,
 muncie-voice,Muncie Voice,REVIEW_REQUIRED,,
+mv-times,MV Times,REVIEW_REQUIRED,,
 nadig-newspapers,Nadig Newspapers,REVIEW_REQUIRED,,
 nasa-jet-propulsion-laboratory,NASA Jet Propulsion Laboratory,REVIEW_REQUIRED,https://www.jpl.nasa.gov/caltechjpl-privacy-policies-and-important-notices/,"JPL is operated by Caltech and its terms warn documents may be copyrighted and reproduction may require permission. The official RSS directory https://www.jpl.nasa.gov/rss/ invites reader subscriptions, not commercial AI/cache/audio use. The separate image-use policy does not grant news text rights."
 national-aeronautics-and-space-administration,National Aeronautics and Space Administration,REVIEW_REQUIRED,https://www.nasa.gov/nasa-brand-center/images-and-media/,NASA guidelines for AI/SI products distinguish factual source disclosure from attributing AI output to NASA and explicitly reject wording such as “according to NASA” in that context. The guidance sits within the media guidelines; do not assume a press-release excerpt or alternative spoken wording clears the proposed workflow. Keep NASA out of the mention-ready registry until the text-only retrieval and attribution scope can be documented. Supporting evidence: https://www.nasa.gov/rss-feeds
@@ -224,28 +286,50 @@ new-england-aquarium,New England Aquarium,REVIEW_REQUIRED,https://www.neaq.org/v
 new-jersey-economic-development-authority,New Jersey Economic Development Authority,REVIEW_REQUIRED,https://data.nj.gov/,Official historical program summary dataset. Verified bounded structured response; choose aggregate records only and not the separate underlying participant dataset. Confirm commercial treatments for generated narration and caching before production; historical content should never be presented as a current program.
 new-rockford-transcript,New Rockford Transcript,REVIEW_REQUIRED,https://www.newrockfordtranscript.com/terms,Site forbids commercial operation and scraping/RSS services absent authorization; commonly owned Foster County title is not independent.
 new-york-state-department-of-labor,New York State Department of Labor,REVIEW_REQUIRED,https://data.ny.gov/dataset/OPEN-NY-Terms-Of-Use/77gx-ii52,Official state data API documented by https://data.ny.gov/developers. Data rows support statewide and substate workforce stories; recent year observed in bounded sample not an upload timestamp. Dataset-specific attribution and downstream commercial AI/audio rights not established from portal access.
+new-zealand-government-beehive,Beehive ministerial releases,REVIEW_REQUIRED,,
+new-zealand-ministry-of-health,New Zealand Ministry of Health media releases and news,REVIEW_REQUIRED,,
+new-zealand-treasury,New Zealand Treasury news and updates,REVIEW_REQUIRED,,
 newkirk-herald-journal,Newkirk Herald Journal,REVIEW_REQUIRED,,
 newport-buzz,Newport Buzz,REVIEW_REQUIRED,https://thenewportbuzz.com/privacy,"Publisher's public About page links the Privacy Policy, but neither supplies a commercial content reuse or processing license for our workflow. A GPTBot disallow is not a grant for a different agent or for AI inference. No general attribution-only grant documented."
 newport-this-week,Newport This Week,REVIEW_REQUIRED,https://www.newportthisweek.com/privacy-policy/,"Privacy is not a reuse grant; no documented commercial automated access, caching or AI audio rights."
+news-and-record,News and Record,REVIEW_REQUIRED,,
 news-from-brown,News from Brown,REVIEW_REQUIRED,https://ogc.brown.edu/legal-resources/faqs,Copyright guidance is educational and not an external reuse licence. No published commercial retrieval or audio authorization confirmed.
+news-press,News Press,REVIEW_REQUIRED,,
 nflverse,nflverse,REVIEW_REQUIRED,https://github.com/nflverse/nfldata,Project-published historical/current game data. Upstream data rights are distinct from package code rights; do not assume MIT covers all game data.
+nome-nugget,Nome Nugget,REVIEW_REQUIRED,,
+observer,Observer,REVIEW_REQUIRED,,
 observer-reporter,Observer-Reporter,REVIEW_REQUIRED,,
 office-of-the-governor-of-connecticut,Office of the Governor of Connecticut,REVIEW_REQUIRED,https://portal.ct.gov/portal/policies/disclaimer/,State portal policy discusses public information and third-party material; the specific tourist-content prohibition is not transferred to these news pages. No commercial AI/caching/source-specific grant documented.
+ogemaw-county-herald,Ogemaw County Herald,REVIEW_REQUIRED,,
 oklahoma-gazette,Oklahoma Gazette,REVIEW_REQUIRED,,
 oregon-newsroom,Oregon Newsroom,REVIEW_REQUIRED,https://data.oregon.gov/developers,Official state portal dataset yielded records; exact commercial narration and temporary caching terms were not located. State works are not U.S. federal government works. Restrict any proposed use to agency-authored material only after rights are reviewed.
 organisation-of-islamic-cooperation,Organisation of Islamic Cooperation,REVIEW_REQUIRED,https://www.oic-oci.org/en,"Official statements with dated items, not independent journalism. No grant for automated commercial audio found."
+oscoda-county-herald,Oscoda County Herald,REVIEW_REQUIRED,,
 ouray-county-plaindealer,Ouray County Plaindealer,REVIEW_REQUIRED,https://www.ouraynews.com/2026/06/03/plaindealer-promise-human-powered/,"Observed December 2 items. Locally owned according to June 11, 2025 publisher announcement; AI policy describes own reporting, not outside permissions."
+ozark-county-times,Ozark County Times,REVIEW_REQUIRED,,
+pahrump-valley-times,Pahrump Valley Times,REVIEW_REQUIRED,,
 panolian,Panolian,REVIEW_REQUIRED,,
+park-record,Park Record,REVIEW_REQUIRED,,
 parsippany-focus,Parsippany Focus,REVIEW_REQUIRED,,
 patagonia-regional-times,Patagonia Regional Times,REVIEW_REQUIRED,https://patagoniaregionaltimes.org/privacy-policy/,Observed December 8 items; privacy policy is not an automated-use grant.
+peninsula-daily-news,Peninsula Daily News,REVIEW_REQUIRED,,
 pennsylvania-department-of-labor-industry,Pennsylvania Department of Labor & Industry,REVIEW_REQUIRED,https://data.pa.gov/stories/s/Commonwealth-of-Pennsylvania-Open-Data-Portal-info/myf2-zg4e/,"Official state portal provides county aggregate economics. The endpoints do not carry a confirmed reuse license here. Federal program provenance does not automatically clear the state data edition or accompanying content; check item-level license, sampling dates and attribution before any commercial use."
+people-s-defender,People's Defender,REVIEW_REQUIRED,,
 pew-research-center,Pew Research Center,REVIEW_REQUIRED,https://www.pewresearch.org/about/terms-and-conditions/,"These terms positively allow broadcast, sale and adaptation of eligible Center content with proper citation, preserved notices and no endorsement. Unauthorized automation is prohibited, and principal-part republication normally requires permission, with a limited feed/widget exception. No authorized machine endpoint has been verified for this source; do not generalize the separate survey dataset terms."
+philip-pioneer-review,Philip Pioneer-Review,REVIEW_REQUIRED,,
+pioneer-tribune,Pioneer-Tribune,REVIEW_REQUIRED,,
+pocahontas-star-herald,Pocahontas Star Herald,REVIEW_REQUIRED,,
+ponca-city-news,Ponca City News,REVIEW_REQUIRED,,
+pope-county-tribune,Pope County Tribune,REVIEW_REQUIRED,,
+press-news-journal,Press-News Journal,REVIEW_REQUIRED,,
 providence-college-news,Providence College News,REVIEW_REQUIRED,https://www.providence.edu/terms-of-use/,University reserves rights to editorial materials and requires permission or lawful basis to make copies. Directory restrictions are a separate use case. No commercial audio grant.
 purcell-register,Purcell Register,REVIEW_REQUIRED,,
 quran-widget,Quran Widget,REVIEW_REQUIRED,https://www.quranwidget.com/en/daily-quran-verse,"Publisher renders a daily verse, rotating through seven selections at midnight UTC. Translation provenance and reuse permission for the service are unconfirmed; not cleared for extraction."
+rangely-herald-times,Rangely Herald Times,REVIEW_REQUIRED,,
 record-north-shore,The Record North Shore,REVIEW_REQUIRED,https://www.therecordnorthshore.org/privacy-policy/,Independent nonprofit. Privacy notice does not grant rights to collect or retain article bodies.
 recording-academy,Recording Academy,REVIEW_REQUIRED,https://www.grammy.com/press-room/,Official Recording Academy and Grammy announcements; article and promotional material rights not cleared.
 reserve-bank-of-australia,Reserve Bank of Australia,REVIEW_REQUIRED,https://www.rba.gov.au/copyright/,"Section 5 permits commercial public communication subject to proper credit, no endorsement, preservation of data accuracy, excluded third-party content, and telling customers the data are available free if charging for access. Scope to unaltered numerical rates and original context only, not images/press text. Dataset-specific permissions do not expressly resolve the AI analysis workflow; retain review until implementation and legal scope are settled."
+reserve-bank-of-new-zealand,Reserve Bank of New Zealand monetary policy statements,REVIEW_REQUIRED,,
 rhode-island-attorney-general,Rhode Island Attorney General,REVIEW_REQUIRED,https://www.ri.gov/policies/copyright/,"https://riag.ri.gov/press-releases links the state policy, which supports copying compiled site information, not wholesale automated use of agency and court documents. The RSS directory (https://www.ri.gov/rss/) lists the exact agency feed, but the catalog found it stale. No express commercial AI/audio or automated HTML grant on the current press index. Segregate office-issued notices from court filings, exhibits, third-party information, victim details and nonpublic investigatory material (https://webserver.rilegislature.gov/Statutes/TITLE38/38-2/38-2-2.htm)."
 rhode-island-board-of-elections,Rhode Island Board of Elections,REVIEW_REQUIRED,https://www.ri.gov/policies/copyright/,"https://elections.ri.gov/meetings links statewide policy. The directory (https://www.ri.gov/rss/) lists the exact press RSS, but catalog found a stale feed and no usable parsed publication items on the meetings page. No express commercial AI/audio or automated HTML grant. Separate election dates and aggregate results from personal voter records, registrations and complaints; protection of addresses is documented at https://vote.sos.ri.gov/Voter/VoterRights ."
 rhode-island-college-news,Rhode Island College News,REVIEW_REQUIRED,,
@@ -270,9 +354,11 @@ rhody-today,Rhody Today,REVIEW_REQUIRED,https://web.uri.edu/external-relations/m
 rihousing,RIHousing,REVIEW_REQUIRED,,
 rijksmuseum,Rijksmuseum,REVIEW_REQUIRED,https://data.rijksmuseum.nl/policy/information-and-data-policy/,"Official keyless OAI-PMH is documented. Metadata for eligible public-domain objects may be reusable, but the cataloged endpoint returns format declarations, not labeled object records. Do not extrapolate the policy to every object or to third-party media. Verify an item endpoint and its exact rights labels. Supporting evidence: https://data.rijksmuseum.nl/docs/oai-pmh/"
 rio-grande-sun,Rio Grande Sun,REVIEW_REQUIRED,,
+robesonian,Robesonian,REVIEW_REQUIRED,,
 roger-williams-university-news,Roger Williams University News,REVIEW_REQUIRED,https://www.rwu.edu/site-policies,No specific authorization for automated commercial ingestion or audio distribution located.
 rogue-river-press,Rogue River Press,REVIEW_REQUIRED,,
 sabetha-herald,The Sabetha Herald,REVIEW_REQUIRED,https://www.sabethaherald.com/,"Observed original local reporting. No applicable website permission for automation, retention or AI was found; print advertising policies do not settle those rights."
+salamanca-press,Salamanca Press,REVIEW_REQUIRED,,
 salish-current,Salish Current,REVIEW_REQUIRED,https://salish-current.org/privacy-policy/,Observed December 9 items; independent nonprofit; visitor privacy policy is not a commercial automated-access grant.
 salvetoday,SALVEtoday,REVIEW_REQUIRED,https://salve.edu/privacy-policy,The privacy policy does not license editorial content. Source-specific AI and commercial summary rights remain unknown.
 san-antonio-report,San Antonio Report,REVIEW_REQUIRED,https://sanantonioreport.org/terms-of-service/,Independent nonprofit. Site terms restrict personal/noncommercial use and server copies; article rights not a substitute for exact facts-only permission. Do not poll or cache under the documented scope.
@@ -281,8 +367,13 @@ sandpoint-reader,Sandpoint Reader,REVIEW_REQUIRED,https://sandpointreader.com/in
 scroll,Scroll,REVIEW_REQUIRED,,
 seattle-department-of-transportation,Seattle Department of Transportation,REVIEW_REQUIRED,,
 seattle-times,Seattle Times,REVIEW_REQUIRED,,
+seldovia-gazette,Seldovia Gazette,REVIEW_REQUIRED,,
+sentinel,Sentinel,REVIEW_REQUIRED,,
 seven-days,Seven Days,REVIEW_REQUIRED,,
 seward-county-independent,Seward County Independent,REVIEW_REQUIRED,https://www.sewardindependent.com/,"Public local stories and issue dated December 9; publisher masthead identifies Sweet Tea Media. No applicable commercial automation, raw storage or AI grant found."
+shawano-leader,Shawano Leader,REVIEW_REQUIRED,,
+shawnee-news-star,Shawnee News-Star,REVIEW_REQUIRED,,
+shawnee-sun,Shawnee Sun,REVIEW_REQUIRED,,
 sheridan-media,Sheridan Media,REVIEW_REQUIRED,,
 sikhnet,SikhNet,REVIEW_REQUIRED,https://sikhnet.com/pages/copyright-policy,Daily Golden Temple Hukamnama verified. Rights to English translations and audio remain distinct; SikhNet fair use of third-party works does not transfer.
 sikhnet,SikhNet,REVIEW_REQUIRED,https://sikhnet.com/pages/copyright-policy,Verified faith newsroom; third-party attribution and SikhNet content terms do not clear automated commercial reuse.
@@ -313,6 +404,8 @@ the-new-bedford-light,The New Bedford Light,REVIEW_REQUIRED,https://newbedfordli
 the-rhode-island-college-anchor,The Rhode Island College Anchor,REVIEW_REQUIRED,https://www.anchorweb.org/about-us,"About and masthead establish identity, not permission to cache, use AI or redistribute."
 the-sikh-coalition,The Sikh Coalition,REVIEW_REQUIRED,https://www.sikhcoalition.org/privacy-policy/,"Verified Sikh civil rights press release archive; organization perspective, not independent reporting. No rights grant found."
 the-voice-of-blythewood-and-fairfield-county,The Voice of Blythewood and Fairfield County,REVIEW_REQUIRED,,
+therapeutic-goods-administration,Australia TGA market actions and recalls,REVIEW_REQUIRED,,
+thomasville-times,Thomasville Times,REVIEW_REQUIRED,,
 town-line,The Town Line,REVIEW_REQUIRED,https://townline.org/about-us/,"Publisher names these eight communities; the December 10 issue was observed. Free public display does not establish automated commercial access, AI or raw retention."
 town-of-barrington,Town of Barrington,REVIEW_REQUIRED,https://www.barrington.ri.gov/copyright,"The linked notice reserves municipal site-content rights and separately identifies the CivicPlus platform copyright. The notice is not a license for this workflow. No documented permission for the cataloged commercial automated retrieval, temporary caching, AI-assisted analysis, and original audio summary workflow was found."
 town-of-bristol,Town of Bristol,REVIEW_REQUIRED,https://www.bristolri.gov/copyright,"The linked notice reserves municipal site-content rights and separately identifies the CivicPlus platform copyright. The notice is not a license for this workflow. No documented permission for the cataloged commercial automated retrieval, temporary caching, AI-assisted analysis, and original audio summary workflow was found."
@@ -346,6 +439,7 @@ town-of-west-warwick,Town of West Warwick,REVIEW_REQUIRED,https://westwarwickri.
 town-of-westerly,Town of Westerly,REVIEW_REQUIRED,https://westerlyri.gov/site/copyright,"Official notice reserves rights in town site content. The cataloged RSS directory path was blocked by robots.txt during endpoint testing, so do not fetch it automatically. No documented permission for the cataloged commercial automated retrieval, temporary caching, AI-assisted analysis, and original audio summary workflow was found."
 transport-canada,Transport Canada,REVIEW_REQUIRED,https://www.canada.ca/en/transparency/terms.html?lang=en,"Recall bulletin is machine-accessible; commercial Crown reproduction and third-party material are not cleared. Approximate timing is the feed’s update, not the underlying recall event."
 transport-for-london,Transport for London,REVIEW_REQUIRED,https://tfl.gov.uk/info-for/open-data-users,"Anonymous test returned current tube line records; TfL separately requires transport data terms and offers API registration. Verify exact endpoint terms, attribution and production access requirements before enabling."
+tullahoma-news,Tullahoma News,REVIEW_REQUIRED,,
 u-s-census-bureau,U.S. Census Bureau,REVIEW_REQUIRED,https://www.census.gov/about/policies/citation.html,"Documented Economic Indicators RSS uses a separate endpoint from the Census Data API and is meant for automated readers (https://www.census.gov/about/contact-us/feeds.html). Census cites reuse as a reason for citation guidance; that page is not a rights grant covering mixed RSS text and linked material. The Census API terms at https://www.census.gov/data/developers/about/terms-of-service.html are scoped to the API, not this RSS. Consider separately scoped public-domain agency numerical releases; do not imply Census made any independently derived estimate. Do not collect restricted microdata."
 u-s-department-of-housing-and-urban-development,U.S. Department of Housing and Urban Development,REVIEW_REQUIRED,https://www.huduser.gov/portal/about/gtr_guide.pdf,"Verified two workbook sheets. Covers year-specific official rent estimates by area/bedrooms, not property listings; verify local schedule and exceptions. Review HUD User automated/AI terms separately."
 u-s-environmental-protection-agency,U.S. Environmental Protection Agency,REVIEW_REQUIRED,https://www.epa.gov/web-policies-and-procedures/epa-disclaimers,"Official bounded Envirofacts example returned product names, company identifiers and qualification metadata. EPA's generic policies distinguish EPA-authored geospatial data from possibly protected documents and privately contributed materials; this mixed product dataset is not the geospatial category. Retain only research metadata pending exact rights and never promote labels as an endorsement."
@@ -360,6 +454,12 @@ waitsburg-times,Waitsburg Times,REVIEW_REQUIRED,,
 wakulla-sun,The Wakulla Sun,REVIEW_REQUIRED,https://thewakullasun.com/unused/privacy-policy/,Visitor privacy is not a retrieval or AI-use grant. Official January 2025 masthead names Hot Water Publishing.
 washington-state-office-of-financial-management,Washington State Office of Financial Management,REVIEW_REQUIRED,https://data.wa.gov/stories/s/About-Us/deyb-4xxs/,"Official 1990 to present jurisdiction aggregates observed through the open platform; no personal records. Locate dataset-specific commercial/caching/audio and state credit requirements before enabling. Current-year field verifies data coverage, not an actual publication timestamp."
 weelunk,Weelunk,REVIEW_REQUIRED,,
+west-bend-news,West Bend News,REVIEW_REQUIRED,,
+western-nebraska-observer,Western Nebraska Observer,REVIEW_REQUIRED,,
+wet-mountain-tribune,Wet Mountain Tribune,REVIEW_REQUIRED,,
+whitehall-ledger,Whitehall Ledger,REVIEW_REQUIRED,,
+wiregrass-farmer,Wiregrass Farmer,REVIEW_REQUIRED,,
+wiscasset,Wiscasset,REVIEW_REQUIRED,,
 worcester-business-journal,Worcester Business Journal,REVIEW_REQUIRED,,
 worthy-news,Worthy News,REVIEW_REQUIRED,https://www.worthynews.com/republishing-policy,Christian faith and world news syndication is explicitly encouraged; verify AI processing and paid-audio distribution and exclude third-party wire material before considering automation.
 wtip-cook-county,WTIP North Shore Community Radio,REVIEW_REQUIRED,https://wtip.org/about-us/,Local broadcast footprint is not a geographic radius. No documented commercial retrieval or AI grant.

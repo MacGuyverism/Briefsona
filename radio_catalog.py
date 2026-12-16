@@ -55,6 +55,12 @@ def read_snapshot(root, *, version=2):
                     raise ValueError("Reporting decision refers to another endpoint")
                 row["reporting_decision"] = decision
                 row["reporting_scope"] = scopes.get(key)
+        if db.execute("select 1 from sqlite_master where name='preview_endpoint_reviews'").fetchone():
+            for review in db.execute("select * from preview_endpoint_reviews order by reviewed_at"):
+                entry = dict(review)
+                entry.pop("endpoint_id")
+                entry["scope"] = json.loads(entry["scope"]) if entry["scope"] is not None else None
+                rows[review["endpoint_id"]].setdefault("preview_reviews", []).append(entry)
         for key, row in rows.items():
             row["access"] = dict(db.execute("select * from source_endpoints where endpoint_id=?", (key,)).fetchone())
             row["evidence"] = [dict(r) for r in db.execute(

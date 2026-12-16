@@ -50,6 +50,17 @@ a published job row. Use Retrieve broadcast on the loaded station, then Play.
 
 ### Catalog approval for station production
 
+Hosted preview uses the [source onboarding policy](https://github.com/MacGuyverism/chatgpt-radio/blob/research/source-catalog/SOURCE_ONBOARDING.md).
+Enable the preview policy only in the preview database. Apply documented
+exact-route reviews with `briefsona_research.apply_preview_endpoint_review`.
+Eligible findings automatically create an approval. A blocking finding
+revokes the current approval. Keep original publisher evidence and use
+attributed fact notes with canonical links. Picker readiness requires a
+current fact visible to that owner and worker. Production follows the
+approval process below.
+
+
+
 Apply the catalog migrations through `202612070003_catalog_fact_access.sql` before
 deploying the station worker that calls `read_station_facts`. Stage a pinned v3
 catalog and choose its commit in the singleton `briefsona_research.production_catalog`
@@ -64,3 +75,7 @@ also excludes approvals for other commits. Reapproval creates a new approval
 ID; previously reviewed facts require review under that approval before reuse.
 Existing facts without an approval ID are excluded. Restriction changes do not
 recall facts already returned to an in-flight worker.
+
+To apply catalog preview reviews to matching active routes, run
+`python radio_catalog_stage.py REPOSITORY REVIEW_COMMIT --apply-preview-reviews ACTIVE_COMMIT`
+against the preview database. Enable the preview policy before running this import.

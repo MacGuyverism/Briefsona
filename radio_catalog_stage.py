@@ -45,12 +45,29 @@ def main():
     parser.add_argument("repository", type=Path)
     parser.add_argument("revision")
     parser.add_argument("--stage", action="store_true", help="Write to the catalog database using CATALOG_DATABASE_URL")
+    parser.add_argument("--apply-preview-reviews", metavar="ACTIVE_REVISION",
+                        help="Apply documented reviews to matching routes in the active preview revision")
     args = parser.parse_args()
     commit, data = snapshot(args.repository, args.revision)
     if args.stage:
         import psycopg
         with psycopg.connect(os.environ["CATALOG_DATABASE_URL"]) as conn:
             conn.execute("select briefsona_research.stage_snapshot(%s,%s::jsonb)", (commit, json.dumps(data)))
+    if args.apply_preview_reviews:
+        import psycopg
+        with psycopg.connect(os.environ["CATALOG_DATABASE_URL"]) as conn:
+            for endpoint in data["endpoints"]:
+                reviews = endpoint.get("preview_reviews", [])
+                if not reviews:
+                    continue
+                review = reviews[-1].copy()
+                scope = review.pop("scope")
+                conn.execute(
+                    "select briefsona_research.apply_preview_endpoint_review(%s,%s,%s,%s::jsonb,%s::jsonb)",
+                    (args.apply_preview_reviews, endpoint["endpoint_id"], endpoint["endpoint_url"],
+                     json.dumps(review | {"review_catalog_revision": commit}),
+                     json.dumps(scope) if scope is not None else None),
+                )
     print(commit, "staged" if args.stage else "validated", {key: len(rows) for key, rows in data.items() if isinstance(rows, list)})
 
 

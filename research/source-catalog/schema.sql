@@ -622,3 +622,21 @@ INSERT INTO categories(category_id,category_name,description) VALUES
     ('religion-faith', 'Religion & Faith', 'News and resources across traditions, denominations and beliefs.');
 
 COMMIT;
+
+-- Preview evidence is independent of production policy and publisher consent.
+CREATE TABLE preview_endpoint_reviews (
+    endpoint_id TEXT NOT NULL REFERENCES source_endpoints(endpoint_id),
+    reviewed_at TEXT NOT NULL CHECK (datetime(reviewed_at) IS NOT NULL),
+    policy_finding TEXT NOT NULL CHECK (policy_finding IN (
+        'PERMITTED', 'NO_PUBLISHED_POLICY', 'NO_APPLICABLE_POLICY', 'AMBIGUOUS',
+        'SILENT_ON_AUTOMATION', 'UNCLEAR_COMMERCIAL_USE', 'SILENT_ON_AI',
+        'PROHIBITED', 'PAYMENT_REQUIRED', 'CREDENTIALS_UNAVAILABLE',
+        'ACCESS_BLOCKED', 'TECHNICAL_FAILURE')),
+    evidence_url TEXT NOT NULL CHECK (evidence_url LIKE 'https://_%'),
+    notes TEXT NOT NULL CHECK (length(trim(notes)) > 0),
+    fact_evidence_url TEXT CHECK (fact_evidence_url LIKE 'https://_%'),
+    scope TEXT CHECK (json_valid(scope) AND json_type(scope) = 'object'),
+    CHECK (policy_finding IN ('PROHIBITED', 'PAYMENT_REQUIRED', 'CREDENTIALS_UNAVAILABLE',
+        'ACCESS_BLOCKED', 'TECHNICAL_FAILURE') OR (fact_evidence_url IS NOT NULL AND scope IS NOT NULL)),
+    PRIMARY KEY (endpoint_id, reviewed_at)
+);

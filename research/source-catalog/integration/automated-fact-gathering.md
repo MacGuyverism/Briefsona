@@ -17,3 +17,7 @@ The [complete decision register](../exports/endpoint-reporting-decisions.csv) is
 For approved facts-only routes, raw bytes may be parsed only in memory. Only allowed factual fields go to the AI; no article or feed payloads, no persistent raw cache and no model training or vendor reuse. Do not turn a copyright grant into an automation grant. Scripture text routes remain separately classified; a factual verse reference does not permit reading the verse text from that endpoint.
 
 Resolve an entered URL using the normalized exact endpoint only. Review unknown paths, query variants and redirects separately; never retrieve an unknown URL just because it shares a hostname with a known source. This catalog behavior is testable offline and is not yet a production app change.
+
+## Hosted preview approval
+
+The [governing preview policy](../../../SOURCE_ONBOARDING.md#governing-preview-approval-policy) applies to every runner. The existing production decision register records production eligibility and publisher evidence. The preview review table records exact-route decisions and technical evidence separately. Missing or ambiguous permission alone does not prevent preview approval.

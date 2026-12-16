@@ -37,9 +37,10 @@ for hosted activation. Use hosted preview by default.
 
 5. Record the exact endpoint decision using the existing review schemas. Include
    terms evidence, allowed fields and use, attribution, limits and corroboration
-   requirements. Apply approval with existing authority. Where approval is
-   pending, hand off a review-ready record. Do not transfer approval across
-   routes. Keep Sefaria inactive for audit per the existing decision.
+   requirements. Automatically approve eligible routes in hosted preview under the
+   owner’s standing authorization. Review publisher evidence for applicable
+   restrictions. No individual sign-off or affirmative publisher grant is
+   needed. Do not transfer approval across routes. Keep Sefaria inactive for audit per the existing decision.
 6. Update the catalog input and review records, preserving stable IDs and check
    history. From `research/source-catalog`, run `python3 catalog.py` and
    `python3 catalog.py --validate-only`. Inspect the changed exports and commit
@@ -70,5 +71,27 @@ Luna can use steps 1–4 on a discovery schedule and deliver one tagged record p
 endpoint for the research session. Give Luna this runbook or read access to the
 branch. The research session owns steps 5–7. Running the full workflow from a
 scheduled agent requires an execution environment with the checkout, authorized
-Git and preview access, and any human approval step the catalog requires. Keep
+Git and preview access, and the preview approval workflow. Keep
 service credentials in the execution environment's secret bindings.
+
+## Governing preview approval policy
+
+Approve a technically verified exact endpoint when it provides usable facts
+for original, attributed reporting and no specific applicable restriction
+prevents the intended use. Explicit permission, no published or applicable
+policy, ambiguity, and silence about automation, commercial use or AI-assisted
+reporting all qualify. Record the actual policy finding, evidence URLs and
+review date. Preserve evidence hyperlinks and publisher credit.
+
+Exclude applicable prohibitions, required payments, unavailable credentials,
+access blocks and failed technical verification. Treat an HTTP success or a
+list of parsed headlines as access evidence. Verify a usable fact with its
+canonical evidence as part of technical verification. Reuse prior evidence
+when it establishes those conditions. Reassess older holds and rejections
+under this rule. Revoke approval if a subsequent review finds an applicable
+restriction and retain the decision history.
+
+Apply this policy to all runners, including Luna. Preview approval is
+independent of production eligibility. An approved endpoint with expired
+facts stays selectable when otherwise eligible. Facts ready requires a
+current verified fact and confirmation through the picker and worker.

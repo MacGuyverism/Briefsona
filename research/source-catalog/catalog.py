@@ -584,6 +584,20 @@ def main():
     apply_licensing_audits(db)
     apply_fact_gathering_reviews(db)
     apply_endpoint_reporting_scopes(db)
+    for batch in sorted((HERE / "preview-reviews").glob("*.json")):
+        for row in json.loads(batch.read_text(encoding="utf-8")):
+            endpoint = db.execute(
+                "select endpoint_id from source_endpoints where endpoint_url = ?",
+                (row["endpoint_url"],),
+            ).fetchall()
+            if len(endpoint) != 1:
+                raise ValueError(f"Preview review must match one exact route: {row['endpoint_url']}")
+            db.execute(
+                "insert into preview_endpoint_reviews values (?, ?, ?, ?, ?, ?, ?)",
+                (endpoint[0][0], row["reviewed_at"], row["policy_finding"],
+                 row["evidence_url"], row["notes"], row.get("fact_evidence_url"),
+                 json.dumps(row["scope"]) if row.get("scope") is not None else None),
+            )
     export_source_credits(db)
     for area, ids in area_members.items():
         if not ids: continue

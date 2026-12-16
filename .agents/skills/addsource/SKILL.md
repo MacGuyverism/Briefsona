@@ -10,4 +10,4 @@ Read the repository-root `SOURCE_ONBOARDING.md` and follow its workflow.
 Use the current `research/source-catalog` branch. Treat requests as end-to-end
 onboarding unless the user asks for discovery or review only. Continue eligible
 endpoints when another is blocked. Use preview by default and report the furthest
-verified stage for each endpoint, with evidence and any outstanding approval.
+verified stage for each endpoint, with evidence and any remaining verification. Apply the standing preview approval policy automatically.

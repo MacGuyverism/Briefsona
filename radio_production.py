@@ -8,6 +8,7 @@ import random
 import re
 from typing import NamedTuple
 from pathlib import Path
+import urllib.error
 import urllib.request
 from radio_storage import Releases, EASTERN, schedule
 from threading import Event, Thread
@@ -17,9 +18,39 @@ def http(url, data=None, headers=None, method=None, timeout=120, limit=None):
     with urllib.request.urlopen(req, timeout=timeout) as response:
         return response.read(limit)
 
+def log_openai_error(endpoint, model, error):
+    details = {
+        "endpoint": endpoint if endpoint in {"chat/completions", "audio/speech"} else "other",
+        "status": error.code,
+    }
+    candidates = {"model": model}
+    if error.headers:
+        candidates.update({
+            "request_id": error.headers.get("x-request-id"),
+            "retry_after_seconds": error.headers.get("retry-after"),
+            "rate_limit_reset_requests": error.headers.get("x-ratelimit-reset-requests"),
+            "rate_limit_reset_tokens": error.headers.get("x-ratelimit-reset-tokens"),
+        })
+    try:
+        response = json.loads(error.read(16384))
+        provider_error = response.get("error") if isinstance(response, dict) else None
+        if isinstance(provider_error, dict):
+            candidates.update({key: provider_error.get(key) for key in ("type", "code")})
+    except (OSError, ValueError):
+        pass
+    details.update({key: value for key, value in candidates.items()
+                    if isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_.:-]{1,100}", value)})
+    print("OpenAI request failed: " + json.dumps(details, sort_keys=True), flush=True)
+
+
 def ai(endpoint, payload):
-    return http("https://api.openai.com/v1/" + endpoint, json.dumps(payload).encode(),
-                {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"}, "POST", 180)
+    try:
+        return http("https://api.openai.com/v1/" + endpoint, json.dumps(payload).encode(),
+                    {"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"}, "POST", 180)
+    except urllib.error.HTTPError as error:
+        log_openai_error(endpoint, payload.get("model"), error)
+        raise
+
 
 DEFAULT_SECTIONS = [
     ("Opening headlines", 70, "Introduce the edition and preview at most three topics in one sentence, saving the details for the reports."),

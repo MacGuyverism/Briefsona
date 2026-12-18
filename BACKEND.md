@@ -86,3 +86,48 @@ also excludes approvals for other commits. Reapproval creates a new approval
 ID; previously reviewed facts require review under that approval before reuse.
 Existing facts without an approval ID are excluded. Restriction changes do not
 recall facts already returned to an in-flight worker.
+
+### Preferred source ranking
+
+Apply the ranked preferred sources migration before deploying the worker and
+Android picker. Catalog staging preserves category tags. For an existing active
+snapshot, run `radio_catalog_stage.py REPOSITORY REVIEW_COMMIT --apply-picker-tags ACTIVE_COMMIT`
+with a matching catalog export to attach category tags while preserving approvals
+and facts. The authenticated picker returns ordered source details without usage
+counts. Postal coverage anchors local matches, and matching U.S. ZIP prefixes
+provide nearby ranking where the catalog contains postal codes.
+
+The writer identifies supporting records in a metadata line removed before
+narration. The worker records their endpoints under its active lease, and the
+publication trigger increments each publisher once per published edition.
+Historical editions without a usage record contribute no count.
+
+### Private RSS and Atom feeds
+
+The Segment Editor checks a public HTTPS feed before saving its selection in
+the signed-in user's private sources. Existing pending submissions keep their
+IDs and can be checked from the private feed dialog. Shared catalog approvals
+and popularity counts apply to catalog sources.
+
+Apply the private verified feeds migration before releasing the Android
+picker and worker. The worker rechecks public destinations on each redirect
+and uses recent, attributable feed entries for the owning newscast. It
+skips a feed if no usable entries are available.
+
+### Edition planning and preview web search
+
+Apply the edition web search migration and deploy the worker before enabling
+`BRIEFSONA_EDITION_PLANNER=1` on the preview runner. Enable it after active
+jobs finish so recovered jobs keep their original provider request plan.
+The default worker path stays available with the setting absent. The planner
+uses two normal text completions. Search runs for every enabled segment when
+the preview policy allows it. The worker checks the policy before searching.
+Set `briefsona_production_policy.preview_web_search` and configure
+`web_search_tokens` to display an upfront per-segment token cost. Preview
+records provider usage and has no listener token balance.
+
+Supplement sparse reporting segments with approved, owner-visible facts.
+Search findings require a dated matching excerpt on the original public page.
+Short editions remain playable, and the transcript shows segment coverage
+notes from the chapter file. Phase 5 entitlement enforcement is a separate
+rollout.

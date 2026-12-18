@@ -4,6 +4,7 @@ from radio_articles import enrich_articles, cluster_stories
 from radio_feeds import collect_feeds
 import json
 import os
+from radio_edition_plan import BOOKENDS, write_edition
 import random
 import re
 from typing import NamedTuple
@@ -20,7 +21,7 @@ def http(url, data=None, headers=None, method=None, timeout=120, limit=None):
 
 def log_openai_error(endpoint, model, error):
     details = {
-        "endpoint": endpoint if endpoint in {"chat/completions", "audio/speech"} else "other",
+        "endpoint": endpoint if endpoint in {"chat/completions", "audio/speech", "responses"} else "other",
         "status": error.code,
     }
     candidates = {"model": model}
@@ -166,14 +167,14 @@ def station_sections(profile):
             seen_titles.add(title.casefold())
         instructions = row.get("instructions", "")
         validate_segment_fields(title, instructions)
+        if not row.get("enabled", True):
+            continue
         random_position = False
         if index == 0:
             template = "Opening headlines"
         elif index == len(rows) - 1:
             template = "Closing"
         else:
-            if not row.get("enabled", True):
-                continue
             random_position = row.get("random_position", profile.get("random", False))
             template = title if title in templates and title not in ("Opening headlines", "Closing") else None
         words, guide = templates.get(template, (250, "Report verified developments relevant to this segment."))
@@ -183,7 +184,7 @@ def station_sections(profile):
 
 
 def reporter_delivery(section, profile):
-    legacy = (*presenters[section.template or "Opening headlines"], 1.0, 50)
+    legacy = (*presenters[section.template or "Opening headlines"], 1.0, 50, 50, 50)
     library = (profile or {}).get("reporters")
     if library is None:
         return legacy
@@ -205,7 +206,10 @@ def reporter_delivery(section, profile):
             if not isinstance(value, int) or not 0 <= value <= 100:
                 raise ValueError("Invalid reporter trait")
             style += f"\n{trait}: {value}%"
-    return name, voice, style, speed, pitch
+    warmth, presence = (reporter.get(field, 50) for field in ("warmth_percent", "presence_percent"))
+    if any(type(value) is not int or not 0 <= value <= 100 for value in (warmth, presence)):
+        raise ValueError("Invalid reporter tone")
+    return name, voice, style, speed, pitch, warmth, presence
 
 
 def broadcast_order(reports, rng=random):
@@ -225,7 +229,7 @@ def finalize_shuffled_introductions(generated, profile):
     seen = set()
     result = []
     for section, script in generated:
-        presenter, _, _, _, _ = reporter_delivery(section, profile)
+        presenter, *_ = reporter_delivery(section, profile)
         if presenter not in seen:
             script = f"This is {presenter}. {script}"
             seen.add(presenter)
@@ -256,7 +260,7 @@ def selected_research(profile, read_facts, weather_facts=()):
 
 
 def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None, order_seed=None,
-            provider=None, weather_facts=(), local_airtime=None):
+            provider=None, weather_facts=(), local_airtime=None, plan_edition=False, web_search=None, supplemental_facts=None):
     provider = provider or ai
     raw_profile = os.environ.get("RADIO_STATION_PROFILE")
     profile = station if station is not None else json.loads(raw_profile) if raw_profile else None
@@ -271,15 +275,41 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         prepare_cues(out)
     scoped = station is not None or profile and any(row.get("template_id") for row in profile["segments"])
     evidence = {}
+    search_issues = {}
     if scoped:
         if read_facts is None:
             raise RuntimeError("Station research adapter required")
         evidence = selected_research(profile, read_facts, weather_facts)
+        if plan_edition:
+            for section, row in zip(sections, (r for r in profile["segments"] if r.get("enabled", True))):
+                topic = row.get("template_id")
+                selected = evidence.get(section.segment_id, [])
+                if (supplemental_facts is not None and section.template not in BOOKENDS and topic
+                        and len(selected) < 8):
+                    supplemental = supplemental_facts(topic) or []
+                    links = {fact["url"] for fact in selected}
+                    extras = [fact | {"_endpoint_id": fact["endpoint_id"]} for fact in supplemental
+                              if fact["url"] not in links]
+                    if extras:
+                        evidence.setdefault(section.segment_id, []).extend(extras)
+                if not row.get("web_search_enabled") or section.template in BOOKENDS:
+                    continue
+                if web_search is None:
+                    search_issues[section.segment_id] = "Web search is unavailable. Check the search setting or add more sources."
+                    continue
+                try:
+                    found = web_search(section, day)
+                    if found:
+                        evidence.setdefault(section.segment_id, []).extend(found)
+                    else:
+                        search_issues[section.segment_id] = "Web search found no verified recent records. Try adding relevant sources."
+                except (OSError, ValueError, TypeError):
+                    search_issues[section.segment_id] = "Web search could not finish. Try again or add relevant sources."
         headlines = [record for records in evidence.values() for record in records]
     else:
         headlines = enrich_articles(collect_feeds(http, dt.datetime.now(dt.timezone.utc)))
     (out / "sources.json").write_text(json.dumps([{k:v for k,v in h.items() if k != "article"} for h in headlines], indent=2))
-    if not headlines:
+    if not headlines and not plan_edition:
         raise RuntimeError("No verified article content; previous broadcast remains available")
 
     stories = cluster_stories(headlines)
@@ -313,6 +343,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         "Keep handoffs brief and occasional. Name an adjacent presenter only when their identity is confirmed."
     )
     generated = []
+    credited_endpoints = set()
     heard_presenters = set()
     previous_presenter = None
     handoff_opportunities = 0
@@ -326,12 +357,30 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         minutes = station["minutes"]
         if not isinstance(minutes, int) or not 5 <= minutes <= 60:
             raise ValueError("Invalid station duration")
-        durations = [row.get("duration_seconds") or (30 if row in (selected_rows[0], selected_rows[-1]) else None)
-                     for row in selected_rows]
-        remaining = minutes * 60 - sum(value for value in durations if value is not None)
+        target_seconds = station.get("target_duration_seconds")
+        if target_seconds is None:
+            target_seconds = minutes * 60
+        if type(target_seconds) is not int or not 300 <= target_seconds <= 3600:
+            raise ValueError("Invalid newscast duration")
+        durations = [row.get("duration_seconds") or (30 if section.template in ("Opening headlines", "Closing") else None)
+                     for section, row in zip(sections, selected_rows)]
+        remaining = target_seconds - sum(value for value in durations if value is not None)
         if remaining < durations.count(None) or any(v is not None and v < 1 for v in durations):
             raise ValueError("Invalid segment duration budget")
-    for slot, section in enumerate(sections):
+    if plan_edition and station is not None:
+        targets = {section.segment_id: duration or remaining / durations.count(None)
+                   for section, duration in zip(sections, durations)}
+        writers = {}
+        for section in sections:
+            name, _, style, speed, *_ = reporter_delivery(section, profile)
+            writers[section.segment_id] = {"name": name, "style": style, "speed": speed}
+        if shuffle_requested and profile and "reporters" in profile:
+            instructions += " Leave presenter introductions to the editor."
+        generated, credited_endpoints, issues = write_edition(
+            provider, sections, targets, evidence, writers, instructions, station_guidance, date,
+            local_airtime.isoformat() if local_airtime else None, search_issues, target_seconds)
+        (out / "production_notes.json").write_text(json.dumps(issues))
+    for slot, section in enumerate(() if plan_edition and station is not None else sections):
         title, template, target, guidance = section.title, section.template, section.words, section.guidance
         if station is not None:
             seconds = durations[slot] or remaining / durations.count(None)
@@ -346,9 +395,9 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
                 "Science and technology": "Science"
             }.get(template, "")]
         if scoped:
-            if slot == 0:
+            if template == "Opening headlines":
                 relevant = stories
-            elif slot == len(sections) - 1:
+            elif template == "Closing":
                 relevant = []
             else:
                 relevant = cluster_stories(evidence[selected_rows[slot]["id"]])
@@ -364,7 +413,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             continue
         if template not in ("Opening headlines", "Closing", "Daily Detour"):
             guidance += ' If none of these articles are suitable for this segment, return exactly OMIT.'
-        presenter, _, style, _, _ = reporter_delivery(section, profile)
+        presenter, _, style, *_ = reporter_delivery(section, profile)
         introduction = (
             "You have already appeared in this edition. Do not introduce yourself again."
             if presenter in heard_presenters
@@ -386,12 +435,32 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
                 "morning" if hour < 12 else "afternoon" if hour < 17 else "evening"
             )
             date_guidance += f" Local airtime is {local_airtime:%A at %H:%M} ({time_of_day})."
+        source_refs = {}
+        if station is not None and template not in ("Opening headlines", "Closing"):
+            annotated = []
+            for group in relevant:
+                reports = []
+                for report in group["reporting"]:
+                    endpoint = report.get("_endpoint_id")
+                    if endpoint:
+                        ref = str(len(source_refs) + 1)
+                        source_refs[ref] = endpoint
+                        reports.append({k: v for k, v in report.items() if k != "_endpoint_id"} | {"source_ref": ref})
+                    else:
+                        reports.append(report)
+                annotated.append(group | {"reporting": reports})
+            relevant = annotated
         prompt = ("Broadcast date " + date + ". Write ONLY the " + title +
                   " segment, up to " + str(target) + " words. Use fewer when justified. " +
                   date_guidance + " " + guidance + " Presenter: " + presenter + ". Personality: " + style + ". " + introduction + handoff +
                   " Do not invent interviews or claim to be on location. Earlier segment context: " +
                   "\n".join(x[1] for x in generated) +
                   ". Available article records: " + json.dumps(relevant))
+        if source_refs:
+            prompt += ("\nAfter the spoken script, add one separate line SOURCES: followed by comma-separated "
+                       "source_ref numbers for records that actually support facts stated in this report. "
+                       "Leave the line out if none were used or if returning OMIT. The line is production "
+                       "metadata and will be removed before narration.")
         if station_guidance:
             prompt = f"Station-wide broadcast instructions: {station_guidance}\n\n{prompt}"
         response = json.loads(provider("chat/completions", {
@@ -403,6 +472,16 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         if choice.get("finish_reason") == "length":
             raise RuntimeError(f"Truncated segment: {title}")
         segment = (choice["message"]["content"] or "").strip()
+        cited = set()
+        if source_refs:
+            lines = segment.splitlines()
+            markers = [line for line in lines if line.strip().startswith("SOURCES:")]
+            segment = "\n".join(line for line in lines if line not in markers).strip()
+            for marker in markers:
+                for ref in marker.strip().removeprefix("SOURCES:").split(","):
+                    endpoint = source_refs.get(ref.strip())
+                    if endpoint:
+                        cited.add(endpoint)
         if not segment or segment == "OMIT":
             if profile and template in ("Opening headlines", "Closing"):
                 raise RuntimeError(f"Missing required segment: {title}")
@@ -410,11 +489,12 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
         count = len(segment.split())
         print("Section", title, count, "words", flush=True)
         generated.append((section, segment))
+        credited_endpoints.update(cited)
         if can_handoff:
             handoff_opportunities += 1
         heard_presenters.add(presenter)
         previous_presenter = presenter
-    if not any(section.template not in ("Opening headlines", "Closing", "Daily Detour") for section, _ in generated):
+    if not plan_edition and not any(section.template not in ("Opening headlines", "Closing", "Daily Detour") for section, _ in generated):
         raise RuntimeError("No substantive news was produced")
     generated = broadcast_order(generated, random.Random(order_seed)) if order_seed else broadcast_order(generated)
     if shuffle_requested and profile and "reporters" in profile:
@@ -423,7 +503,8 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     word_count = len(script.split())
     print("Total script words", word_count, flush=True)
     (out / "script.txt").write_text(script)
-    if not generated or word_count > (minutes * 180 if station is not None else 4700):
+    (out / "credited_endpoints.json").write_text(json.dumps(sorted(credited_endpoints)))
+    if not generated or word_count > (target_seconds * 3 if station is not None else 4700):
         raise RuntimeError("Script outside safe length bounds; no narration or publish")
 
     final = out / ("chatgpt-radio-" + date + ".mp3")
@@ -450,12 +531,12 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             path = out / f"station-cue-{index}.wav"
             normalize(source, path, -19)
             paths.append(path)
-        options = {"station_cues": paths, "maximum_seconds": minutes * 60}
+        options = {"station_cues": paths, "maximum_seconds": target_seconds}
     duration = render_episode([(section.title, text) for section, text in generated], out, final, provider,
                               [section.template for section, _ in generated],
                               [reporter_delivery(section, profile) for section, _ in generated], **options)
 
-    if not 0 < duration <= (minutes * 60 if station is not None else 1740):
+    if not 0 < duration <= (target_seconds if station is not None else 1740):
         raise RuntimeError("Invalid episode duration")
     validate_chapters(final)
     return final, duration

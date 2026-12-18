@@ -28,11 +28,17 @@ def duration(p):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration",
         "-of","default=noprint_wrappers=1:nokey=1",str(p)],text=True).strip())
 
-def normalize(src, dst, level, pitch=50):
+def normalize(src, dst, level, pitch=50, warmth=50, presence=50):
     pitch_filters = ""
     if pitch != 50:
         rate = round(24000 * 2 ** ((pitch - 50) / 120))
         pitch_filters = f"aresample=24000,asetrate={rate},aresample=24000,atempo={24000 / rate:.8f},"
+    if warmth != 50:
+        gain = (warmth - 50) * .10
+        pitch_filters += f"bass=f=220:g={gain:.2f},treble=f=4500:g={-gain:.2f},"
+    if presence != 50:
+        gain = (presence - 50) * .10
+        pitch_filters += f"equalizer=f=2800:t=o:w=1.5:g={gain:.2f},"
     ff("-i",src,"-af",f"{pitch_filters}loudnorm=I={level}:TP=-2:LRA=7","-ar",24000,"-ac",1,"-c:a","pcm_s16le",dst)
 
 def prepare_cues(out):
@@ -84,7 +90,7 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
             boundaries.append(("Advertisement", len(parts), ""))
             parts.append(ad)
         template = templates[i] if templates is not None else title
-        name,voice,style,speed,pitch = deliveries[i] if deliveries is not None else (*presenters[template or "Opening headlines"], 1.0, 50)
+        name,voice,style,speed,pitch,warmth,presence = deliveries[i] if deliveries is not None else (*presenters[template or "Opening headlines"], 1.0, 50, 50, 50)
         boundaries.append((title, len(parts), name))
         speech=[]
         spoken=[]
@@ -95,7 +101,7 @@ def render_episode(generated,out,final,ai,templates=None,deliveries=None,*,ads_b
                 "input":chunk,"speed":speed,"instructions":style+" Clear American English, natural pauses.",
                 "response_format":"mp3"}))
             wav=raw.with_suffix(".wav")
-            normalize(raw, wav, -16, pitch=pitch)
+            normalize(raw, wav, -16, pitch=pitch, warmth=warmth, presence=presence)
             speech.append(wav)
             spoken.append((chunk, duration(wav)))
             print("Narrated",name,title,j+1,flush=True)

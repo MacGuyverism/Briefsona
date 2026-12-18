@@ -20,11 +20,22 @@ class ManualStationProduction(unittest.TestCase):
                           "endpoint_ids": ["port-authority"], "duration_seconds": 90},
                          {"id": "close", "name": "Closing"}],
             "reporters": {"anchor": {"name": "Lee", "voice": "nova"}}, "default_reporter": "anchor"})
-        self.service.rpc.side_effect = lambda name, **args: [self.job] if name == "claim_station_edition" else True
+        def rpc(name, **args):
+            if name == "claim_station_edition":
+                return [self.job]
+            if name == "reserve_station_provider_call":
+                return {"call_id": str(uuid4())}
+            return True
+        self.service.rpc.side_effect = rpc
 
     def test_render_and_publish_matching_audio_and_chapters(self):
+        self.job.update(created_at="2026-12-14T02:53:17Z",
+                        reporter_settings={"request_zone": "America/New_York"})
         self.service.facts.return_value = [{"title": "Ferry service resumes", "category": "Transit",
-                                            "article": "The ferry resumed service.", "url": "https://example.org/report"}]
+                                            "article": "The ferry resumed service.", "url": "https://example.org/report",
+                                            "credit": "Port Authority",
+                                            "corroboration": "The record supports only its own contents.",
+                                            "ai_conditions": "Use extracted facts only."}]
         sample = subprocess.check_output(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
                                           "sine=duration=0.5", "-f", "mp3", "pipe:1"])
 
@@ -33,8 +44,21 @@ class ManualStationProduction(unittest.TestCase):
                 self.assertEqual(payload["voice"], "nova")
                 return sample
             self.assertIn("Focus on transit.", payload["messages"][1]["content"])
-            return json.dumps({"choices": [{"message": {"content": "The ferry resumed service."}}],
-                               "usage": {"prompt_tokens": 10, "completion_tokens": 5}})
+            script = "The ferry resumed service."
+            if "Write ONLY the Opening segment" in payload["messages"][1]["content"]:
+                self.assertIn('"article": "The ferry resumed service."', payload["messages"][1]["content"])
+                self.assertIn("Broadcast date 2026-12-13.", payload["messages"][1]["content"])
+                self.assertIn("Local airtime is Sunday at 21:53 (evening).", payload["messages"][1]["content"])
+            if "Write ONLY the Ports segment" in payload["messages"][1]["content"]:
+                self.assertIn("Name the credited source on air", payload["messages"][0]["content"])
+                self.assertIn("Every factual claim must be supported by the supplied fact notes.",
+                              payload["messages"][0]["content"])
+                for evidence in ("Port Authority", "The record supports only its own contents.",
+                                 "Use extracted facts only."):
+                    self.assertIn(evidence, payload["messages"][1]["content"])
+                script = "The Port Authority reports that the ferry resumed service.\nSOURCES: 1, 1, 999"
+            return json.dumps({"choices": [{"message": {"content": script}}],
+                               "usage": {"prompt_tokens": 10, "completion_tokens": 5}}).encode()
 
         with patch("radio_production.ai", provider), patch("radio_production.collect_feeds", side_effect=AssertionError):
             process(self.service)
@@ -46,14 +70,60 @@ class ManualStationProduction(unittest.TestCase):
         self.assertEqual([c["title"] for c in chapters["chapters"]], ["Opening", "Ports", "Closing"])
         self.assertTrue(all(c["reporter"] == "Lee" for c in chapters["chapters"]))
         self.assertIn("The ferry resumed service.", chapters["transcript"])
+        self.assertIn("The Port Authority reports that the ferry resumed service.", chapters["transcript"])
+        self.assertEqual(chapters["source_credits"], [
+            {"credit": "Port Authority", "url": "https://example.org/report"}
+        ])
+        self.assertNotIn("SOURCES:", chapters["transcript"])
+        self.service.rpc.assert_any_call("record_briefsona_edition_sources",
+            job=self.job["id"], token=self.job["lease_token"], endpoints=["port-authority"])
         self.assertTrue(chapters["captions"])
         self.assertTrue(all(0 <= c["start_ms"] < c["end_ms"] <= chapters["duration_ms"]
                             for c in chapters["captions"]))
-        usage = [row for call in self.service.record_usage.call_args_list for row in call.args[0]]
-        self.assertEqual(sum(row["units"] for row in usage if row["unit_type"] == "input_token"), 30)
-        self.assertEqual(sum(row["units"] for row in usage if row["unit_type"] == "output_token"), 15)
-        self.assertTrue(any(row["unit_type"] == "requested_character" and row["units"] > 0 for row in usage))
-        self.assertTrue(all(row["attempt_id"] == self.job["lease_token"] for row in usage))
+        completions = [call.kwargs for call in self.service.rpc.call_args_list
+                       if call.args[0] == "finish_station_provider_call"]
+        self.assertEqual(sum(call["units"].get("input_token", 0) for call in completions), 30)
+        self.assertEqual(sum(call["units"].get("output_token", 0) for call in completions), 15)
+        self.assertTrue(any(call["units"].get("requested_character", 0) > 0 for call in completions))
+        self.assertTrue(all(call["token"] == self.job["lease_token"] for call in completions))
+        self.assertEqual(self.service.rpc.call_args.args, ("publish_briefsona_job",))
+
+    def test_reclaimed_job_reuses_completed_provider_responses(self):
+        self.service.facts.return_value = [{"title": "Ferry", "category": "Transit",
+                                           "article": "The ferry resumed.", "url": "https://example.org"}]
+        sample = subprocess.check_output(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
+                                          "sine=duration=0.5", "-f", "mp3", "pipe:1"])
+        checkpoints = {}
+        pending = {}
+
+        def rpc(name, **args):
+            if name == "claim_station_edition":
+                return [self.job]
+            if name == "reserve_station_provider_call":
+                slot = args["slot"]
+                if slot in checkpoints:
+                    digest, response = checkpoints[slot]
+                    self.assertEqual(args["digest"], digest)
+                    return {"response": response}
+                call_id = str(uuid4())
+                pending[call_id] = (slot, args["digest"])
+                return {"call_id": call_id}
+            if name == "finish_station_provider_call":
+                slot, digest = pending.pop(args["call"])
+                checkpoints[slot] = (digest, args["encoded_response"])
+            return True
+        self.service.rpc.side_effect = rpc
+        self.service.upload.side_effect = KeyboardInterrupt
+        with patch("radio_production.ai", side_effect=lambda endpoint, _: sample if endpoint == "audio/speech"
+                   else b'{"choices":[{"message":{"content":"The ferry resumed."}}]}') as provider:
+            with self.assertRaises(KeyboardInterrupt):
+                process(self.service)
+            self.assertEqual(provider.call_count, 6)
+        self.job["lease_token"] = str(uuid4())
+        self.service.upload.side_effect = None
+        with patch("radio_production.ai", side_effect=AssertionError) as provider:
+            process(self.service)
+            provider.assert_not_called()
         self.assertEqual(self.service.rpc.call_args.args, ("publish_briefsona_job",))
 
     def test_cancelled_lease_stops_before_provider_cost_or_upload(self):

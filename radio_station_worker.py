@@ -12,11 +12,15 @@ from uuid import UUID
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import radio_production
+from radio_edition_search import search_segment
 from radio_weather import nws_forecast
 from radio_production import http, produce
 from radio_audio import validate_chapters
 from radio_storage import supabase_server_headers
 from radio_schedule import due_releases
+from radio_private_feeds import private_feed_facts
+import xml.etree.ElementTree as ET
+import http.client
 from radio_station_research import refresh_selected_collection_record
 
 
@@ -29,6 +33,9 @@ class StationService:
         data = http(self.origin + "/rest/v1/rpc/" + name, json.dumps(args).encode(),
                     self.headers | {"Content-Type": "application/json"}, "POST")
         return json.loads(data) if data else None
+
+    def private_feed(self, owner, endpoint):
+        return self.rpc("read_briefsona_private_feed", station_owner=owner, endpoint=endpoint)
 
     def facts(self, owner, endpoint):
         return self.rpc("read_station_facts", station_owner=str(UUID(owner)), endpoint=endpoint)
@@ -82,7 +89,7 @@ def process(service):
         require_lease()
         provider_slot += 1
         digest = hashlib.sha256(json.dumps([endpoint, payload], sort_keys=True).encode()).hexdigest()
-        stage = "narration" if endpoint == "audio/speech" else "script"
+        stage = {"audio/speech": "narration", "responses": "search"}.get(endpoint, "script")
         reservation = service.rpc("reserve_station_provider_call", **args, slot=provider_slot,
                                   digest=digest, stage_name=stage, model_name=payload["model"])
         if "response" in reservation:
@@ -99,7 +106,8 @@ def process(service):
         else:
             usage = json.loads(response).get("usage") or {}
             units = {kind: usage[field] for kind, field in (
-                ("input_token", "prompt_tokens"), ("output_token", "completion_tokens")
+                ("input_token", "input_tokens" if stage == "search" else "prompt_tokens"),
+                ("output_token", "output_tokens" if stage == "search" else "completion_tokens"),
             ) if isinstance(usage.get(field), int) and usage[field] >= 0}
         service.rpc("finish_station_provider_call", **args, call=call,
                     encoded_response=base64.b64encode(response).decode("ascii"),
@@ -108,8 +116,15 @@ def process(service):
 
     def station_facts(endpoint):
         require_lease()
+        private = service.private_feed(job["owner_id"], endpoint)
+        if isinstance(private, dict):
+            try:
+                return private_feed_facts(private)
+            except (OSError, ValueError, ET.ParseError, http.client.HTTPException):
+                print("Private feed unavailable for this edition", flush=True)
+                return []
         refresh_selected_collection_record(service, endpoint)
-        return service.facts(job["owner_id"], endpoint)
+        return [fact | {"_endpoint_id": endpoint} for fact in service.facts(job["owner_id"], endpoint)]
 
     thread = Thread(target=heartbeat, daemon=True)
     thread.start()
@@ -135,11 +150,26 @@ def process(service):
             if snapshot.get("weather_point"):
                 require_lease()
                 weather_facts = nws_forecast(snapshot["weather_point"], release, os.getenv("BRIEFSONA_NWS_USER_AGENT"))
+            plan_edition = os.getenv("BRIEFSONA_EDITION_PLANNER") == "1"
+            web_search = None
+            if plan_edition and any(row.get("enabled", True) and row.get("web_search_enabled")
+                                    for row in snapshot["segments"]):
+                policy = service.rpc("briefsona_web_search_options")
+                if isinstance(policy, dict) and policy.get("enabled") is True:
+                    def web_search(section, date):
+                        return search_segment(provider, section, date, snapshot.get("geography"))
             audio, _ = produce(day, station=snapshot, weather_facts=weather_facts,
+                               plan_edition=plan_edition, web_search=web_search,
+                               supplemental_facts=lambda topic: service.rpc(
+                                   "read_briefsona_supplemental_facts", station_owner=job["owner_id"], topic=topic),
                                directory=Path(tmp), order_seed=job["id"], local_airtime=local_airtime,
                                read_cue=lambda cue: service.cue(job["owner_id"], cue),
                                read_facts=station_facts, provider=provider)
             metadata = validate_chapters(audio)
+            notes = Path(tmp) / "production_notes.json"
+            if notes.exists():
+                metadata["production_notes"] = json.loads(notes.read_text())
+            credited_endpoints = json.loads((Path(tmp) / "credited_endpoints.json").read_text())
             consulted = json.loads((Path(tmp) / "sources.json").read_text())
             metadata["source_credits"] = [
                 {"credit": credit, "url": url}
@@ -153,6 +183,9 @@ def process(service):
             require_lease()
             service.upload(prefix + "/edition.mp3", data, "audio/mpeg")
             service.upload(prefix + "/chapters.json", json.dumps(metadata).encode(), "application/json")
+            if credited_endpoints:
+                require_lease()
+                service.rpc("record_briefsona_edition_sources", **args, endpoints=credited_endpoints)
             if job.get("kind") == "scheduled":
                 result = service.rpc("complete_briefsona_job", **args, stage_early=True)
                 if result == "awaiting_release":

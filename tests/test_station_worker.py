@@ -138,6 +138,18 @@ class ManualStationProduction(unittest.TestCase):
         self.assertEqual(self.service.rpc.call_args_list, [call("claim_station_edition"),
                          call("heartbeat_briefsona_job", **args), call("fail_station_edition", **args)])
 
+    def test_station_rpc_uses_http_transport(self):
+        from radio_station_worker import StationService
+
+        with patch.dict("os.environ", {"SUPABASE_URL": "https://example.org",
+                                       "SUPABASE_SECRET_KEY": "sb_secret_test"}):
+            service = StationService()
+        with patch("radio_production.urllib.request.urlopen") as open_url:
+            open_url.return_value.__enter__.return_value.read.return_value = b"[]"
+            self.assertEqual(service.rpc("due_briefsona_releases"), [])
+            self.assertEqual(open_url.call_args.args[0].full_url,
+                             "https://example.org/rest/v1/rpc/due_briefsona_releases")
+
     def test_supabase_server_key_headers(self):
         self.assertEqual(supabase_server_headers("sb_secret_example"), {"apikey": "sb_secret_example"})
         self.assertEqual(supabase_server_headers("legacy.jwt"),

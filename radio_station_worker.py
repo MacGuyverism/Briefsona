@@ -20,7 +20,7 @@ from radio_storage import supabase_server_headers
 from radio_schedule import due_releases
 from radio_private_feeds import private_feed_facts
 import xml.etree.ElementTree as ET
-import http.client
+from http.client import HTTPException
 from radio_station_research import refresh_selected_collection_record
 
 
@@ -120,7 +120,7 @@ def process(service):
         if isinstance(private, dict):
             try:
                 return private_feed_facts(private)
-            except (OSError, ValueError, ET.ParseError, http.client.HTTPException):
+            except (OSError, ValueError, ET.ParseError, HTTPException):
                 print("Private feed unavailable for this edition", flush=True)
                 return []
         refresh_selected_collection_record(service, endpoint)

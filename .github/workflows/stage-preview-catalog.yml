@@ -80,3 +80,13 @@ jobs:
               raise SystemExit(f"Unexpected stored catalog counts: {counts}")
           print("Verified hosted preview catalog: 757 sources, 786 endpoints, 557 coverage records")
           PY
+
+      - name: Check Android source picker build binding
+        env:
+          ANDROID_PICKER_ORIGIN: ${{ vars.BRIEFSONA_BACKUP_URL }}
+        run: |
+          case "${ANDROID_PICKER_ORIGIN%/}" in
+            https://ajzdjudlckbciipuliyr.supabase.co) echo "Android source picker build binding matches phase4-milestone2" ;;
+            '') echo "Android source picker build binding is unset" ;;
+            *) echo "Android source picker build binding targets a different project" ;;
+          esac

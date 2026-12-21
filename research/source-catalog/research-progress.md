@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 957 |
-| Endpoint-verified sources | 367 |
+| Unique sources cataloged | 1040 |
+| Endpoint-verified sources | 377 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 862 |
+| Licensing review required | 945 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 336 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 346 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -23,7 +23,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Segment | Verified candidates | With scoped full-workflow rights | With exact facts-only route | Below floor |
 |---|---:|---:|---:|---:|
 | Astronomy & Space | 6 | 2 | 0 | 0 |
-| Business News | 38 | 16 | 20 | 0 |
+| Business News | 39 | 16 | 20 | 0 |
 | Cybersecurity | 6 | 2 | 2 | 0 |
 | Daily Detour | 8 | 7 | 8 | 0 |
 | Entertainment | 6 | 0 | 0 | 0 |
@@ -32,12 +32,12 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 19 | 8 | 9 | 0 |
-| Local News | 167 | 2 | 6 | — |
+| Local News | 174 | 2 | 6 | — |
 | National News | 20 | 10 | 13 | 0 |
 | Personal Finance | 9 | 4 | 6 | 0 |
-| Politics | 38 | 8 | 11 | 0 |
+| Politics | 39 | 8 | 11 | 0 |
 | Positive News | 9 | 2 | 2 | 0 |
-| Regional News | 39 | 2 | 7 | — |
+| Regional News | 42 | 2 | 7 | — |
 | Religion & Faith | 22 | 9 | 5 | 0 |
 | Science | 17 | 5 | 6 | 0 |
 | Sports | 5 | 3 | 3 | 0 |
@@ -100,11 +100,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-CT | 10 |
 | US / US-DC | 3 |
 | US / US-DE | 2 |
-| US / US-FL | 4 |
+| US / US-FL | 6 |
 | US / US-GA | 5 |
 | US / US-HI | 3 |
 | US / US-IA | 4 |
-| US / US-ID | 2 |
+| US / US-ID | 3 |
 | US / US-IL | 3 |
 | US / US-IN | 3 |
 | US / US-KS | 4 |
@@ -113,29 +113,29 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-MA | 11 |
 | US / US-MD | 4 |
 | US / US-ME | 3 |
-| US / US-MI | 6 |
+| US / US-MI | 7 |
 | US / US-MN | 6 |
 | US / US-MO | 4 |
 | US / US-MS | 2 |
-| US / US-MT | 3 |
+| US / US-MT | 4 |
 | US / US-NC | 3 |
-| US / US-ND | 3 |
+| US / US-ND | 5 |
 | US / US-NE | 4 |
 | US / US-NH | 2 |
 | US / US-NJ | 3 |
 | US / US-NM | 2 |
 | US / US-NV | 2 |
-| US / US-NY | 4 |
+| US / US-NY | 5 |
 | US / US-OH | 4 |
 | US / US-OK | 3 |
 | US / US-OR | 5 |
 | US / US-PA | 3 |
 | US / US-RI | 53 |
 | US / US-SC | 3 |
-| US / US-SD | 3 |
+| US / US-SD | 4 |
 | US / US-TN | 2 |
-| US / US-TX | 4 |
-| US / US-UT | 2 |
+| US / US-TX | 6 |
+| US / US-UT | 3 |
 | US / US-VA | 4 |
 | US / US-VT | 2 |
 | US / US-WA | 5 |
@@ -182,7 +182,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **336/100** excluding known disqualifiers.
+- Endpoint verification: **346/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

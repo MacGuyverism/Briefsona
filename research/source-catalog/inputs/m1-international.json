@@ -484,6 +484,18 @@
           "refresh_interval_seconds": 604800,
           "retention_period_seconds": 604800,
           "extraction_notes": "Use published factual holiday calendar in scope, acknowledge source and OGL, exclude third-party materials, logos and marks, and avoid implying official status. Dual documented examples checked; data are statutory scheduled dates, not a live news ticker."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/government/feed",
+          "endpoint_name": "GOV.UK recently published content feed",
+          "endpoint_type": "ATOM",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-22T19:14:57Z",
+          "last_success_at": "2026-12-22T19:14:57Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 20 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: GOV.UK published an environmental permit notice for Thurrock Flexible Generation Facility 2. Evidence: https://www.gov.uk/government/publications/rm18-8ul-thurrock-power-2-limited-environmental-permit-issued-eprmp3529mfa001",
+          "supports_etag": true,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -561,6 +573,33 @@
           "newest_item_date": "2025-08-11T08:26:37Z",
           "evidence_url": "https://www.gov.uk/api/content/bank-holidays",
           "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/government/feed",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:57Z",
+          "http_status": 200,
+          "evidence_url": "https://www.gov.uk/government/feed",
+          "notes": "Parsed 20 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: GOV.UK published an environmental permit notice for Thurrock Flexible Generation Facility 2. Evidence: https://www.gov.uk/government/publications/rm18-8ul-thurrock-power-2-limited-environmental-permit-issued-eprmp3529mfa001"
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/government/feed",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:57Z",
+          "evidence_url": "https://www.gov.uk/government/feed",
+          "sample_item_count": 20,
+          "newest_item_date": "2026-12-22T18:47:51Z",
+          "notes": "Parsed 20 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: GOV.UK published an environmental permit notice for Thurrock Flexible Generation Facility 2. Evidence: https://www.gov.uk/government/publications/rm18-8ul-thurrock-power-2-limited-environmental-permit-issued-eprmp3529mfa001"
+        },
+        {
+          "endpoint_url": "https://www.gov.uk/government/feed",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-22T19:14:57Z",
+          "evidence_url": "https://www.gov.uk/help/terms-conditions",
+          "notes": "Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized."
         }
       ],
       "as_of": "2026-12-06T02:29:19Z"
@@ -808,6 +847,18 @@
           "refresh_interval_seconds": 1800,
           "retention_period_seconds": 3600,
           "extraction_notes": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates."
+        },
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/fdrTobanRSS.xml",
+          "endpoint_name": "NSW fire danger and total fire bans RSS",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-22T19:14:56Z",
+          "last_success_at": "2026-12-22T19:14:56Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 21 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -876,6 +927,33 @@
           "checked_at": "2026-12-06T02:28:59Z",
           "evidence_url": "https://www.rfs.nsw.gov.au/news-and-media/stay-up-to-date/feeds",
           "notes": "Official feed page supports redistribution and identifies CC BY with exceptions. Preserve dates and severity, link official current information, review warning republication guidance, retain notices, avoid third-party material or sole-source safety messaging. Documents 30-minute incident updates."
+        },
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/fdrTobanRSS.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:56Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rfs.nsw.gov.au/feeds/fdrTobanRSS.xml",
+          "notes": "Parsed 21 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/fdrTobanRSS.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:56Z",
+          "evidence_url": "https://www.rfs.nsw.gov.au/feeds/fdrTobanRSS.xml",
+          "sample_item_count": 21,
+          "newest_item_date": null,
+          "notes": "Parsed 21 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.rfs.nsw.gov.au/feeds/fdrTobanRSS.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-22T19:14:56Z",
+          "evidence_url": "https://www.rfs.nsw.gov.au/about-us/privacy",
+          "notes": "Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ],
       "as_of": "2026-12-06T02:29:19Z"
@@ -914,6 +992,30 @@
             "weekdays": "business days; exclude public and bank holidays",
             "timezone": "Australia/Sydney"
           }
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+          "endpoint_name": "RBA monetary policy and media releases",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-22T19:14:57Z",
+          "last_success_at": "2026-12-22T19:14:57Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 1 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/. Sample: The Reserve Bank of Australia published a statement about appointments to its Payments System Board. Evidence: https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+          "supports_etag": false,
+          "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+          "endpoint_name": "RBA Bulletin on economy and financial system",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-22T19:15:02Z",
+          "last_success_at": "2026-12-22T19:15:02Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 2 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/. Sample: The RBA published a bulletin article examining small businesses’ economic and financing conditions. Evidence: https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html",
+          "supports_etag": false,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -991,6 +1093,60 @@
           "newest_item_date": "2026-12-04T05:50:00Z",
           "evidence_url": "https://www.rba.gov.au/rss/rss-cb-exchange-rates.xml",
           "notes": "Observed date in the bounded sample only; this is not a claim of future cadence."
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:57Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+          "notes": "Parsed 1 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/. Sample: The Reserve Bank of Australia published a statement about appointments to its Payments System Board. Evidence: https://www.rba.gov.au/media-releases/2026/mr-26-35.html"
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:57Z",
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-10T05:45:00Z",
+          "notes": "Parsed 1 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/. Sample: The Reserve Bank of Australia published a statement about appointments to its Payments System Board. Evidence: https://www.rba.gov.au/media-releases/2026/mr-26-35.html"
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-22T19:14:57Z",
+          "evidence_url": "https://www.rba.gov.au/copyright/",
+          "notes": "Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/."
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:15:02Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+          "notes": "Parsed 2 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/. Sample: The RBA published a bulletin article examining small businesses’ economic and financing conditions. Evidence: https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:15:02Z",
+          "evidence_url": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+          "sample_item_count": 2,
+          "newest_item_date": "2026-11-26T00:30:00Z",
+          "notes": "Parsed 2 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/. Sample: The RBA published a bulletin article examining small businesses’ economic and financing conditions. Evidence: https://www.rba.gov.au/publications/bulletin/2026/nov/recent-developments-in-small-business-economic-and-financial-conditions.html"
+        },
+        {
+          "endpoint_url": "https://www.rba.gov.au/rss/rss-cb-bulletin.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-22T19:15:02Z",
+          "evidence_url": "https://www.rba.gov.au/copyright/",
+          "notes": "Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.rba.gov.au/copyright/."
         }
       ],
       "as_of": "2026-12-06T02:29:19Z"

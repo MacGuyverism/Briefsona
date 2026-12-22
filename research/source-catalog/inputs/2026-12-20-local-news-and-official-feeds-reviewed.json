@@ -113,6 +113,30 @@
           "supports_etag": true,
           "supports_last_modified": true,
           "documentation_url": "https://www.blm.gov/info/RSS-feeds"
+        },
+        {
+          "endpoint_url": "https://www.blm.gov/press-release/alaska/rss",
+          "endpoint_name": "Bureau of Land Management — Alaska press releases",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-22T19:14:54Z",
+          "last_success_at": "2026-12-22T19:14:54Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 50 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: BLM announced a $1.5 million investment in its Ahtna partnership for public easement management in Alaska. Evidence: https://www.blm.gov/announcement/blm-invests-15-million-partnership-public-access-easements",
+          "supports_etag": true,
+          "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.blm.gov/press-release/idaho/rss",
+          "endpoint_name": "Bureau of Land Management — Idaho press releases",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-22T19:14:56Z",
+          "last_success_at": "2026-12-22T19:14:56Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 50 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: BLM opened nominations for Idaho public lands for a geothermal lease sale tentatively planned for November 2028. Evidence: https://www.blm.gov/press-release/2026-blm-accepting-nominations-geothermal-leasing-idaho",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -175,6 +199,44 @@
           "checked_at": "2026-12-21T14:07:28Z",
           "evidence_url": "https://www.blm.gov/info/RSS-feeds",
           "notes": "Exact feed parsed and dated original reporting verified. No applicable restriction found on the proposed normalized facts workflow."
+        },
+        {
+          "endpoint_url": "https://www.blm.gov/press-release/alaska/rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:54Z",
+          "http_status": 200,
+          "evidence_url": "https://www.blm.gov/press-release/alaska/rss",
+          "notes": "Parsed 50 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: BLM announced a $1.5 million investment in its Ahtna partnership for public easement management in Alaska. Evidence: https://www.blm.gov/announcement/blm-invests-15-million-partnership-public-access-easements"
+        },
+        {
+          "endpoint_url": "https://www.blm.gov/press-release/alaska/rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:54Z",
+          "evidence_url": "https://www.blm.gov/press-release/alaska/rss",
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-15T18:08:01Z",
+          "notes": "Parsed 50 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: BLM announced a $1.5 million investment in its Ahtna partnership for public easement management in Alaska. Evidence: https://www.blm.gov/announcement/blm-invests-15-million-partnership-public-access-easements"
+        },
+        {
+          "endpoint_url": "https://www.blm.gov/press-release/idaho/rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:56Z",
+          "http_status": 200,
+          "evidence_url": "https://www.blm.gov/press-release/idaho/rss",
+          "notes": "Parsed 50 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: BLM opened nominations for Idaho public lands for a geothermal lease sale tentatively planned for November 2028. Evidence: https://www.blm.gov/press-release/2026-blm-accepting-nominations-geothermal-leasing-idaho"
+        },
+        {
+          "endpoint_url": "https://www.blm.gov/press-release/idaho/rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-22T19:14:56Z",
+          "evidence_url": "https://www.blm.gov/press-release/idaho/rss",
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-10T20:16:13Z",
+          "notes": "Parsed 50 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: BLM opened nominations for Idaho public lands for a geothermal lease sale tentatively planned for November 2028. Evidence: https://www.blm.gov/press-release/2026-blm-accepting-nominations-geothermal-leasing-idaho"
         }
       ]
     },

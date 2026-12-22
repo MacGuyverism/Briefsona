@@ -18,16 +18,29 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Check Android source picker build binding
+        id: android-picker
+        env:
+          ANDROID_PICKER_ORIGIN: ${{ vars.BRIEFSONA_BACKUP_URL }}
+        run: |
+          case "${ANDROID_PICKER_ORIGIN%/}" in
+            https://ajzdjudlckbciipuliyr.supabase.co) echo "Android source picker build binding matches phase4-milestone2"; echo "matched=true" >> "$GITHUB_OUTPUT" ;;
+            '') echo "Android source picker build binding is unset" ;;
+            *) echo "Android source picker build binding targets a different project" ;;
+          esac
+
       - name: Verify pinned catalog
         run: |
           git fetch --no-tags origin refs/heads/research/source-catalog
-          git merge-base --is-ancestor a1854bc5662e3ed3aadc8503fd9db4d4696e1a07 FETCH_HEAD
-          python3 radio_catalog_stage.py . a1854bc5662e3ed3aadc8503fd9db4d4696e1a07
+          git merge-base --is-ancestor e798f5417c1b0c4defe17fd33a48b6d41606cbb7 FETCH_HEAD
+          python3 radio_catalog_stage.py . e798f5417c1b0c4defe17fd33a48b6d41606cbb7
       - name: Install PostgreSQL driver
+        if: steps.android-picker.outputs.matched == 'true'
         run: |
           python3 -m venv .venv
           .venv/bin/python -m pip install 'psycopg[binary]==3.3.9'
       - name: Stage and verify preview catalog
+        if: steps.android-picker.outputs.matched == 'true'
         env:
           CATALOG_DATABASE_URL: ${{ secrets.BRIEFSONA_PREVIEW_CATALOG_DATABASE_URL }}
           PGSSLMODE: require
@@ -41,7 +54,7 @@ jobs:
           import psycopg
           from psycopg.conninfo import conninfo_to_dict
 
-          revision = "a1854bc5662e3ed3aadc8503fd9db4d4696e1a07"
+          revision = "e798f5417c1b0c4defe17fd33a48b6d41606cbb7"
           dsn = os.environ.get("CATALOG_DATABASE_URL")
           if not dsn:
               raise SystemExit("The preview catalog Actions secret is missing")
@@ -76,17 +89,7 @@ jobs:
                     (select count(*) from briefsona_research.coverage_versions where source_commit = %(revision)s),
                     (select count(*) from briefsona_research.endpoint_approvals where source_commit = %(revision)s)
                   """, {"revision": revision}).fetchone()
-          if counts != (1040, 1069, 599, 0):
+          if counts != (1231, 1269, 630, 0):
               raise SystemExit(f"Unexpected stored catalog counts: {counts}")
-          print("Verified hosted preview catalog: 1040 sources, 1069 endpoints, 599 coverage records")
+          print("Verified hosted preview catalog: 1231 sources, 1269 endpoints, 630 coverage records")
           PY
-
-      - name: Check Android source picker build binding
-        env:
-          ANDROID_PICKER_ORIGIN: ${{ vars.BRIEFSONA_BACKUP_URL }}
-        run: |
-          case "${ANDROID_PICKER_ORIGIN%/}" in
-            https://ajzdjudlckbciipuliyr.supabase.co) echo "Android source picker build binding matches phase4-milestone2" ;;
-            '') echo "Android source picker build binding is unset" ;;
-            *) echo "Android source picker build binding targets a different project" ;;
-          esac

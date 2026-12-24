@@ -600,9 +600,9 @@
         {
           "endpoint_url": "https://www.federalreserve.gov/feeds/press_all.xml",
           "policy_url": "https://www.federalreserve.gov/disclaimer.htm",
-          "license_name": "U.S. government work / agency reuse policy, scoped",
-          "reviewed_at": "2026-12-06T01:13:05Z",
-          "scope": "Official press RSS is documented at https://www.federalreserve.gov/feeds/feeds.htm. Board policy permits copying/distributing its own unmarked public-domain content and requests citation; excludes material marked non-Board and linked pages. Temporary copies and original AI-assisted reporting of Board facts are inferred within that reuse scope; not explicit AI terms. Do not use logos, photographs, third-party materials or imply endorsement; do not confuse Fed Board press releases with non-Board FRED data."
+          "license_name": "Agency public-use material as scoped by publisher",
+          "reviewed_at": "2026-12-24T03:12:35Z",
+          "scope": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
         }
       ]
     },

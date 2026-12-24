@@ -477,6 +477,18 @@
           "supports_etag": false,
           "supports_last_modified": false,
           "documentation_url": "https://ndlegis.gov/legislative-branch-rss-feed"
+        },
+        {
+          "endpoint_url": "https://ndlegis.gov/news/feed",
+          "endpoint_name": "North Dakota Legislative Branch — Legislative news",
+          "endpoint_type": "RSS",
+          "verification_status": "FAILED",
+          "last_checked_at": "2026-12-24T03:12:30Z",
+          "last_success_at": null,
+          "last_http_status": 404,
+          "extraction_notes": "No supported feed parsed The endpoint returned HTTP 404 without a supported feed. Verify an official alternate.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -528,6 +540,25 @@
           "checked_at": "2026-12-21T14:07:29Z",
           "evidence_url": "https://ndlegis.gov/legislative-branch-rss-feed",
           "notes": "Exact feed parsed and dated original reporting verified. No applicable restriction found on the proposed normalized facts workflow."
+        },
+        {
+          "endpoint_url": "https://ndlegis.gov/news/feed",
+          "check_type": "ACCESSIBILITY",
+          "result": "FAILED",
+          "checked_at": "2026-12-24T03:12:30Z",
+          "http_status": 404,
+          "evidence_url": "https://ndlegis.gov/news/feed",
+          "notes": "No supported feed parsed The endpoint returned HTTP 404 without a supported feed. Verify an official alternate."
+        },
+        {
+          "endpoint_url": "https://ndlegis.gov/news/feed",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-24T03:12:30Z",
+          "evidence_url": "https://ndlegis.gov/news/feed",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed The endpoint returned HTTP 404 without a supported feed. Verify an official alternate."
         }
       ]
     },

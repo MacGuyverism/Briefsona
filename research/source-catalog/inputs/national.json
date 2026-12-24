@@ -403,6 +403,30 @@
           "last_http_status": 200,
           "verification_status": "VERIFIED",
           "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/g19.xml",
+          "endpoint_name": "Consumer credit G.19 statistical updates",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-24T03:12:34Z",
+          "last_success_at": "2026-12-24T03:12:34Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 45 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/sloos.xml",
+          "endpoint_name": "Senior Loan Officer Opinion Survey",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-24T03:12:35Z",
+          "last_success_at": "2026-12-24T03:12:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 24 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -472,6 +496,60 @@
           "result": "CONDITIONAL",
           "evidence_url": "https://www.federalreserve.gov/disclaimer.htm",
           "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/g19.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:34Z",
+          "http_status": 200,
+          "evidence_url": "https://www.federalreserve.gov/feeds/g19.xml",
+          "notes": "Parsed 45 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/g19.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:34Z",
+          "evidence_url": "https://www.federalreserve.gov/feeds/g19.xml",
+          "sample_item_count": 45,
+          "newest_item_date": "2026-11-12T22:07:00Z",
+          "notes": "Parsed 45 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/g19.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-24T03:12:34Z",
+          "evidence_url": "https://www.federalreserve.gov/data/scoos.htm",
+          "notes": "Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/sloos.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:35Z",
+          "http_status": 200,
+          "evidence_url": "https://www.federalreserve.gov/feeds/sloos.xml",
+          "notes": "Parsed 24 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/sloos.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:35Z",
+          "evidence_url": "https://www.federalreserve.gov/feeds/sloos.xml",
+          "sample_item_count": 24,
+          "newest_item_date": "2026-11-12T22:07:00Z",
+          "notes": "Parsed 24 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.federalreserve.gov/feeds/sloos.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-24T03:12:35Z",
+          "evidence_url": "https://www.federalreserve.gov/data/scoos.htm",
+          "notes": "Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },
@@ -1042,6 +1120,30 @@
           "last_http_status": 200,
           "verification_status": "VERIFIED",
           "extraction_notes": "Rights apply on a collection/item basis. Do not process full text until item-level rights and applicable terms are verified."
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/teachers/today-in-history/feed.xml",
+          "endpoint_name": "Today in History",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-24T03:12:34Z",
+          "last_success_at": "2026-12-24T03:12:34Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Library of Congress dates the attack on the U.S. naval base at Pearl Harbor to December 7, 1941. Evidence: https://www.loc.gov/item/today-in-history/december-07?loclr=eatod",
+          "supports_etag": true,
+          "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/ndnp/ndnp.xml",
+          "endpoint_name": "Chronicling America program updates",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-24T03:12:35Z",
+          "last_success_at": "2026-12-24T03:12:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 25 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -1089,6 +1191,60 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/",
           "notes": "Rights apply on a collection/item basis. Do not process full text until item-level rights and applicable terms are verified."
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/teachers/today-in-history/feed.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:34Z",
+          "http_status": 200,
+          "evidence_url": "https://www.loc.gov/rss/teachers/today-in-history/feed.xml",
+          "notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Library of Congress dates the attack on the U.S. naval base at Pearl Harbor to December 7, 1941. Evidence: https://www.loc.gov/item/today-in-history/december-07?loclr=eatod"
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/teachers/today-in-history/feed.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:34Z",
+          "evidence_url": "https://www.loc.gov/rss/teachers/today-in-history/feed.xml",
+          "sample_item_count": 25,
+          "newest_item_date": "2023-12-07T13:00:30Z",
+          "notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Library of Congress dates the attack on the U.S. naval base at Pearl Harbor to December 7, 1941. Evidence: https://www.loc.gov/item/today-in-history/december-07?loclr=eatod"
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/teachers/today-in-history/feed.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-24T03:12:34Z",
+          "evidence_url": "http://copyright.gov/",
+          "notes": "Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized."
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/ndnp/ndnp.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:35Z",
+          "http_status": 200,
+          "evidence_url": "https://www.loc.gov/rss/ndnp/ndnp.xml",
+          "notes": "Parsed 25 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/ndnp/ndnp.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-24T03:12:35Z",
+          "evidence_url": "https://www.loc.gov/rss/ndnp/ndnp.xml",
+          "sample_item_count": 25,
+          "newest_item_date": "2023-12-06T17:00:44Z",
+          "notes": "Parsed 25 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.loc.gov/rss/ndnp/ndnp.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-24T03:12:35Z",
+          "evidence_url": "http://copyright.gov/",
+          "notes": "Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },

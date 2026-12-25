@@ -5,7 +5,7 @@ from radio_feeds import collect_feeds
 import json
 import os
 from radio_edition_plan import BOOKENDS, write_edition
-from radio_edition_search import search_story_limit
+from radio_edition_search import MalformedSearchResult, search_story_limit
 import random
 import re
 from typing import NamedTuple
@@ -334,12 +334,12 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
                 for attempt in (1, 2):
                     covered = tuple(sorted({record["url"] for record in records}))
                     gap = search_story_limit(duration) - len(covered)
-                    if attempt == 2 and gap <= 0:
+                    if attempt == 2 and gap <= 0 and not failed:
                         break
                     titles = tuple(dict.fromkeys(record["title"][:250] for record in records))[:20]
                     try:
                         found = web_search(section, day, duration, covered_urls=covered,
-                                           covered_titles=titles, limit=None if attempt == 1 else min(10, gap)) or []
+                                           covered_titles=titles, limit=None if attempt == 1 else min(10, max(1, gap))) or []
                     except (OSError, ValueError, TypeError) as error:
                         print("Edition web search failed: " + json.dumps({
                             "segment_id": section.segment_id,
@@ -348,7 +348,10 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
                             "http_status": getattr(error, "code", None),
                         }), flush=True)
                         failed = True
+                        if isinstance(error, MalformedSearchResult) and attempt == 1:
+                            continue
                         break
+                    failed = False
                     fresh = [record for record in found if record["url"] not in covered]
                     search_count += len(fresh)
                     records = fresh + records

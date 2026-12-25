@@ -163,7 +163,7 @@ def process(service):
                         geography = snapshot.get("geography")
                         limit = limit if limit is not None else search_story_limit(duration)
                         key = hashlib.sha256(json.dumps(
-                            [3, section.title, section.guidance, str(date), geography, duration, limit,
+                            [4, section.title, section.guidance, str(date), geography, duration, limit,
                              covered_urls, covered_titles],
                             sort_keys=True).encode()).hexdigest()
                         scope = {"station_owner": job["owner_id"], "cache_key": key}

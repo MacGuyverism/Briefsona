@@ -66,10 +66,13 @@ def write_edition(provider, sections, durations, evidence, writers, instructions
             "relevance, recency and public significance. Assign each event once across the edition. "
             "Repeated names or topics do not identify an event. Separate different actions and outcomes, "
             "such as a summit meeting and a separate ceasefire proposal. Attach multiple records reporting "
-            "the same event to one story. Estimate supported_words based on the depth of the supplied "
-            "facts. Use eligible_segments to select an owner. Return JSON "
+            "the same event to one story. Include sources that add material facts or independently corroborate "
+            "important claims. Estimate supported_words based on the depth of the supplied "
+            "facts. Assign enough distinct relevant stories to support each segment’s target airtime where possible. "
+            "Use eligible_segments to select an owner. Return JSON "
             '{"stories":[{"segment_id":"...","evidence_ids":["..."],"supported_words":160}]} in priority order.',
-            {"segments": [{"id": key, "title": section.title, "guidance": section.guidance}
+            {"segments": [{"id": key, "title": section.title, "guidance": section.guidance,
+                           "target_seconds": durations[key]}
                           for key, section in reports.items()],
              "candidates": [{"id": key, "title": record["title"], "summary": record["article"][:450],
                              "eligible_segments": sorted(eligible), "source": record.get("credit"),
@@ -100,15 +103,29 @@ def write_edition(provider, sections, durations, evidence, writers, instructions
                        "style": writers[key]["style"], "target_words": words,
                        "stories": [{"id": story["story_id"], "facts": [
                            indexed[ref][0] for ref in story["facts"]]} for story in available]})
+    for brief in briefs:
+        key = brief["id"]
+        print("Edition segment plan: " + json.dumps({
+            "segment_id": key,
+            "requested_seconds": durations[key],
+            "requested_words": round(durations[key] * 2.3 * writers[key]["speed"]),
+            "evidence_records": len(evidence.get(key, [])),
+            "assigned_stories": len(brief["stories"]),
+            "writer_target_words": brief["target_words"],
+        }), flush=True)
     response = json_completion(provider, instructions +
         "\nReturn a JSON object {segments:[{id,text,story_ids}]}. Only use listed segment and story IDs. "
         "Write one script for the whole edition in the supplied lineup. Keep each report to its assigned "
         "stories and supporting facts. Opening may briefly tease those stories. Close without factual "
-        "claims. Aim for the requested length with verified material. Use empty text when a factual "
-        "segment has no assigned stories. If writing a shorter report, avoid filler and repeat coverage.",
+        "claims. Aim for each segment's word target. Use the assigned facts to explain what happened, "
+        "who is affected, and why it matters. If the evidence supports the target, develop the report "
+        "to that length. Otherwise write the longest useful report supported by the evidence. "
+        "Use empty text when a factual segment has no assigned stories. Avoid filler, repetition, "
+        "and unsupported claims.",
         {"date": date, "local_airtime": airtime, "station_instructions": station_guidance, "segments": briefs},
         min(24500, max(2500, int(sum(item["target_words"] for item in briefs) * 2.1))))
     rendered = {}
+    draft_words = {}
     credits = set()
     issues = dict(search_issues)
     for item in response.get("segments", []):
@@ -116,6 +133,7 @@ def write_edition(provider, sections, durations, evidence, writers, instructions
         speech = item.get("text")
         if key not in durations or key in rendered or not isinstance(speech, str) or not speech.strip():
             continue
+        draft_words.setdefault(key, len(speech.split()))
         used = item.get("story_ids", [])
         permitted = {story["story_id"]: story for story in assigned.get(key, [])}
         if key in reports and reports[key].template != "Daily Detour":
@@ -125,6 +143,15 @@ def write_edition(provider, sections, durations, evidence, writers, instructions
                 credits.update(indexed[fact][0]["_endpoint_id"] for fact in permitted[ref]["facts"]
                                if indexed[fact][0].get("_endpoint_id"))
         rendered[key] = speech.strip()
+    for brief in briefs:
+        key = brief["id"]
+        print("Edition segment draft: " + json.dumps({
+            "segment_id": key,
+            "writer_target_words": brief["target_words"],
+            "draft_words": draft_words.get(key, 0),
+            "accepted_words": len(rendered.get(key, "").split()),
+            "accepted": key in rendered,
+        }), flush=True)
     for key, section in reports.items():
         target_words = durations[key] * 2.3 * writers[key]["speed"]
         if key not in rendered or len(rendered[key].split()) < target_words * 0.65:

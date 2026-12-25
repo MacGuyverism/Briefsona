@@ -2,6 +2,7 @@
 import base64
 import datetime as dt
 import hashlib
+import logging
 import json
 import os
 from pathlib import Path
@@ -12,7 +13,7 @@ from uuid import UUID
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 import radio_production
-from radio_edition_search import search_segment
+from radio_edition_search import search_segment, search_story_limit
 from radio_weather import nws_forecast
 from radio_production import http, produce
 from radio_audio import validate_chapters
@@ -156,8 +157,35 @@ def process(service):
                                     for row in snapshot["segments"]):
                 policy = service.rpc("briefsona_web_search_options")
                 if isinstance(policy, dict) and policy.get("enabled") is True:
-                    def web_search(section, date):
-                        return search_segment(provider, section, date, snapshot.get("geography"))
+                    def web_search(section, date, duration, *, covered_urls=(), covered_titles=(), limit=None):
+                        nonlocal provider_slot
+                        require_lease()
+                        geography = snapshot.get("geography")
+                        limit = limit if limit is not None else search_story_limit(duration)
+                        key = hashlib.sha256(json.dumps(
+                            [3, section.title, section.guidance, str(date), geography, duration, limit,
+                             covered_urls, covered_titles],
+                            sort_keys=True).encode()).hexdigest()
+                        scope = {"station_owner": job["owner_id"], "cache_key": key}
+                        cached = service.rpc("read_briefsona_edition_search_cache", **scope,
+                                             requested_at=requested.isoformat())
+                        if cached:
+                            print("Edition search cache hit: " + json.dumps({
+                                "segment_id": section.segment_id,
+                                "verified_records": len(cached),
+                            }), flush=True)
+                            # Keep subsequent provider checkpoints in the same slots.
+                            provider_slot += 1
+                            return cached
+                        records = search_segment(provider, section, date, geography, limit,
+                                                 duration=duration, covered_urls=covered_urls,
+                                                 covered_titles=covered_titles)
+                        if records:
+                            try:
+                                service.rpc("save_briefsona_edition_search_cache", **scope, stories=records)
+                            except (OSError, ValueError) as error:
+                                logging.warning("Edition search cache write failed: %s", type(error).__name__)
+                        return records
             audio, _ = produce(day, station=snapshot, weather_facts=weather_facts,
                                plan_edition=plan_edition, web_search=web_search,
                                supplemental_facts=lambda topic: service.rpc(
@@ -250,6 +278,7 @@ if __name__ == "__main__":
         process(service)
     finally:
         cleanup_archive(service)
+    service.rpc("prune_briefsona_edition_search_cache")
     removed = service.rpc("prune_briefsona_provider_usage")
     if removed:
         print("Expired provider usage records removed:", removed, flush=True)

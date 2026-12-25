@@ -5,6 +5,7 @@ from radio_feeds import collect_feeds
 import json
 import os
 from radio_edition_plan import BOOKENDS, write_edition
+from radio_edition_search import search_story_limit
 import random
 import re
 from typing import NamedTuple
@@ -274,6 +275,26 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     if station is None:
         prepare_cues(out)
     scoped = station is not None or profile and any(row.get("template_id") for row in profile["segments"])
+    selected_rows = [row for row in profile["segments"] if row.get("enabled", True)] if scoped else []
+    rows_by_section = dict(zip(sections, selected_rows)) if scoped else {}
+    if station is not None:
+        minutes = station["minutes"]
+        if not isinstance(minutes, int) or not 5 <= minutes <= 60:
+            raise ValueError("Invalid station duration")
+        target_seconds = station.get("target_duration_seconds")
+        if target_seconds is None:
+            target_seconds = minutes * 60
+        if type(target_seconds) is not int or not 300 <= target_seconds <= 3600:
+            raise ValueError("Invalid newscast duration")
+        durations = [row.get("duration_seconds") or (30 if section.template in ("Opening headlines", "Closing") else None)
+                     for section, row in zip(sections, selected_rows)]
+        remaining = target_seconds - sum(value for value in durations if value is not None)
+        if remaining < durations.count(None) or any(v is not None and v < 1 for v in durations):
+            raise ValueError("Invalid segment duration budget")
+    targets = {}
+    if plan_edition and station is not None:
+        targets = {section.segment_id: duration or remaining / durations.count(None)
+                   for section, duration in zip(sections, durations)}
     evidence = {}
     search_issues = {}
     if scoped:
@@ -284,6 +305,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
             for section, row in zip(sections, (r for r in profile["segments"] if r.get("enabled", True))):
                 topic = row.get("template_id")
                 selected = evidence.get(section.segment_id, [])
+                selected_count = len(selected)
                 if (supplemental_facts is not None and section.template not in BOOKENDS and topic
                         and len(selected) < 8):
                     supplemental = supplemental_facts(topic) or []
@@ -292,19 +314,55 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
                               if fact["url"] not in links]
                     if extras:
                         evidence.setdefault(section.segment_id, []).extend(extras)
-                if not row.get("web_search_enabled") or section.template in BOOKENDS:
+                search_enabled = bool(row.get("web_search_enabled")) and section.template not in BOOKENDS
+                print("Edition segment research: " + json.dumps({
+                    "segment_id": section.segment_id,
+                    "selected_source_records": selected_count,
+                    "pre_search_records": len(evidence.get(section.segment_id, [])),
+                    "web_search_requested": search_enabled,
+                    "web_search_available": web_search is not None,
+                }), flush=True)
+                if not search_enabled:
                     continue
                 if web_search is None:
                     search_issues[section.segment_id] = "Web search is unavailable. Check the search setting or add more sources."
                     continue
-                try:
-                    found = web_search(section, day)
-                    if found:
-                        evidence.setdefault(section.segment_id, []).extend(found)
-                    else:
-                        search_issues[section.segment_id] = "Web search found no verified recent records. Try adding relevant sources."
-                except (OSError, ValueError, TypeError):
+                duration = targets.get(section.segment_id, 180)
+                records = evidence.get(section.segment_id, [])
+                search_count = 0
+                failed = False
+                for attempt in (1, 2):
+                    covered = tuple(sorted({record["url"] for record in records}))
+                    gap = search_story_limit(duration) - len(covered)
+                    if attempt == 2 and gap <= 0:
+                        break
+                    titles = tuple(dict.fromkeys(record["title"][:250] for record in records))[:20]
+                    try:
+                        found = web_search(section, day, duration, covered_urls=covered,
+                                           covered_titles=titles, limit=None if attempt == 1 else min(10, gap)) or []
+                    except (OSError, ValueError, TypeError) as error:
+                        print("Edition web search failed: " + json.dumps({
+                            "segment_id": section.segment_id,
+                            "attempt": attempt,
+                            "error_type": type(error).__name__,
+                            "http_status": getattr(error, "code", None),
+                        }), flush=True)
+                        failed = True
+                        break
+                    fresh = [record for record in found if record["url"] not in covered]
+                    search_count += len(fresh)
+                    records = fresh + records
+                    print("Edition segment search result: " + json.dumps({
+                        "segment_id": section.segment_id,
+                        "attempt": attempt,
+                        "verified_search_records": len(fresh),
+                    }), flush=True)
+                if search_count:
+                    evidence[section.segment_id] = records
+                elif failed:
                     search_issues[section.segment_id] = "Web search could not finish. Try again or add relevant sources."
+                else:
+                    search_issues[section.segment_id] = "Web search found no verified recent records. Try adding relevant sources."
         headlines = [record for records in evidence.values() for record in records]
     else:
         headlines = enrich_articles(collect_feeds(http, dt.datetime.now(dt.timezone.utc)))
@@ -351,25 +409,7 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
     if shuffle_requested:
         instructions += (" Reports may air in a different order. Write each as a standalone segment "
                          "and avoid references or handoffs to preceding or following presenters.")
-    selected_rows = [row for row in profile["segments"] if row.get("enabled", True)] if scoped else []
-    rows_by_section = dict(zip(sections, selected_rows)) if scoped else {}
-    if station is not None:
-        minutes = station["minutes"]
-        if not isinstance(minutes, int) or not 5 <= minutes <= 60:
-            raise ValueError("Invalid station duration")
-        target_seconds = station.get("target_duration_seconds")
-        if target_seconds is None:
-            target_seconds = minutes * 60
-        if type(target_seconds) is not int or not 300 <= target_seconds <= 3600:
-            raise ValueError("Invalid newscast duration")
-        durations = [row.get("duration_seconds") or (30 if section.template in ("Opening headlines", "Closing") else None)
-                     for section, row in zip(sections, selected_rows)]
-        remaining = target_seconds - sum(value for value in durations if value is not None)
-        if remaining < durations.count(None) or any(v is not None and v < 1 for v in durations):
-            raise ValueError("Invalid segment duration budget")
     if plan_edition and station is not None:
-        targets = {section.segment_id: duration or remaining / durations.count(None)
-                   for section, duration in zip(sections, durations)}
         writers = {}
         for section in sections:
             name, _, style, speed, *_ = reporter_delivery(section, profile)

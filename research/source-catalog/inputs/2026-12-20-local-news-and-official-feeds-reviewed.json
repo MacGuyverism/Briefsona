@@ -32,6 +32,18 @@
           "supports_etag": false,
           "supports_last_modified": false,
           "documentation_url": "https://puc.idaho.gov/RSSPage"
+        },
+        {
+          "endpoint_url": "https://rss.puc.idaho.gov/RSS/AllPressReleases",
+          "endpoint_name": "Idaho Public Utilities Commission — All press releases",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:36Z",
+          "last_success_at": "2026-12-25T17:26:36Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 409 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -83,6 +95,25 @@
           "checked_at": "2026-12-21T14:07:28Z",
           "evidence_url": "https://puc.idaho.gov/RSSPage",
           "notes": "The commission’s own RSS directory establishes custody of its rss.puc.idaho.gov subdomain and its canonical state case record. Historical filing date only."
+        },
+        {
+          "endpoint_url": "https://rss.puc.idaho.gov/RSS/AllPressReleases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:36Z",
+          "http_status": 200,
+          "evidence_url": "https://rss.puc.idaho.gov/RSS/AllPressReleases",
+          "notes": "Parsed 409 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://rss.puc.idaho.gov/RSS/AllPressReleases",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:36Z",
+          "evidence_url": "https://rss.puc.idaho.gov/RSS/AllPressReleases",
+          "sample_item_count": 409,
+          "newest_item_date": "2026-12-25T17:26:36Z",
+          "notes": "Parsed 409 records Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },

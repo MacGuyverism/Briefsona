@@ -3185,6 +3185,18 @@
           "extraction_notes": "Parsed 44 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.sfa.gov.sg/terms-of-use.",
           "supports_etag": false,
           "supports_last_modified": false
+        },
+        {
+          "endpoint_url": "https://www.sfa.gov.sg/rss/newsroom",
+          "endpoint_name": "Singapore Food Agency — Newsroom",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:34Z",
+          "last_success_at": "2026-12-25T17:26:34Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 172 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.sfa.gov.sg/terms-of-use.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -3222,6 +3234,33 @@
           "checked_at": "2026-12-24T03:12:33Z",
           "evidence_url": "https://www.sfa.gov.sg/terms-of-use",
           "notes": "Publisher terms restrict automated access, commercial use, or unlicensed reuse at https://www.sfa.gov.sg/terms-of-use."
+        },
+        {
+          "endpoint_url": "https://www.sfa.gov.sg/rss/newsroom",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:34Z",
+          "http_status": 200,
+          "evidence_url": "https://www.sfa.gov.sg/rss/newsroom",
+          "notes": "Parsed 172 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.sfa.gov.sg/terms-of-use."
+        },
+        {
+          "endpoint_url": "https://www.sfa.gov.sg/rss/newsroom",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:34Z",
+          "evidence_url": "https://www.sfa.gov.sg/rss/newsroom",
+          "sample_item_count": 172,
+          "newest_item_date": "2026-12-17T12:36:00Z",
+          "notes": "Parsed 172 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.sfa.gov.sg/terms-of-use."
+        },
+        {
+          "endpoint_url": "https://www.sfa.gov.sg/rss/newsroom",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-25T17:26:34Z",
+          "evidence_url": "https://www.sfa.gov.sg/terms-of-use",
+          "notes": "Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.sfa.gov.sg/terms-of-use."
         }
       ]
     },
@@ -3249,6 +3288,18 @@
           "last_success_at": "2026-12-24T03:12:33Z",
           "last_http_status": 200,
           "extraction_notes": "Parsed 0 records Feed container parsed, but no item was available at check time.",
+          "supports_etag": true,
+          "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
+          "endpoint_name": "Meteorological Service Singapore — 24-hour forecast",
+          "endpoint_type": "ATOM",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:37Z",
+          "last_success_at": "2026-12-25T17:26:37Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 1 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
           "supports_etag": true,
           "supports_last_modified": true
         }
@@ -3288,6 +3339,25 @@
           "checked_at": "2026-12-24T03:12:33Z",
           "evidence_url": "https://www.weather.gov.sg/terms-of-use",
           "notes": "Feed container parsed, but no item was available at check time."
+        },
+        {
+          "endpoint_url": "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:37Z",
+          "http_status": 200,
+          "evidence_url": "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
+          "notes": "Parsed 1 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:37Z",
+          "evidence_url": "http://www.weather.gov.sg/files/rss/rss24HrForecast.xml",
+          "sample_item_count": 1,
+          "newest_item_date": "2026-12-25T15:35:00Z",
+          "notes": "Parsed 1 records Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },
@@ -3795,6 +3865,18 @@
           "extraction_notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
           "supports_etag": true,
           "supports_last_modified": false
+        },
+        {
+          "endpoint_url": "https://www.justice.gc.ca/eng/news-nouv/rss/ja-nj.aspx",
+          "endpoint_name": "Department of Justice Canada — Judicial appointments",
+          "endpoint_type": "RSS",
+          "verification_status": "FAILED",
+          "last_checked_at": "2026-12-25T17:26:37Z",
+          "last_success_at": null,
+          "last_http_status": 503,
+          "extraction_notes": "No supported feed parsed The endpoint returned HTTP 503 without a supported feed. Verify an official alternate.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -3837,6 +3919,25 @@
           "checked_at": "2026-12-24T03:12:36Z",
           "evidence_url": "https://www.canada.ca/en/transparency/terms.html",
           "notes": "Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://www.justice.gc.ca/eng/news-nouv/rss/ja-nj.aspx",
+          "check_type": "ACCESSIBILITY",
+          "result": "FAILED",
+          "checked_at": "2026-12-25T17:26:37Z",
+          "http_status": 503,
+          "evidence_url": "https://www.justice.gc.ca/eng/news-nouv/rss/ja-nj.aspx",
+          "notes": "No supported feed parsed The endpoint returned HTTP 503 without a supported feed. Verify an official alternate."
+        },
+        {
+          "endpoint_url": "https://www.justice.gc.ca/eng/news-nouv/rss/ja-nj.aspx",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-25T17:26:37Z",
+          "evidence_url": "https://www.justice.gc.ca/eng/news-nouv/rss/ja-nj.aspx",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed The endpoint returned HTTP 503 without a supported feed. Verify an official alternate."
         }
       ]
     },
@@ -4465,6 +4566,18 @@
           "extraction_notes": "Parsed 15 records Publisher terms restrict automated access, commercial use, or unlicensed reuse at http://www.ucsb.edu/terms-of-use.",
           "supports_etag": false,
           "supports_last_modified": false
+        },
+        {
+          "endpoint_url": "https://news.ucsb.edu/path/40/rss.xml",
+          "endpoint_name": "University of California Santa Barbara — Physics and Astronomy",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:35Z",
+          "last_success_at": "2026-12-25T17:26:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at http://www.ucsb.edu/terms-of-use.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -4507,6 +4620,33 @@
           "checked_at": "2026-12-24T03:12:34Z",
           "evidence_url": "http://www.ucsb.edu/terms-of-use",
           "notes": "Publisher terms restrict automated access, commercial use, or unlicensed reuse at http://www.ucsb.edu/terms-of-use."
+        },
+        {
+          "endpoint_url": "https://news.ucsb.edu/path/40/rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "http_status": 200,
+          "evidence_url": "https://news.ucsb.edu/path/40/rss.xml",
+          "notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at http://www.ucsb.edu/terms-of-use."
+        },
+        {
+          "endpoint_url": "https://news.ucsb.edu/path/40/rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "https://news.ucsb.edu/path/40/rss.xml",
+          "sample_item_count": 15,
+          "newest_item_date": null,
+          "notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at http://www.ucsb.edu/terms-of-use."
+        },
+        {
+          "endpoint_url": "https://news.ucsb.edu/path/40/rss.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "http://www.ucsb.edu/terms-of-use",
+          "notes": "Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at http://www.ucsb.edu/terms-of-use."
         }
       ]
     },
@@ -4599,6 +4739,18 @@
           "extraction_notes": "Parsed 10 records Original record uses another host. Verify publisher custody before approval. Sample: Yale’s Wright Laboratory reported hosting 48 participants from 12 institutions for its December 8–10 ATLAS workshop. Evidence: https://wlab.yale.edu/posts/2026-12-18-yale-wright-lab-hosts-2026-us-atlas-itk-strips-workshop",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://news.yale.edu/topics/health-medicine/rss",
+          "endpoint_name": "Yale University — Health and Medicine news",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:35Z",
+          "last_success_at": "2026-12-25T17:26:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 10 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -4643,6 +4795,25 @@
           "sample_item_count": 10,
           "newest_item_date": "2026-12-23T13:00:00Z",
           "notes": "Parsed 10 records Original record uses another host. Verify publisher custody before approval. Sample: Yale’s Wright Laboratory reported hosting 48 participants from 12 institutions for its December 8–10 ATLAS workshop. Evidence: https://wlab.yale.edu/posts/2026-12-18-yale-wright-lab-hosts-2026-us-atlas-itk-strips-workshop"
+        },
+        {
+          "endpoint_url": "https://news.yale.edu/topics/health-medicine/rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "http_status": 200,
+          "evidence_url": "https://news.yale.edu/topics/health-medicine/rss",
+          "notes": "Parsed 10 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://news.yale.edu/topics/health-medicine/rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "https://news.yale.edu/topics/health-medicine/rss",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-23T16:49:54Z",
+          "notes": "Parsed 10 records Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },
@@ -4877,6 +5048,18 @@
           "extraction_notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://news.engin.umich.edu/category/electrical-engineering-and-computer-science/feed/",
+          "endpoint_name": "University of Michigan College of Engineering — Electrical Engineering and Computer Science",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:35Z",
+          "last_success_at": "2026-12-25T17:26:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -4910,6 +5093,25 @@
           "evidence_url": "https://news.engin.umich.edu/category/research/data-computing/feed/",
           "sample_item_count": 50,
           "newest_item_date": "2026-12-15T19:57:13Z",
+          "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://news.engin.umich.edu/category/electrical-engineering-and-computer-science/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "http_status": 200,
+          "evidence_url": "https://news.engin.umich.edu/category/electrical-engineering-and-computer-science/feed/",
+          "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://news.engin.umich.edu/category/electrical-engineering-and-computer-science/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "https://news.engin.umich.edu/category/electrical-engineering-and-computer-science/feed/",
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-23T12:00:00Z",
           "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
@@ -5223,6 +5425,18 @@
           "extraction_notes": "Parsed 18 records Sample is dated and verified but outside the proposed useful reporting window. Refresh the route for a current record. Sample: The National Library of Medicine announced preparations for the 2027 edition of Medical Subject Headings. Evidence: https://www.nlm.nih.gov/pubs/techbull/nd26/nd26_mesh_amp.html",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://circulatingnow.nlm.nih.gov/feed/",
+          "endpoint_name": "National Library of Medicine — Circulating Now medical history",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-25T17:26:35Z",
+          "last_success_at": "2026-12-25T17:26:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 8 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The National Library of Medicine published a historical account of how editors agreed on a common biomedical reference style in 1970. Evidence: https://circulatingnow.nlm.nih.gov/2026/12/17/formatting-matters-the-1970-style-accord-and-the-politics-of-biomedical-citation/",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -5260,6 +5474,25 @@
           "sample_item_count": 18,
           "newest_item_date": "2026-11-27T15:43:41Z",
           "notes": "Parsed 18 records Sample is dated and verified but outside the proposed useful reporting window. Refresh the route for a current record. Sample: The National Library of Medicine announced preparations for the 2027 edition of Medical Subject Headings. Evidence: https://www.nlm.nih.gov/pubs/techbull/nd26/nd26_mesh_amp.html"
+        },
+        {
+          "endpoint_url": "https://circulatingnow.nlm.nih.gov/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "http_status": 200,
+          "evidence_url": "https://circulatingnow.nlm.nih.gov/feed/",
+          "notes": "Parsed 8 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The National Library of Medicine published a historical account of how editors agreed on a common biomedical reference style in 1970. Evidence: https://circulatingnow.nlm.nih.gov/2026/12/17/formatting-matters-the-1970-style-accord-and-the-politics-of-biomedical-citation/"
+        },
+        {
+          "endpoint_url": "https://circulatingnow.nlm.nih.gov/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "https://circulatingnow.nlm.nih.gov/feed/",
+          "sample_item_count": 8,
+          "newest_item_date": "2026-12-17T16:00:31Z",
+          "notes": "Parsed 8 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The National Library of Medicine published a historical account of how editors agreed on a common biomedical reference style in 1970. Evidence: https://circulatingnow.nlm.nih.gov/2026/12/17/formatting-matters-the-1970-style-accord-and-the-politics-of-biomedical-citation/"
         }
       ]
     },

@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 1326 |
-| Endpoint-verified sources | 408 |
+| Unique sources cataloged | 1515 |
+| Endpoint-verified sources | 417 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 1231 |
+| Licensing review required | 1420 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 377 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 386 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -22,8 +22,8 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 
 | Segment | Verified candidates | With scoped full-workflow rights | With exact facts-only route | Below floor |
 |---|---:|---:|---:|---:|
-| Astronomy & Space | 6 | 2 | 0 | 0 |
-| Business News | 42 | 16 | 19 | 0 |
+| Astronomy & Space | 7 | 2 | 0 | 0 |
+| Business News | 43 | 16 | 19 | 0 |
 | Cybersecurity | 6 | 2 | 2 | 0 |
 | Daily Detour | 8 | 7 | 8 | 0 |
 | Entertainment | 6 | 0 | 0 | 0 |
@@ -32,16 +32,16 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 20 | 8 | 9 | 0 |
-| Local News | 199 | 2 | 6 | — |
+| Local News | 203 | 2 | 6 | — |
 | National News | 21 | 10 | 13 | 0 |
 | Personal Finance | 9 | 4 | 5 | 0 |
 | Politics | 41 | 8 | 11 | 0 |
-| Positive News | 9 | 2 | 2 | 0 |
-| Regional News | 44 | 2 | 7 | — |
+| Positive News | 10 | 2 | 2 | 0 |
+| Regional News | 45 | 2 | 7 | — |
 | Religion & Faith | 22 | 9 | 5 | 0 |
-| Science | 17 | 5 | 6 | 0 |
+| Science | 18 | 5 | 6 | 0 |
 | Sports | 5 | 3 | 3 | 0 |
-| Technology | 8 | 1 | 2 | 0 |
+| Technology | 9 | 1 | 2 | 0 |
 | Weather | 8 | 6 | 6 | 0 |
 
 See [faith source coverage](faith-coverage.md) for the daily scripture / news split. Geographic counts below reflect explicit evidence records and include all technically verified sources.
@@ -64,11 +64,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | FI / (no subdivision) | 1 |
 | FR / (no subdivision) | 1 |
 | GB / (no subdivision) | 9 |
-| GB / GB-ENG | 3 |
+| GB / GB-ENG | 6 |
 | GB / GB-LND | 1 |
 | GB / GB-SCT | 1 |
 | GR / (no subdivision) | 1 |
-| HK / (no subdivision) | 1 |
+| HK / (no subdivision) | 2 |
 | HR / (no subdivision) | 1 |
 | HU / (no subdivision) | 1 |
 | IE / (no subdivision) | 1 |
@@ -91,7 +91,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | SE / (no subdivision) | 1 |
 | SI / (no subdivision) | 1 |
 | SK / (no subdivision) | 1 |
-| US / (no subdivision) | 93 |
+| US / (no subdivision) | 94 |
 | US / US-AK | 2 |
 | US / US-AL | 3 |
 | US / US-AR | 2 |
@@ -119,7 +119,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-MO | 4 |
 | US / US-MS | 6 |
 | US / US-MT | 4 |
-| US / US-NC | 3 |
+| US / US-NC | 4 |
 | US / US-ND | 5 |
 | US / US-NE | 4 |
 | US / US-NH | 2 |
@@ -129,7 +129,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-NY | 7 |
 | US / US-OH | 7 |
 | US / US-OK | 3 |
-| US / US-OR | 5 |
+| US / US-OR | 6 |
 | US / US-PA | 4 |
 | US / US-RI | 53 |
 | US / US-SC | 3 |
@@ -183,7 +183,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **377/100** excluding known disqualifiers.
+- Endpoint verification: **386/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

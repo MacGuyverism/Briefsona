@@ -2078,6 +2078,18 @@
           "last_http_status": 200,
           "verification_status": "VERIFIED",
           "extraction_notes": "Syndication guidance is not a commercial AI audio license."
+        },
+        {
+          "endpoint_url": "https://news.mit.edu/topic/mitspace-rss.xml",
+          "endpoint_name": "MIT News — Space astronomy and planetary science",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-25T17:26:35Z",
+          "last_success_at": "2026-12-25T17:26:35Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -2136,6 +2148,33 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://news.mit.edu/terms-of-use",
           "notes": "Syndication guidance is not a commercial AI audio license."
+        },
+        {
+          "endpoint_url": "https://news.mit.edu/topic/mitspace-rss.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "http_status": 200,
+          "evidence_url": "https://news.mit.edu/topic/mitspace-rss.xml",
+          "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://news.mit.edu/topic/mitspace-rss.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "https://news.mit.edu/topic/mitspace-rss.xml",
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-11T21:50:00Z",
+          "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://news.mit.edu/topic/mitspace-rss.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-25T17:26:35Z",
+          "evidence_url": "https://news.mit.edu/terms-of-use",
+          "notes": "Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },

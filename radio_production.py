@@ -334,12 +334,12 @@ def produce(day, *, read_facts=None, station=None, directory=None, read_cue=None
                 for attempt in (1, 2):
                     covered = tuple(sorted({record["url"] for record in records}))
                     gap = search_story_limit(duration) - len(covered)
-                    if attempt == 2 and gap <= 0 and not failed:
+                    if attempt == 2 and gap <= 0 and search_count and not failed:
                         break
                     titles = tuple(dict.fromkeys(record["title"][:250] for record in records))[:20]
                     try:
                         found = web_search(section, day, duration, covered_urls=covered,
-                                           covered_titles=titles, limit=None if attempt == 1 else min(10, max(1, gap))) or []
+                                           covered_titles=titles, limit=None if attempt == 1 else min(10, max(5 if not search_count else 1, gap))) or []
                     except (OSError, ValueError, TypeError) as error:
                         print("Edition web search failed: " + json.dumps({
                             "segment_id": section.segment_id,

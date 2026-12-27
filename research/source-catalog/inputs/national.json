@@ -2208,6 +2208,18 @@
           "last_http_status": 200,
           "verification_status": "VERIFIED",
           "extraction_notes": "Further review required; an endpoint test is not commercial permission."
+        },
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/section/science-technology/feed/",
+          "endpoint_name": "Harvard Gazette — Science & Tech",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-27T13:43:41Z",
+          "last_success_at": "2026-12-27T13:43:41Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -2266,6 +2278,25 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://news.harvard.edu/gazette/about-harvard-gazette/",
           "notes": "Further review required; an endpoint test is not commercial permission."
+        },
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/section/science-technology/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "http_status": 200,
+          "evidence_url": "https://news.harvard.edu/gazette/section/science-technology/feed/",
+          "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://news.harvard.edu/gazette/section/science-technology/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "evidence_url": "https://news.harvard.edu/gazette/section/science-technology/feed/",
+          "sample_item_count": 50,
+          "newest_item_date": "2026-12-16T21:29:49Z",
+          "notes": "Parsed 50 records Exact feed parsed; a dated local fact with a readable original record was not verified."
         }
       ]
     },

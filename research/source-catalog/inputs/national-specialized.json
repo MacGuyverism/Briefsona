@@ -835,6 +835,47 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/",
           "notes": "Terms distinguish redistribution/broadcast and unauthorized automation. No official endpoint was verified."
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/science/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "http_status": 200,
+          "evidence_url": "https://www.pewresearch.org/topic/science/feed/",
+          "notes": "Parsed 100 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.pewresearch.org/about/terms-and-conditions/."
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/science/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "evidence_url": "https://www.pewresearch.org/topic/science/feed/",
+          "sample_item_count": 100,
+          "newest_item_date": "2026-12-26T12:00:00Z",
+          "notes": "Parsed 100 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.pewresearch.org/about/terms-and-conditions/."
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/science/feed/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/",
+          "notes": "Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.pewresearch.org/about/terms-and-conditions/."
+        }
+      ],
+      "endpoints": [
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/science/feed/",
+          "endpoint_name": "Pew Research Center – Science",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-27T13:43:41Z",
+          "last_success_at": "2026-12-27T13:43:41Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 100 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.pewresearch.org/about/terms-and-conditions/.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ]
     }

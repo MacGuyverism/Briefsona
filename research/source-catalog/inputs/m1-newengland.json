@@ -152,6 +152,18 @@
           "retention_period_seconds": 0,
           "extraction_notes": "Official dated HTML story links parsed, HTTP 200. Published calendar dates paired with primary story links; time-of-day not inferred. Date-only when publisher presents a calendar date without a reliable time. Production polling is not authorized by this probe.",
           "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://www.brown.edu/news/science-technology",
+          "endpoint_name": "Brown Science and Technology",
+          "endpoint_type": "HTML",
+          "verification_status": "FAILED",
+          "last_checked_at": "2026-12-27T13:43:49Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
+          "supports_etag": false,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -229,6 +241,25 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://ogc.brown.edu/legal-resources/faqs",
           "notes": "Copyright guidance is educational and not an external reuse licence. No published commercial retrieval or audio authorization confirmed."
+        },
+        {
+          "endpoint_url": "https://www.brown.edu/news/science-technology",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:49Z",
+          "http_status": 200,
+          "evidence_url": "https://www.brown.edu/news/science-technology",
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.brown.edu/news/science-technology",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-27T13:43:49Z",
+          "evidence_url": "https://www.brown.edu/news/science-technology",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
         }
       ],
       "topics": [],
@@ -267,6 +298,18 @@
           "retention_period_seconds": 0,
           "extraction_notes": "Official HTML advertises this RSS feed; XML parsed (20 dated-item records sampled). Production polling is not authorized by this probe.",
           "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://web.uri.edu/cels/feed/",
+          "endpoint_name": "URI College of Environment and Life Sciences",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-27T13:43:41Z",
+          "last_success_at": "2026-12-27T13:43:41Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The University of Rhode Island published a student field account describing its Field Botany course. Evidence: https://web.uri.edu/cels/news/learning-the-language-of-plants/",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -344,6 +387,25 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://web.uri.edu/external-relations/media-relations/",
           "notes": "Media relations invites news coverage and provides limited materials on request; no grant for automated AI audio workflow."
+        },
+        {
+          "endpoint_url": "https://web.uri.edu/cels/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "http_status": 200,
+          "evidence_url": "https://web.uri.edu/cels/feed/",
+          "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The University of Rhode Island published a student field account describing its Field Botany course. Evidence: https://web.uri.edu/cels/news/learning-the-language-of-plants/"
+        },
+        {
+          "endpoint_url": "https://web.uri.edu/cels/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:41Z",
+          "evidence_url": "https://web.uri.edu/cels/feed/",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-23T17:07:15Z",
+          "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The University of Rhode Island published a student field account describing its Field Botany course. Evidence: https://web.uri.edu/cels/news/learning-the-language-of-plants/"
         }
       ],
       "topics": [],

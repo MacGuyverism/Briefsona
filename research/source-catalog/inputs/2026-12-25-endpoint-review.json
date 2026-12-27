@@ -2973,6 +2973,18 @@
           "extraction_notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.bristol.ac.uk/web-policies/terms/.",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.bristol.ac.uk/news/news-feeds/fhs.rss",
+          "endpoint_name": "Bristol Health and Life Sciences",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-27T13:43:42Z",
+          "last_success_at": "2026-12-27T13:43:42Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.bristol.ac.uk/web-policies/terms/.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [],
@@ -3002,6 +3014,33 @@
           "check_type": "LICENSING",
           "result": "INCONCLUSIVE",
           "checked_at": "2026-12-25T17:26:40Z",
+          "evidence_url": "https://www.bristol.ac.uk/web-policies/terms/",
+          "notes": "Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.bristol.ac.uk/web-policies/terms/."
+        },
+        {
+          "endpoint_url": "https://www.bristol.ac.uk/news/news-feeds/fhs.rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:42Z",
+          "http_status": 200,
+          "evidence_url": "https://www.bristol.ac.uk/news/news-feeds/fhs.rss",
+          "notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.bristol.ac.uk/web-policies/terms/."
+        },
+        {
+          "endpoint_url": "https://www.bristol.ac.uk/news/news-feeds/fhs.rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-27T13:43:42Z",
+          "evidence_url": "https://www.bristol.ac.uk/news/news-feeds/fhs.rss",
+          "sample_item_count": 15,
+          "newest_item_date": "2026-12-22T01:00:00Z",
+          "notes": "Parsed 15 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.bristol.ac.uk/web-policies/terms/."
+        },
+        {
+          "endpoint_url": "https://www.bristol.ac.uk/news/news-feeds/fhs.rss",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-27T13:43:42Z",
           "evidence_url": "https://www.bristol.ac.uk/web-policies/terms/",
           "notes": "Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.bristol.ac.uk/web-policies/terms/."
         }

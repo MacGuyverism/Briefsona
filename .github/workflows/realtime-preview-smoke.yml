@@ -1,0 +1,39 @@
+name: Isolated Realtime narration preview
+on:
+  push:
+    branches: [test/realtime-narration-20261227]
+    paths: ['.github/workflows/realtime-preview-smoke.yml']
+permissions:
+  contents: read
+concurrency:
+  group: briefsona-realtime-preview-once-20261227
+  cancel-in-progress: false
+jobs:
+  narration-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned test dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install mutagen==1.47.0 websockets==16.0
+      - name: Run offline renderer and protocol tests
+        run: python -m unittest discover -s tests -p test_realtime_narration_preview.py
+      - name: Generate six-reporter synthetic preview (no database writes)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python tests/realtime_narration_preview.py
+      - name: Save synthetic test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: briefsona-realtime-narration-evidence
+          retention-days: 7
+          if-no-files-found: ignore
+          path: |
+            realtime-test-output/preview-test.mp3
+            realtime-test-output/preview-test.json
+            realtime-test-output/realtime-results.json
+            realtime-test-output/summary.json

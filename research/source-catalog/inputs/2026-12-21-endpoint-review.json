@@ -4477,6 +4477,18 @@
           "extraction_notes": "Parsed 10 records Exact feed parsed; a dated local fact with a readable original record was not verified.",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://blogs.oracle.com/cloud-infrastructure/",
+          "endpoint_name": "Oracle Cloud Infrastructure Blog",
+          "endpoint_type": "HTML",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-28T05:12:56Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ],
       "categories": [
@@ -4506,6 +4518,25 @@
           "sample_item_count": 10,
           "newest_item_date": "2026-12-16T17:11:49Z",
           "notes": "Parsed 10 records Exact feed parsed; a dated local fact with a readable original record was not verified."
+        },
+        {
+          "endpoint_url": "https://blogs.oracle.com/cloud-infrastructure/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-28T05:12:56Z",
+          "http_status": 200,
+          "evidence_url": "https://blogs.oracle.com/cloud-infrastructure/",
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://blogs.oracle.com/cloud-infrastructure/",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-28T05:12:56Z",
+          "evidence_url": "https://blogs.oracle.com/cloud-infrastructure/",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
         }
       ]
     },

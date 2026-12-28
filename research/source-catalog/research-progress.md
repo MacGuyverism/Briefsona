@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 1610 |
-| Endpoint-verified sources | 421 |
+| Unique sources cataloged | 1708 |
+| Endpoint-verified sources | 428 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 1515 |
+| Licensing review required | 1613 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 390 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 397 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -41,7 +41,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Religion & Faith | 22 | 9 | 5 | 0 |
 | Science | 22 | 5 | 6 | 0 |
 | Sports | 5 | 3 | 3 | 0 |
-| Technology | 9 | 1 | 2 | 0 |
+| Technology | 16 | 1 | 2 | 0 |
 | Weather | 8 | 6 | 6 | 0 |
 
 See [faith source coverage](faith-coverage.md) for the daily scripture / news split. Geographic counts below reflect explicit evidence records and include all technically verified sources.
@@ -183,7 +183,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **390/100** excluding known disqualifiers.
+- Endpoint verification: **397/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

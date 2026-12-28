@@ -2401,6 +2401,18 @@
           "supports_etag": true,
           "supports_last_modified": true,
           "extraction_notes": "Publisher report feed; OGL v3.0 permits reuse of covered Crown content. Only agency-authored public report metadata and defensive summaries, exclude personal data and third-party content; preserve source acknowledgement, link, and no endorsement."
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "endpoint_name": "NCSC News RSS",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-28T05:12:49Z",
+          "last_success_at": "2026-12-28T05:12:49Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 20 records Latest dated sample was older than 14 days; verify an evergreen use or obtain a fresher record.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -2475,6 +2487,33 @@
           "checked_at": "2026-12-06T03:14:47Z",
           "newest_item_date": "2026-11-03",
           "notes": "Dated sample; check before each use. An announcement source is not a live scores or breaking news feed."
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-28T05:12:49Z",
+          "http_status": 200,
+          "evidence_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "notes": "Parsed 20 records Latest dated sample was older than 14 days; verify an evergreen use or obtain a fresher record."
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-28T05:12:49Z",
+          "evidence_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "sample_item_count": 20,
+          "newest_item_date": "2026-12-09T12:00:00Z",
+          "notes": "Parsed 20 records Latest dated sample was older than 14 days; verify an evergreen use or obtain a fresher record."
+        },
+        {
+          "endpoint_url": "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-28T05:12:49Z",
+          "evidence_url": "https://www.ncsc.gov.uk/section/advice-guidance/glossary",
+          "notes": "Latest dated sample was older than 14 days; verify an evergreen use or obtain a fresher record."
         }
       ]
     },

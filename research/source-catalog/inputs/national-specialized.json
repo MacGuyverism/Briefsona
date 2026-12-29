@@ -862,6 +862,33 @@
           "checked_at": "2026-12-27T13:43:41Z",
           "evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/",
           "notes": "Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.pewresearch.org/about/terms-and-conditions/."
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/politics-policy/us-elections-voters/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-29T00:45:54Z",
+          "http_status": 200,
+          "evidence_url": "https://www.pewresearch.org/topic/politics-policy/us-elections-voters/",
+          "notes": "No supported feed parsed Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://www.pewresearch.org/about/terms-and-conditions/."
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/politics-policy/us-elections-voters/",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-29T00:45:54Z",
+          "evidence_url": "https://www.pewresearch.org/topic/politics-policy/us-elections-voters/",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://www.pewresearch.org/about/terms-and-conditions/."
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/politics-policy/us-elections-voters/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-29T00:45:54Z",
+          "evidence_url": "https://www.pewresearch.org/about/terms-and-conditions/",
+          "notes": "Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://www.pewresearch.org/about/terms-and-conditions/."
         }
       ],
       "endpoints": [
@@ -876,6 +903,18 @@
           "extraction_notes": "Parsed 100 records Publisher policy contains restrictive language; confirm the specific clause and its applicability to this route at https://www.pewresearch.org/about/terms-and-conditions/.",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.pewresearch.org/topic/politics-policy/us-elections-voters/",
+          "endpoint_name": "US Elections and Voters",
+          "endpoint_type": "HTML",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-29T00:45:54Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://www.pewresearch.org/about/terms-and-conditions/.",
+          "supports_etag": false,
+          "supports_last_modified": false
         }
       ]
     }

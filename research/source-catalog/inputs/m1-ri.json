@@ -1438,6 +1438,18 @@
           "full_content_available": null,
           "extraction_notes": "Count is distinct linked publication URLs matching the official listing template. Date-only source labels represent local midnight, not necessarily the actual publication time. Retention is a research recommendation only, not rights clearance.",
           "verification_status": "VERIFIED"
+        },
+        {
+          "endpoint_url": "https://www.rilegislature.gov/pressrelease/pages/default.aspx",
+          "endpoint_name": "RI General Assembly press releases",
+          "endpoint_type": "HTML",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-29T00:45:58Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
+          "supports_etag": false,
+          "supports_last_modified": true
         }
       ],
       "coverage": [
@@ -1492,6 +1504,25 @@
           "result": "INCONCLUSIVE",
           "evidence_url": "https://rilegislature.gov/",
           "notes": "Public news availability and permitted one-off testing do not establish a grant for automated commercial retrieval, caching, AI analysis or original broadcast distribution."
+        },
+        {
+          "endpoint_url": "https://www.rilegislature.gov/pressrelease/pages/default.aspx",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-29T00:45:58Z",
+          "http_status": 200,
+          "evidence_url": "https://www.rilegislature.gov/pressrelease/pages/default.aspx",
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.rilegislature.gov/pressrelease/pages/default.aspx",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-29T00:45:58Z",
+          "evidence_url": "https://www.rilegislature.gov/pressrelease/pages/default.aspx",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
         }
       ],
       "evidence": [],

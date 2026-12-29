@@ -32,8 +32,8 @@ jobs:
       - name: Verify pinned catalog
         run: |
           git fetch --no-tags origin refs/heads/research/source-catalog
-          git merge-base --is-ancestor 0abb61c25d2a8c2f41c3e4100e5681e4326b5444 FETCH_HEAD
-          python3 radio_catalog_stage.py . 0abb61c25d2a8c2f41c3e4100e5681e4326b5444
+          git merge-base --is-ancestor d7754b8a5365a89181ed2ba54f7e4a1235efc5ee FETCH_HEAD
+          python3 radio_catalog_stage.py . d7754b8a5365a89181ed2ba54f7e4a1235efc5ee
       - name: Install PostgreSQL driver
         if: steps.android-picker.outputs.matched == 'true'
         run: |
@@ -54,7 +54,7 @@ jobs:
           import psycopg
           from psycopg.conninfo import conninfo_to_dict
 
-          revision = "0abb61c25d2a8c2f41c3e4100e5681e4326b5444"
+          revision = "d7754b8a5365a89181ed2ba54f7e4a1235efc5ee"
           dsn = os.environ.get("CATALOG_DATABASE_URL")
           if not dsn:
               raise SystemExit("The preview catalog Actions secret is missing")
@@ -89,7 +89,7 @@ jobs:
                     (select count(*) from briefsona_research.coverage_versions where source_commit = %(revision)s),
                     (select count(*) from briefsona_research.endpoint_approvals where source_commit = %(revision)s)
                   """, {"revision": revision}).fetchone()
-          if counts != (1806, 1867, 663, 0):
+          if counts != (1906, 1967, 668, 0):
               raise SystemExit(f"Unexpected stored catalog counts: {counts}")
-          print("Verified hosted preview catalog: 1806 sources, 1867 endpoints, 663 coverage records")
+          print("Verified hosted preview catalog: 1906 sources, 1967 endpoints, 668 coverage records")
           PY

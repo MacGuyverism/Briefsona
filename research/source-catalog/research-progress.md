@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 1806 |
-| Endpoint-verified sources | 437 |
+| Unique sources cataloged | 1906 |
+| Endpoint-verified sources | 439 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 1711 |
+| Licensing review required | 1811 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 406 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 408 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -31,9 +31,9 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Health & Medicine | 13 | 4 | 4 | 0 |
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
-| International News | 20 | 8 | 9 | 0 |
+| International News | 22 | 8 | 9 | 0 |
 | Local News | 203 | 2 | 6 | — |
-| National News | 23 | 10 | 13 | 0 |
+| National News | 24 | 10 | 13 | 0 |
 | Personal Finance | 9 | 4 | 5 | 0 |
 | Politics | 50 | 8 | 11 | 0 |
 | Positive News | 10 | 2 | 2 | 0 |
@@ -59,7 +59,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | CZ / (no subdivision) | 1 |
 | DE / (no subdivision) | 4 |
 | DK / (no subdivision) | 1 |
-| EE / (no subdivision) | 1 |
+| EE / (no subdivision) | 2 |
 | ES / (no subdivision) | 1 |
 | FI / (no subdivision) | 1 |
 | FR / (no subdivision) | 1 |
@@ -83,6 +83,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | MT / (no subdivision) | 1 |
 | NL / (no subdivision) | 1 |
 | NO / (no subdivision) | 1 |
+| NP / (no subdivision) | 1 |
 | NZ / (no subdivision) | 3 |
 | PL / (no subdivision) | 1 |
 | PT / (no subdivision) | 1 |
@@ -168,6 +169,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Cooper Hewitt, Smithsonian Design Museum | <https://raw.githubusercontent.com/cooperhewitt/collection/master/objects/187/042/35/18704235.json> | VERIFIED |
 | Crossref | <https://api.crossref.org/works?rows=3&sort=published&order=desc&select=DOI,title,published,type> | VERIFIED |
 | District Department of Transportation | <https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/3/query?where=1%3D1&returnCountOnly=true&returnGeometry=false&f=json> | VERIFIED |
+| United Nations Office for the Coordination of Humanitarian Affairs | <https://api.reliefweb.int/v2/reports> | FAILED |
 | eBible.org | <https://ebible.org/Scriptures/engwebp_usfm.zip> | VERIFIED |
 | Environment Agency (England) | <https://environment.data.gov.uk/flood-monitoring/id/floods?_limit=5> | VERIFIED |
 | Environment and Climate Change Canada | <https://api.weather.gc.ca/collections/aqhi-forecasts-realtime/items?limit=2&f=json> | VERIFIED |
@@ -178,12 +180,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | Geetanjali | <https://geetanjaliapp.com/api/v1/verses/daily> | VERIFIED |
 | GitHub Advisory Database | <https://api.github.com/advisories?per_page=3> | VERIFIED |
 | Internal Revenue Service | <https://www.irs.gov/pub/irs-soi/23zpallnoagi.csv> | VERIFIED |
-| Iowa Department of Management: Local Budget and Finance | <https://idh-be.iowa.gov/api/v1/datasets/926/rows.csv> | VERIFIED |
 
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **406/100** excluding known disqualifiers.
+- Endpoint verification: **408/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

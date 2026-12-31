@@ -31,6 +31,18 @@
           "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.energy.gov/newsroom",
+          "endpoint_name": "DOE Newsroom",
+          "endpoint_type": "HTML",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-31T01:49:25Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [],
@@ -51,6 +63,25 @@
           "result": "FAILED",
           "checked_at": "2026-12-28T05:12:47Z",
           "evidence_url": "https://www.energy.gov/oe/listings/news-highlights",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.energy.gov/newsroom",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:25Z",
+          "http_status": 200,
+          "evidence_url": "https://www.energy.gov/newsroom",
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.energy.gov/newsroom",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-31T01:49:25Z",
+          "evidence_url": "https://www.energy.gov/newsroom",
           "sample_item_count": 0,
           "newest_item_date": null,
           "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
@@ -3815,6 +3846,18 @@
           "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.gsa.gov/about-gsa/newsroom/news-releases?page=0",
+          "endpoint_name": "GSA News Releases",
+          "endpoint_type": "HTML",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-31T01:49:27Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [],
@@ -3835,6 +3878,25 @@
           "result": "FAILED",
           "checked_at": "2026-12-28T05:12:49Z",
           "evidence_url": "https://digital.gov/news",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.gsa.gov/about-gsa/newsroom/news-releases?page=0",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:27Z",
+          "http_status": 200,
+          "evidence_url": "https://www.gsa.gov/about-gsa/newsroom/news-releases?page=0",
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.gsa.gov/about-gsa/newsroom/news-releases?page=0",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-31T01:49:27Z",
+          "evidence_url": "https://www.gsa.gov/about-gsa/newsroom/news-releases?page=0",
           "sample_item_count": 0,
           "newest_item_date": null,
           "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."

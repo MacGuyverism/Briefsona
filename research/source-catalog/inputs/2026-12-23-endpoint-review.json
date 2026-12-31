@@ -5774,6 +5774,18 @@
           "extraction_notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The OCC announced the release of the FFIEC’s revised 2026 guide to Home Mortgage Disclosure Act reporting. Evidence: https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-66.html",
           "supports_etag": true,
           "supports_last_modified": true
+        },
+        {
+          "endpoint_url": "https://www.occ.gov/rss/occ_news.xml",
+          "endpoint_name": "OCC News Releases",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-31T01:49:27Z",
+          "last_success_at": "2026-12-31T01:49:27Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Office of the Comptroller of the Currency reported $15.0 billion in trading revenue at U.S. commercial banks and savings associations in the third quarter of 2026. Evidence: https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -5811,6 +5823,25 @@
           "sample_item_count": 10,
           "newest_item_date": "2026-12-22T14:00:00Z",
           "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The OCC announced the release of the FFIEC’s revised 2026 guide to Home Mortgage Disclosure Act reporting. Evidence: https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-66.html"
+        },
+        {
+          "endpoint_url": "https://www.occ.gov/rss/occ_news.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:27Z",
+          "http_status": 200,
+          "evidence_url": "https://www.occ.gov/rss/occ_news.xml",
+          "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Office of the Comptroller of the Currency reported $15.0 billion in trading revenue at U.S. commercial banks and savings associations in the third quarter of 2026. Evidence: https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html"
+        },
+        {
+          "endpoint_url": "https://www.occ.gov/rss/occ_news.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:27Z",
+          "evidence_url": "https://www.occ.gov/rss/occ_news.xml",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-30T18:00:00Z",
+          "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Office of the Comptroller of the Currency reported $15.0 billion in trading revenue at U.S. commercial banks and savings associations in the third quarter of 2026. Evidence: https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html"
         }
       ]
     },

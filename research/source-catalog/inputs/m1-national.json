@@ -145,6 +145,18 @@
           "last_http_status": 200,
           "verification_status": "VERIFIED",
           "extraction_notes": "Documented model-year recall API; no VIN or personal data used. API use policy warns that bulk VIN lookup is not permitted and traffic controls must be respected. It describes access, not a commercial audio, caching or AI license for manufacturer-submitted recall text. Limit future review to agency campaign metadata and independently report facts; do not infer freshness from an intentionally older sample vehicle."
+        },
+        {
+          "endpoint_url": "https://www.nhtsa.gov/press-releases",
+          "endpoint_name": "NHTSA Press Releases",
+          "endpoint_type": "HTML",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-31T01:49:27Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -212,6 +224,25 @@
           "check_type": "LICENSING",
           "result": "INCONCLUSIVE",
           "notes": "Documented model-year recall API; no VIN or personal data used. API use policy warns that bulk VIN lookup is not permitted and traffic controls must be respected. It describes access, not a commercial audio, caching or AI license for manufacturer-submitted recall text. Limit future review to agency campaign metadata and independently report facts; do not infer freshness from an intentionally older sample vehicle."
+        },
+        {
+          "endpoint_url": "https://www.nhtsa.gov/press-releases",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:27Z",
+          "http_status": 200,
+          "evidence_url": "https://www.nhtsa.gov/press-releases",
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
+        },
+        {
+          "endpoint_url": "https://www.nhtsa.gov/press-releases",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2026-12-31T01:49:27Z",
+          "evidence_url": "https://www.nhtsa.gov/press-releases",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed Publisher HTML page was reachable. Validate a worker parser or review an official structured alternate."
         }
       ],
       "as_of": "2026-12-06T02:31:00Z"

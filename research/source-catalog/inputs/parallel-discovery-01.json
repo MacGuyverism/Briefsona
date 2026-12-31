@@ -635,6 +635,18 @@
           "extraction_notes": "Exact HTTP 200 JSON with no complaint documents by size=0 and an aggregate total. No complaint narratives, allegations or person-level facts; version is a published corpus count, not current incidence. Before clearance confirm count semantics, terms and credits.",
           "last_success_at": "2026-12-06T04:41:53Z",
           "last_http_status": 200
+        },
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+          "endpoint_name": "CFPB Newsroom Feed",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-31T01:49:24Z",
+          "last_success_at": "2026-12-31T01:49:24Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Consumer Financial Protection Bureau announced a final update to Regulation X on mortgage servicing for borrowers having difficulty making payments. Evidence: https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -680,6 +692,25 @@
           "checked_at": "2026-12-06T04:41:53Z",
           "evidence_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0",
           "notes": "Parsed by discovery reviewer; release age addressed in endpoint notes."
+        },
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:24Z",
+          "http_status": 200,
+          "evidence_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+          "notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Consumer Financial Protection Bureau announced a final update to Regulation X on mortgage servicing for borrowers having difficulty making payments. Evidence: https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/"
+        },
+        {
+          "endpoint_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:24Z",
+          "evidence_url": "https://www.consumerfinance.gov/about-us/newsroom/feed/",
+          "sample_item_count": 25,
+          "newest_item_date": "2026-12-10T05:00:00Z",
+          "notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Consumer Financial Protection Bureau announced a final update to Regulation X on mortgage servicing for borrowers having difficulty making payments. Evidence: https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/"
         }
       ]
     },

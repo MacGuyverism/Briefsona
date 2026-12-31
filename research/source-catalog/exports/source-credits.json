@@ -127,9 +127,9 @@
         {
           "endpoint_url": "https://www.bls.gov/feed/bls_latest.rss",
           "policy_url": "https://www.bls.gov/opub/copyright-information.htm",
-          "license_name": "U.S. government work / agency reuse policy, scoped",
-          "reviewed_at": "2026-12-06T01:13:05Z",
-          "scope": "Agency publication policy allows unrestricted use of BLS public-domain materials; excludes previously copyrighted photographs and illustrations and asks users to cite BLS. The exact RSS feed is documented for automated readers at https://www.bls.gov/help/hlp_rss.htm. Limit to original factual summaries of BLS-produced release text and statistical data. Copy/use grant supports temporary text/data caching and ordinary AI inference on that content; neither is named specifically. Exclude asset downloads, training, vendor reuse and any material marked third party."
+          "license_name": "Agency public-use material as scoped by publisher",
+          "reviewed_at": "2026-12-31T01:49:25Z",
+          "scope": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
         }
       ]
     },
@@ -1656,9 +1656,9 @@
         {
           "endpoint_url": "https://data.sec.gov/submissions/CIK0000320193.json",
           "policy_url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
-          "license_name": "U.S. government work / agency reuse policy, scoped",
-          "reviewed_at": "2026-12-06T01:13:05Z",
-          "scope": "SEC explicitly permits reuse of government-created SEC site content and EDGAR public filing content, but flags protected assets such as stock photography. Exact submissions API is documented at https://www.sec.gov/search-filings/edgar-application-programming-interfaces. Retain only public factual filing metadata for original summaries; no exhibits, third-party artwork, or redistributing filing documents. Apply identified User-Agent with organization/contact, a combined maximum of 10 requests per second, backoff and shared cache. Temporary copies and non-training AI inference are supported by broad reuse wording as an inference, not AI-specific terms."
+          "license_name": "Agency public-use material as scoped by publisher",
+          "reviewed_at": "2026-12-31T01:49:24Z",
+          "scope": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement."
         }
       ]
     },

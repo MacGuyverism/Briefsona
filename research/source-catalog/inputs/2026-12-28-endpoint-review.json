@@ -610,6 +610,18 @@
           "extraction_notes": "Parsed 10 records Sampled original record is gated; verify an openly accessible canonical record.",
           "supports_etag": true,
           "supports_last_modified": false
+        },
+        {
+          "endpoint_url": "https://www.vox.com/rss/index.xml",
+          "endpoint_name": "Vox",
+          "endpoint_type": "ATOM",
+          "verification_status": "PENDING",
+          "last_checked_at": "2026-12-31T01:49:29Z",
+          "last_success_at": "2026-12-31T01:49:29Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 10 records Sampled original record is gated; verify an openly accessible canonical record.",
+          "supports_etag": true,
+          "supports_last_modified": false
         }
       ],
       "categories": [],
@@ -632,6 +644,25 @@
           "evidence_url": "https://www.vox.com/rss/politics/index.xml",
           "sample_item_count": 10,
           "newest_item_date": "2026-12-29T00:00:00Z",
+          "notes": "Parsed 10 records Sampled original record is gated; verify an openly accessible canonical record."
+        },
+        {
+          "endpoint_url": "https://www.vox.com/rss/index.xml",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:29Z",
+          "http_status": 200,
+          "evidence_url": "https://www.vox.com/rss/index.xml",
+          "notes": "Parsed 10 records Sampled original record is gated; verify an openly accessible canonical record."
+        },
+        {
+          "endpoint_url": "https://www.vox.com/rss/index.xml",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:29Z",
+          "evidence_url": "https://www.vox.com/rss/index.xml",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-30T21:30:00Z",
           "notes": "Parsed 10 records Sampled original record is gated; verify an openly accessible canonical record."
         }
       ]

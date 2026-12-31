@@ -66,7 +66,10 @@
       "attribution_required": "YES",
       "attribution_text": "Source: U.S. Bureau of Labor Statistics.",
       "license_name": "U.S. government work / agency reuse policy, scoped",
-      "notes": "Agency publication policy allows unrestricted use of BLS public-domain materials; excludes previously copyrighted photographs and illustrations and asks users to cite BLS. The exact RSS feed is documented for automated readers at https://www.bls.gov/help/hlp_rss.htm. Limit to original factual summaries of BLS-produced release text and statistical data. Copy/use grant supports temporary text/data caching and ordinary AI inference on that content; neither is named specifically. Exclude asset downloads, training, vendor reuse and any material marked third party."
+      "notes": "Agency publication policy allows unrestricted use of BLS public-domain materials; excludes previously copyrighted photographs and illustrations and asks users to cite BLS. The exact RSS feed is documented for automated readers at https://www.bls.gov/help/hlp_rss.htm. Limit to original factual summaries of BLS-produced release text and statistical data. Copy/use grant supports temporary text/data caching and ordinary AI inference on that content; neither is named specifically. Exclude asset downloads, training, vendor reuse and any material marked third party.",
+      "endpoint_urls": [
+        "https://www.bls.gov/feed/bls_latest.rss"
+      ]
     },
     {
       "name": "Centers for Disease Control and Prevention",
@@ -1339,7 +1342,10 @@
       "summary_distribution_allowed": "CONDITIONAL",
       "attribution_required": "NO",
       "license_name": "U.S. government work / agency reuse policy, scoped",
-      "notes": "SEC explicitly permits reuse of government-created SEC site content and EDGAR public filing content, but flags protected assets such as stock photography. Exact submissions API is documented at https://www.sec.gov/search-filings/edgar-application-programming-interfaces. Retain only public factual filing metadata for original summaries; no exhibits, third-party artwork, or redistributing filing documents. Apply identified User-Agent with organization/contact, a combined maximum of 10 requests per second, backoff and shared cache. Temporary copies and non-training AI inference are supported by broad reuse wording as an inference, not AI-specific terms."
+      "notes": "SEC explicitly permits reuse of government-created SEC site content and EDGAR public filing content, but flags protected assets such as stock photography. Exact submissions API is documented at https://www.sec.gov/search-filings/edgar-application-programming-interfaces. Retain only public factual filing metadata for original summaries; no exhibits, third-party artwork, or redistributing filing documents. Apply identified User-Agent with organization/contact, a combined maximum of 10 requests per second, backoff and shared cache. Temporary copies and non-training AI inference are supported by broad reuse wording as an inference, not AI-specific terms.",
+      "endpoint_urls": [
+        "https://data.sec.gov/submissions/CIK0000320193.json"
+      ]
     },
     {
       "name": "U.S. Treasury Fiscal Data",

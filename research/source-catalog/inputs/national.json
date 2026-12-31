@@ -121,6 +121,18 @@
           "last_http_status": 200,
           "verification_status": "VERIFIED",
           "extraction_notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        },
+        {
+          "endpoint_url": "https://www.bls.gov/feed/empsit.rss",
+          "endpoint_name": "BLS Employment Situation News Releases",
+          "endpoint_type": "ATOM",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-31T01:49:25Z",
+          "last_success_at": "2026-12-31T01:49:25Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 12 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Bureau of Labor Statistics reported that U.S. nonfarm payroll employment declined by 6,000 in November, and the unemployment rate was 4.0%. Evidence: https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -185,6 +197,33 @@
           "result": "CONDITIONAL",
           "evidence_url": "https://www.bls.gov/opub/copyright-information.htm",
           "notes": "Scope to agency-created factual content. Exclude third-party assets and markings, credit the agency, avoid endorsement, and honor service limits. The documented standard access and broad reuse permissions support analysis and original factual reporting; explicit AI wording is not claimed."
+        },
+        {
+          "endpoint_url": "https://www.bls.gov/feed/empsit.rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:25Z",
+          "http_status": 200,
+          "evidence_url": "https://www.bls.gov/feed/empsit.rss",
+          "notes": "Parsed 12 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Bureau of Labor Statistics reported that U.S. nonfarm payroll employment declined by 6,000 in November, and the unemployment rate was 4.0%. Evidence: https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "endpoint_url": "https://www.bls.gov/feed/empsit.rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:25Z",
+          "evidence_url": "https://www.bls.gov/feed/empsit.rss",
+          "sample_item_count": 12,
+          "newest_item_date": "2026-12-04T12:57:35Z",
+          "notes": "Parsed 12 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Bureau of Labor Statistics reported that U.S. nonfarm payroll employment declined by 6,000 in November, and the unemployment rate was 4.0%. Evidence: https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "endpoint_url": "https://www.bls.gov/feed/empsit.rss",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2026-12-31T01:49:25Z",
+          "evidence_url": "https://www.bls.gov/opub/copyright-information.htm",
+          "notes": "Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized."
         }
       ]
     },
@@ -586,6 +625,18 @@
           "full_content_available": false,
           "verification_status": "VERIFIED",
           "extraction_notes": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement."
+        },
+        {
+          "endpoint_url": "https://www.sec.gov/news/pressreleases.rss",
+          "endpoint_name": "SEC Press Releases",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2026-12-31T01:49:24Z",
+          "last_success_at": "2026-12-31T01:49:24Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The SEC announced that it had filed civil charges concerning transactions involving three exchange-traded funds on December 21. Evidence: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -655,6 +706,25 @@
           "result": "CONDITIONAL",
           "evidence_url": "https://www.sec.gov/about/webmaster-frequently-asked-questions",
           "notes": "Filing metadata only. Identify organization and contact in User-Agent, maximum 10 requests/s across the requester, respect content exclusions and avoid endorsement."
+        },
+        {
+          "endpoint_url": "https://www.sec.gov/news/pressreleases.rss",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:24Z",
+          "http_status": 200,
+          "evidence_url": "https://www.sec.gov/news/pressreleases.rss",
+          "notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The SEC announced that it had filed civil charges concerning transactions involving three exchange-traded funds on December 21. Evidence: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+        },
+        {
+          "endpoint_url": "https://www.sec.gov/news/pressreleases.rss",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2026-12-31T01:49:24Z",
+          "evidence_url": "https://www.sec.gov/news/pressreleases.rss",
+          "sample_item_count": 25,
+          "newest_item_date": "2026-12-21T16:52:41Z",
+          "notes": "Parsed 25 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The SEC announced that it had filed civil charges concerning transactions involving three exchange-traded funds on December 21. Evidence: https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
         }
       ]
     },

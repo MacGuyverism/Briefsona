@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 1906 |
-| Endpoint-verified sources | 439 |
+| Unique sources cataloged | 1998 |
+| Endpoint-verified sources | 441 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 1811 |
+| Licensing review required | 1903 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 408 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 410 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -23,18 +23,18 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | Segment | Verified candidates | With scoped full-workflow rights | With exact facts-only route | Below floor |
 |---|---:|---:|---:|---:|
 | Astronomy & Space | 8 | 2 | 0 | 0 |
-| Business News | 44 | 16 | 19 | 0 |
+| Business News | 46 | 16 | 17 | 0 |
 | Cybersecurity | 6 | 2 | 2 | 0 |
 | Daily Detour | 8 | 7 | 8 | 0 |
 | Entertainment | 6 | 0 | 0 | 0 |
-| Financial Markets | 21 | 10 | 13 | 0 |
+| Financial Markets | 21 | 10 | 11 | 0 |
 | Health & Medicine | 13 | 4 | 4 | 0 |
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 22 | 8 | 9 | 0 |
 | Local News | 203 | 2 | 6 | — |
-| National News | 24 | 10 | 13 | 0 |
-| Personal Finance | 9 | 4 | 5 | 0 |
+| National News | 26 | 10 | 13 | 0 |
+| Personal Finance | 9 | 4 | 4 | 0 |
 | Politics | 50 | 8 | 11 | 0 |
 | Positive News | 10 | 2 | 2 | 0 |
 | Regional News | 49 | 2 | 7 | — |
@@ -92,7 +92,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | SE / (no subdivision) | 1 |
 | SI / (no subdivision) | 1 |
 | SK / (no subdivision) | 1 |
-| US / (no subdivision) | 95 |
+| US / (no subdivision) | 97 |
 | US / US-AK | 2 |
 | US / US-AL | 4 |
 | US / US-AR | 2 |
@@ -184,7 +184,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **408/100** excluding known disqualifiers.
+- Endpoint verification: **410/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

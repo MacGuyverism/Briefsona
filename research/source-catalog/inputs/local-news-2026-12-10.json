@@ -312,6 +312,18 @@
           "last_success_at": "2026-12-10T15:13:15Z",
           "publication_frequency": "WEEKLY",
           "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Publisher names these eight communities; the December 10 issue was observed. Free public display does not establish automated commercial access, AI or raw retention."
+        },
+        {
+          "endpoint_url": "https://townline.org/feed/",
+          "endpoint_name": "The Town Line",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2027-01-01T02:57:32Z",
+          "last_success_at": null,
+          "last_http_status": 200,
+          "extraction_notes": "No supported feed parsed The endpoint returned HTTP 200 without a supported feed. Verify an official alternate.",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "coverage": [
@@ -428,6 +440,25 @@
           "result": "PASSED",
           "evidence_url": "https://townline.org/about-us/",
           "notes": "Documented municipal/county footprint, no inferred radius."
+        },
+        {
+          "endpoint_url": "https://townline.org/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2027-01-01T02:57:32Z",
+          "http_status": 200,
+          "evidence_url": "https://townline.org/feed/",
+          "notes": "No supported feed parsed The endpoint returned HTTP 200 without a supported feed. Verify an official alternate."
+        },
+        {
+          "endpoint_url": "https://townline.org/feed/",
+          "check_type": "PARSING",
+          "result": "FAILED",
+          "checked_at": "2027-01-01T02:57:32Z",
+          "evidence_url": "https://townline.org/feed/",
+          "sample_item_count": 0,
+          "newest_item_date": null,
+          "notes": "No supported feed parsed The endpoint returned HTTP 200 without a supported feed. Verify an official alternate."
         }
       ],
       "evidence": [
@@ -559,6 +590,18 @@
           "last_success_at": "2026-12-10T15:13:15Z",
           "publication_frequency": "WEEKLY",
           "extraction_notes": "Public newsroom listing inspected via human-readable web evidence. No machine poll, HTTP status or automated usability claimed. Observed original local reporting. No applicable website permission for automation, retention or AI was found; print advertising policies do not settle those rights."
+        },
+        {
+          "endpoint_url": "https://www.sabethaherald.com/feed/",
+          "endpoint_name": "The Sabetha Herald",
+          "endpoint_type": "RSS",
+          "verification_status": "VERIFIED",
+          "last_checked_at": "2027-01-01T02:57:31Z",
+          "last_success_at": "2027-01-01T02:57:31Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Sabetha Herald marked its 150th year of publication in 2026. Evidence: https://www.sabethaherald.com/2026/12/30/150th-year-in-review/",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "coverage": [
@@ -612,6 +655,25 @@
           "result": "PASSED",
           "evidence_url": "https://www.sabethaherald.com/home/about-us/",
           "notes": "Documented municipal/county footprint, no inferred radius."
+        },
+        {
+          "endpoint_url": "https://www.sabethaherald.com/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2027-01-01T02:57:31Z",
+          "http_status": 200,
+          "evidence_url": "https://www.sabethaherald.com/feed/",
+          "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Sabetha Herald marked its 150th year of publication in 2026. Evidence: https://www.sabethaherald.com/2026/12/30/150th-year-in-review/"
+        },
+        {
+          "endpoint_url": "https://www.sabethaherald.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2027-01-01T02:57:31Z",
+          "evidence_url": "https://www.sabethaherald.com/feed/",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-30T16:14:34Z",
+          "notes": "Parsed 10 records Parsed the exact route and verified a dated original fact. No applicable restriction found within the checked sources; preview eligibility is owner-authorized. Sample: The Sabetha Herald marked its 150th year of publication in 2026. Evidence: https://www.sabethaherald.com/2026/12/30/150th-year-in-review/"
         }
       ],
       "evidence": [

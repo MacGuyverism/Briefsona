@@ -1507,6 +1507,18 @@
           "verification_status": "VERIFIED",
           "extraction_notes": "Documented Flathead Valley editorial geography, exact boundaries not mapped. Terms limit machine-readable downloads and bar commercial website use. No automated access, caching, corroboration or AI use unless separately cleared.",
           "publication_frequency": "IRREGULAR"
+        },
+        {
+          "endpoint_url": "https://flatheadbeacon.com/feed/",
+          "endpoint_name": "Flathead Beacon",
+          "endpoint_type": "RSS",
+          "verification_status": "PENDING",
+          "last_checked_at": "2027-01-01T02:57:31Z",
+          "last_success_at": "2027-01-01T02:57:31Z",
+          "last_http_status": 200,
+          "extraction_notes": "Parsed 10 records Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://flatheadbeacon.com/terms. Sample: The Flathead Beacon reported that the Flathead National Forest supervisor signed a new management plan for the three forks of the Wild and Scenic Flathead River. Evidence: https://flatheadbeacon.com/2026/12/31/forest-supervisor-signs-new-management-plan-for-wild-and-scenic-flathead-river/",
+          "supports_etag": true,
+          "supports_last_modified": true
         }
       ],
       "categories": [
@@ -1551,6 +1563,33 @@
           "result": "PASSED",
           "evidence_url": "https://flatheadbeacon.com/about-us/",
           "notes": "Only named areas; no ZIP/radius inferred."
+        },
+        {
+          "endpoint_url": "https://flatheadbeacon.com/feed/",
+          "check_type": "ACCESSIBILITY",
+          "result": "PASSED",
+          "checked_at": "2027-01-01T02:57:31Z",
+          "http_status": 200,
+          "evidence_url": "https://flatheadbeacon.com/feed/",
+          "notes": "Parsed 10 records Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://flatheadbeacon.com/terms. Sample: The Flathead Beacon reported that the Flathead National Forest supervisor signed a new management plan for the three forks of the Wild and Scenic Flathead River. Evidence: https://flatheadbeacon.com/2026/12/31/forest-supervisor-signs-new-management-plan-for-wild-and-scenic-flathead-river/"
+        },
+        {
+          "endpoint_url": "https://flatheadbeacon.com/feed/",
+          "check_type": "PARSING",
+          "result": "PASSED",
+          "checked_at": "2027-01-01T02:57:31Z",
+          "evidence_url": "https://flatheadbeacon.com/feed/",
+          "sample_item_count": 10,
+          "newest_item_date": "2026-12-31T20:53:00Z",
+          "notes": "Parsed 10 records Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://flatheadbeacon.com/terms. Sample: The Flathead Beacon reported that the Flathead National Forest supervisor signed a new management plan for the three forks of the Wild and Scenic Flathead River. Evidence: https://flatheadbeacon.com/2026/12/31/forest-supervisor-signs-new-management-plan-for-wild-and-scenic-flathead-river/"
+        },
+        {
+          "endpoint_url": "https://flatheadbeacon.com/feed/",
+          "check_type": "LICENSING",
+          "result": "INCONCLUSIVE",
+          "checked_at": "2027-01-01T02:57:31Z",
+          "evidence_url": "https://flatheadbeacon.com/terms",
+          "notes": "Publisher policy may restrict the intended use; resolve the clause and its exact-route applicability at https://flatheadbeacon.com/terms."
         }
       ],
       "evidence": [

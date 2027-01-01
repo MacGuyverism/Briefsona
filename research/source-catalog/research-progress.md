@@ -4,15 +4,15 @@ Counts are from the SQLite snapshot. Verified means usable data was checked, not
 
 | Metric | Count |
 |---|---:|
-| Unique sources cataloged | 1998 |
-| Endpoint-verified sources | 441 |
+| Unique sources cataloged | 2089 |
+| Endpoint-verified sources | 444 |
 | Commercially approved | 2 |
 | Conditionally approved | 58 |
-| Licensing review required | 1903 |
+| Licensing review required | 1994 |
 | Prohibited | 35 |
 | Paid only | 0 |
 | Unavailable | 0 |
-| Endpoint verified, excluding known prohibited/paid/unavailable | 410 |
+| Endpoint verified, excluding known prohibited/paid/unavailable | 413 |
 | Production eligible | 0 |
 | Endpoint verified and documented scoped rights | 60 |
 
@@ -32,7 +32,7 @@ Verified candidates exclude known prohibited, paid-only or unavailable workflows
 | History | 15 | 11 | 12 | 0 |
 | Interesting Facts | 13 | 9 | 10 | 0 |
 | International News | 22 | 8 | 9 | 0 |
-| Local News | 203 | 2 | 6 | — |
+| Local News | 206 | 2 | 6 | — |
 | National News | 26 | 10 | 13 | 0 |
 | Personal Finance | 9 | 4 | 4 | 0 |
 | Politics | 50 | 8 | 11 | 0 |
@@ -114,11 +114,11 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-LA | 7 |
 | US / US-MA | 11 |
 | US / US-MD | 4 |
-| US / US-ME | 3 |
+| US / US-ME | 4 |
 | US / US-MI | 8 |
 | US / US-MN | 7 |
 | US / US-MO | 4 |
-| US / US-MS | 6 |
+| US / US-MS | 7 |
 | US / US-MT | 4 |
 | US / US-NC | 4 |
 | US / US-ND | 5 |
@@ -131,7 +131,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 | US / US-OH | 7 |
 | US / US-OK | 3 |
 | US / US-OR | 6 |
-| US / US-PA | 5 |
+| US / US-PA | 6 |
 | US / US-RI | 53 |
 | US / US-SC | 3 |
 | US / US-SD | 4 |
@@ -184,7 +184,7 @@ See [faith source coverage](faith-coverage.md) for the daily scripture / news sp
 ## Milestone 1 verification
 
 The initial verified discovery target is 100 distinct usable endpoint sources, excluding known prohibited, paid-only or unavailable workflows. This bar is separate from commercial-use clearance and production readiness.
-- Endpoint verification: **410/100** excluding known disqualifiers.
+- Endpoint verification: **413/100** excluding known disqualifiers.
 - Technically verified and supported by scoped commercial-use evidence: **60**.
 - [Editorial citation vs. automated use](integration/editorial-use.md) · [Source-level status matrix](exports/source-workflow-status.csv).
 

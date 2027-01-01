@@ -1,5 +1,5 @@
 region_code,documented_local_providers,verified_local_providers,newsroom_providers,verified_newsroom_providers,government_providers,facts_available_providers,next_priority
-US-AK,4,2,3,1,1,0,Clear exact endpoint reporting permissions
+US-AK,5,2,4,1,1,0,Clear exact endpoint reporting permissions
 US-AL,4,3,3,2,1,0,Clear exact endpoint reporting permissions
 US-AR,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-AZ,3,3,2,2,1,0,Clear exact endpoint reporting permissions
@@ -15,29 +15,29 @@ US-IA,8,5,7,4,1,0,Clear exact endpoint reporting permissions
 US-ID,2,2,1,1,1,0,Clear exact endpoint reporting permissions
 US-IL,4,4,3,3,1,0,Clear exact endpoint reporting permissions
 US-IN,3,3,2,2,1,0,Clear exact endpoint reporting permissions
-US-KS,6,4,5,3,1,0,Clear exact endpoint reporting permissions
+US-KS,7,4,6,3,1,0,Clear exact endpoint reporting permissions
 US-KY,4,2,3,1,1,0,Clear exact endpoint reporting permissions
 US-LA,9,7,8,6,1,0,Clear exact endpoint reporting permissions
 US-MA,6,5,4,4,2,1,Expand rural coverage and independently operated corroboration
 US-MD,4,3,2,1,2,1,Expand rural coverage and independently operated corroboration
-US-ME,5,3,4,2,1,0,Clear exact endpoint reporting permissions
+US-ME,7,4,6,3,1,0,Clear exact endpoint reporting permissions
 US-MI,9,8,8,7,1,0,Clear exact endpoint reporting permissions
 US-MN,8,6,7,5,1,0,Clear exact endpoint reporting permissions
 US-MO,7,4,6,3,1,0,Clear exact endpoint reporting permissions
-US-MS,7,6,6,5,1,0,Clear exact endpoint reporting permissions
+US-MS,8,7,7,6,1,0,Clear exact endpoint reporting permissions
 US-MT,3,2,2,1,1,0,Clear exact endpoint reporting permissions
 US-NC,7,3,6,2,1,0,Clear exact endpoint reporting permissions
 US-ND,3,3,2,2,1,0,Clear exact endpoint reporting permissions
 US-NE,6,4,5,3,1,0,Clear exact endpoint reporting permissions
 US-NH,7,2,3,1,4,0,Clear exact endpoint reporting permissions
-US-NJ,4,2,3,1,1,0,Clear exact endpoint reporting permissions
+US-NJ,5,2,4,1,1,0,Clear exact endpoint reporting permissions
 US-NM,4,2,3,1,1,0,Clear exact endpoint reporting permissions
 US-NV,4,2,3,1,1,0,Clear exact endpoint reporting permissions
 US-NY,7,6,6,5,1,0,Clear exact endpoint reporting permissions
 US-OH,8,7,7,6,1,0,Clear exact endpoint reporting permissions
 US-OK,5,3,4,2,1,0,Clear exact endpoint reporting permissions
 US-OR,9,5,7,4,2,0,Clear exact endpoint reporting permissions
-US-PA,3,3,2,2,1,0,Clear exact endpoint reporting permissions
+US-PA,4,4,3,3,1,0,Clear exact endpoint reporting permissions
 US-RI,50,25,10,8,40,1,Expand rural coverage and independently operated corroboration
 US-SC,5,3,4,2,1,0,Clear exact endpoint reporting permissions
 US-SD,5,3,4,2,1,1,Expand rural coverage and independently operated corroboration
